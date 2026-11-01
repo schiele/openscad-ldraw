@@ -5,7 +5,7 @@ function ldraw_lib__2873d06() = [
 // 0 Hinge Tile  2 x  4 with Ribs with Envelope and Post Horn Sticker on Bottom
 // 0 Name: 2873d06.dat
 // 0 Author: Takeshi Takahashi [RainbowDolphin]
-// 0 !LDRAW_ORG Shortcut UPDATE 2025-03
+// 0 !LDRAW_ORG Shortcut UPDATE 2026-10
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
@@ -15,9 +15,13 @@ function ldraw_lib__2873d06() = [
 // 0 !CATEGORY Sticker Shortcut
 // 0 !KEYWORDS Bricklink 2873pb12, Cargo, Freight, Mail, set 4564
 // 
+// 0 !PREVIEW 16 0 0 0 1 0 0 0 -1 0 0 0 -1
+// 
 // 0 !HISTORY 2025-02-27 [OrionP] Official Update 2025-02
 // 0 !HISTORY 2025-02-28 [Holly-Wood] Added PREVIEW meta
 // 0 !HISTORY 2025-03-30 [OrionP] Official Update 2025-03
+// 0 !HISTORY 2026-10-26 [OrionP] Minor header edits
+// 0 !HISTORY 2026-10-26 [OrionP] Official Update 2026-10
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 2873.dat
   [1,16,0,0,0,1,0,0,0,1,0,0,0,1, ldraw_lib__2873()],

@@ -1,28 +1,31 @@
 use <../lib.scad>
 use <../p/1-4chrd.scad>
-use <../p/1-4cyli.scad>
-use <../p/box3u12.scad>
 use <../p/logo-michelin-man-running-box.scad>
 use <../p/logo-michelin-man-running.scad>
 use <../p/logo-mobil1-number-box.scad>
 use <../p/logo-mobil1-number.scad>
 use <../p/logo-mobil1-text-box.scad>
 use <../p/logo-mobil1-text.scad>
+use <s/stickerback010x018.scad>
 function ldraw_lib__6148328br() = [
-// 0 Sticker  1.0 x  1.8 with Black Mobil1 and Michelin Logos on White Background
+// 0 Sticker  1.0 x  1.8 with Black Mobil 1 and Michelin Logos on White Background
 // 0 Name: 6148328br.dat
 // 0 Author: Massimo Maso [Sirio]
-// 0 !LDRAW_ORG Part UPDATE 2025-03
+// 0 !LDRAW_ORG Part UPDATE 2026-10
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS 919, Bricklink 75876stk01, Brickowl 852010, Hybrid, Pit Lane
-// 0 !KEYWORDS Porsche, Rebrickable 26357, set 75876, Speed Champions
+// 0 !CATEGORY Sticker
+// 0 !KEYWORDS 919, Bibendum, Bricklink 75876stk01, Brickowl 333459, Hybrid
+// 0 !KEYWORDS Michelin Man, Pit Lane, Porsche, Rebrickable 26357, set 75876
+// 0 !KEYWORDS Speed Champions
 // 
 // 0 !HISTORY 2025-03-30 [OrionP] Official Update 2025-03
+// 0 !HISTORY 2026-06-20 [MagFors] Update description, used stickerback
+// 0 !HISTORY 2026-10-26 [OrionP] Official Update 2026-10
 // 
 // 0 // Logo primitives
 // 1 0 0 -.25 6.735 4.5 0 0 0 1 0 0 0 4.5 logo-mobil1-text.dat
@@ -37,25 +40,10 @@ function ldraw_lib__6148328br() = [
   [1,15,0,-.25,-2.3,.45,0,0,0,1,0,0,0,.45, ldraw_lib__logo_michelin_man_running()],
 // 1 15 0 -.25 -2.3 .45 0 0 0 1 0 0 0 .45 logo-michelin-man-running-box.dat
   [1,15,0,-.25,-2.3,.45,0,0,0,1,0,0,0,.45, ldraw_lib__logo_michelin_man_running_box()],
+// 0 // Stickerback
+// 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\stickerback010x018.dat
+  [1,16,0,0,0,1,0,0,0,1,0,0,0,1, ldraw_lib__s__stickerback010x018()],
 // 0 // Primitives
-// 1 16 -16.5 0 8.5 -1.5 0 0 0 -1 0 0 0 1.5 1-4chrd.dat
-  [1,16,-16.5,0,8.5,-1.5,0,0,0,-1,0,0,0,1.5, ldraw_lib__1_4chrd()],
-// 1 16 16.5 0 8.5 1.5 0 0 0 -1 0 0 0 1.5 1-4chrd.dat
-  [1,16,16.5,0,8.5,1.5,0,0,0,-1,0,0,0,1.5, ldraw_lib__1_4chrd()],
-// 1 16 0 -.25 0 0 0 18 0 .25 0 8.5 0 0 box3u12.dat
-  [1,16,0,-.25,0,0,0,18,0,.25,0,8.5,0,0, ldraw_lib__box3u12()],
-// 1 16 -16.5 0 -8.5 -1.5 0 0 0 -1 0 0 0 -1.5 1-4chrd.dat
-  [1,16,-16.5,0,-8.5,-1.5,0,0,0,-1,0,0,0,-1.5, ldraw_lib__1_4chrd()],
-// 1 16 16.5 0 -8.5 1.5 0 0 0 -1 0 0 0 -1.5 1-4chrd.dat
-  [1,16,16.5,0,-8.5,1.5,0,0,0,-1,0,0,0,-1.5, ldraw_lib__1_4chrd()],
-// 1 16 -16.5 0 8.5 -1.5 0 0 0 -.25 0 0 0 1.5 1-4cyli.dat
-  [1,16,-16.5,0,8.5,-1.5,0,0,0,-.25,0,0,0,1.5, ldraw_lib__1_4cyli()],
-// 1 16 16.5 0 8.5 1.5 0 0 0 -.25 0 0 0 1.5 1-4cyli.dat
-  [1,16,16.5,0,8.5,1.5,0,0,0,-.25,0,0,0,1.5, ldraw_lib__1_4cyli()],
-// 1 16 -16.5 0 -8.5 -1.5 0 0 0 -.25 0 0 0 -1.5 1-4cyli.dat
-  [1,16,-16.5,0,-8.5,-1.5,0,0,0,-.25,0,0,0,-1.5, ldraw_lib__1_4cyli()],
-// 1 16 16.5 0 -8.5 1.5 0 0 0 -.25 0 0 0 -1.5 1-4cyli.dat
-  [1,16,16.5,0,-8.5,1.5,0,0,0,-.25,0,0,0,-1.5, ldraw_lib__1_4cyli()],
 // 1 15 -16.5 -.25 8.5 -1.5 0 0 0 1 0 0 0 1.5 1-4chrd.dat
   [1,15,-16.5,-.25,8.5,-1.5,0,0,0,1,0,0,0,1.5, ldraw_lib__1_4chrd()],
 // 1 15 16.5 -.25 8.5 1.5 0 0 0 1 0 0 0 1.5 1-4chrd.dat
@@ -64,16 +52,6 @@ function ldraw_lib__6148328br() = [
   [1,15,-16.5,-.25,-8.5,-1.5,0,0,0,1,0,0,0,-1.5, ldraw_lib__1_4chrd()],
 // 1 15 16.5 -.25 -8.5 1.5 0 0 0 1 0 0 0 -1.5 1-4chrd.dat
   [1,15,16.5,-.25,-8.5,1.5,0,0,0,1,0,0,0,-1.5, ldraw_lib__1_4chrd()],
-// 0 // Bottom faces
-// 4 16 16.5 0 10 18 0 8.5 -18 0 8.5 -16.5 0 10
-  [4,16,16.5,0,10,18,0,8.5,-18,0,8.5,-16.5,0,10],
-// 4 16 16.5 0 -10 -16.5 0 -10 -18 0 -8.5 18 0 -8.5
-  [4,16,16.5,0,-10,-16.5,0,-10,-18,0,-8.5,18,0,-8.5],
-// 0 // Lateral faces
-// 4 16 -16.5 0 10 -16.5 -.25 10 16.5 -.25 10 16.5 0 10
-  [4,16,-16.5,0,10,-16.5,-.25,10,16.5,-.25,10,16.5,0,10],
-// 4 16 -16.5 0 -10 16.5 0 -10 16.5 -.25 -10 -16.5 -.25 -10
-  [4,16,-16.5,0,-10,16.5,0,-10,16.5,-.25,-10,-16.5,-.25,-10],
 // 0 // Top faces
 // 4 15 -16.5 -.25 10 -18 -.25 8.5 -8.55 -.25 4.9575 -8.55 -.25 8.6025
   [4,15,-16.5,-.25,10,-18,-.25,8.5,-8.55,-.25,4.9575,-8.55,-.25,8.6025],

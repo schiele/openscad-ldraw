@@ -10,17 +10,21 @@ function ldraw_lib__6177954q() = [
 // 0 Sticker  1.8 x  1.9 with Logos on Red Background
 // 0 Name: 6177954q.dat
 // 0 Author: Massimo Maso [Sirio]
-// 0 !LDRAW_ORG Part UPDATE 2025-08
+// 0 !LDRAW_ORG Part UPDATE 2026-10
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS Bricklink 75879stk01, Ferrari, Rebrickable 30895, Scuderia
-// 0 !KEYWORDS Set 75879, SF16-H, Speed Champions
+// 0 !CATEGORY Sticker
+// 0 !KEYWORDS Bricklink 75879stk01, Brickowl 956194, Ferrari, Rebrickable 30895
+// 0 !KEYWORDS Scuderia, Set 75879, SF16-H, Speed Champions
 // 
 // 0 !HISTORY 2025-08-31 [OrionP] Official Update 2025-08
+// 0 !HISTORY 2025-12-15 [Philo] Adapted to rounded size sticker back
+// 0 !HISTORY 2026-06-07 [Sirio] Restored old position of subparts; changed subparts to adapt th whole sticker to the rounded size
+// 0 !HISTORY 2026-10-26 [OrionP] Official Update 2026-10
 // 
 // 1 16 0 0 13.8789 1 0 0 0 1 0 0 0 1 s\6177954qs01.dat
   [1,16,0,0,13.8789,1,0,0,0,1,0,0,0,1, ldraw_lib__s__6177954qs01()],
