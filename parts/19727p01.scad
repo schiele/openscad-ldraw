@@ -5,19 +5,22 @@ function ldraw_lib__19727p01() = [
 // 0 Plate  1 x  2 with Cube with Minecraft Spider and Black Mouth Pattern
 // 0 Name: 19727p01.dat
 // 0 Author: Merlijn Wissink [legolijntje]
-// 0 !LDRAW_ORG Part UPDATE 2024-04
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS Bricklink 19727pb001, Rebrickable 19727pr9998, Set 21124, Set 21137
-// 0 !KEYWORDS set 21147
+// 0 !CATEGORY Plate
+// 0 !KEYWORDS Bricklink 19727pb001, Brickowl 1389401, Brickset 28258
+// 0 !KEYWORDS Rebrickable 19727pr9998, Set 21124, Set 21137, set 21147
 // 
 // 0 !HISTORY 2019-06-28 [PTadmin] Official Update 2019-01
 // 0 !HISTORY 2022-09-26 [Cheenzo] Subfiled, Reduced decimals, Updated description, Added keywords
 // 0 !HISTORY 2024-05-28 [OrionP] Official Update 2024-04
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\19727s01.dat

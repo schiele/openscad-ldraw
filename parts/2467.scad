@@ -15,12 +15,15 @@ function ldraw_lib__2467() = [
 // 0 Panel  4 x  4 x  6 Corner Concave
 // 0 Name: 2467.dat
 // 0 Author: James Jessiman
-// 0 !LDRAW_ORG Part UPDATE 2015-01
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
+// 
+// 0 !CATEGORY Panel
+// 0 !KEYWORDS Brickowl 450039
 // 
 // 0 !HISTORY 1999-02-01 [PTadmin] Official Update 1999-01
 // 0 !HISTORY 2000-08-01 {Axel Poque} fixes to resolve L3P error messages
@@ -31,6 +34,8 @@ function ldraw_lib__2467() = [
 // 0 !HISTORY 2014-11-21 [roland] Auto-corrected with libfix version of LDCad 1.4
 // 0 !HISTORY 2014-12-28 [Philo] BFCed with Windz, minor improvements
 // 0 !HISTORY 2015-10-11 [PTadmin] Official Update 2015-01
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 30 132 0 1 0 0 0 -1 0 0 0 1 stug3-1x3.dat

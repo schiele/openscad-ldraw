@@ -9,14 +9,15 @@ function ldraw_lib__4623() = [
 // 0 Plate  1 x  2 with Vertical Bar on Long Side and Long Arm
 // 0 Name: 4623.dat
 // 0 Author: James Jessiman
-// 0 !LDRAW_ORG Part UPDATE 2025-02
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS handle, hook
+// 0 !CATEGORY Plate
+// 0 !KEYWORDS Bricklink 4623a, Brickowl 267724, handle, hook
 // 
 // 0 !HISTORY 2004-10-09 [guyvivan] Made BFC Compliant
 // 0 !HISTORY 2004-11-06 [PTadmin] Official Update 2004-04
@@ -26,6 +27,8 @@ function ldraw_lib__4623() = [
 // 0 !HISTORY 2011-12-29 [PTadmin] Official Update 2011-02
 // 0 !HISTORY 2025-01-26 [OrionP] Update 3023 reference
 // 0 !HISTORY 2025-02-27 [OrionP] Official Update 2025-02
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 3023b.dat
   [1,16,0,0,0,1,0,0,0,1,0,0,0,1, ldraw_lib__3023b()],

@@ -6,7 +6,7 @@ function ldraw_lib__69767c01() = [
 // 0 Projectile Launcher with Bar with Dark Bluish Grey Trigger and Round Tile
 // 0 Name: 69767c01.dat
 // 0 Author: Philippe Hurbain [Philo]
-// 0 !LDRAW_ORG Shortcut UPDATE 2025-02
+// 0 !LDRAW_ORG Shortcut UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
@@ -14,9 +14,11 @@ function ldraw_lib__69767c01() = [
   [0,"BFC","CCW"],
 // 
 // 0 !CATEGORY Minifig Accessory
-// 0 !KEYWORDS Blaster, Shooter
+// 0 !KEYWORDS Blaster, Brickowl 890495, Rebrickable 77989, Shooter
 // 
 // 0 !HISTORY 2025-02-27 [OrionP] Official Update 2025-02
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 69767.dat

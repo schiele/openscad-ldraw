@@ -5,19 +5,23 @@ function ldraw_lib__14769ps2() = [
 // 0 Tile  2 x  2 Round with Round Underside Stud with SW Six Spokes and Circle Pattern
 // 0 Name: 14769ps2.dat
 // 0 Author: Bertrand Lequy [Berth]
-// 0 !LDRAW_ORG Part UPDATE 2018-02
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS advanced, BrickLink 14769pb025, microfighters, prototype
-// 0 !KEYWORDS Rebrickable 14769pr0086, set 75082, set 75128, Star Wars, tie
+// 0 !CATEGORY Tile
+// 0 !KEYWORDS advanced, Bricklink 14769pb0025, Brickowl 666411, Brickset 74405
+// 0 !KEYWORDS microfighters, prototype, Rebrickable 14769pr0086, set 75082
+// 0 !KEYWORDS set 75128, Star Wars, tie
 // 
 // 0 !HISTORY 2016-12-31 [PTadmin] Official Update 2016-01
 // 0 !HISTORY 2018-03-14 [cwdee] Update description
 // 0 !HISTORY 2018-12-08 [PTadmin] Official Update 2018-02
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\14769s01.dat

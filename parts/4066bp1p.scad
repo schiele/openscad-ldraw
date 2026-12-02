@@ -4,7 +4,7 @@ function ldraw_lib__4066bp1p() = [
 // 0 Duplo Brick  1 x  2 x  2 with White Flowerpot Pattern
 // 0 Name: 4066bp1p.dat
 // 0 Author: Takeshi Takahashi [RainbowDolphin]
-// 0 !LDRAW_ORG Part UPDATE 2022-01
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
@@ -12,10 +12,13 @@ function ldraw_lib__4066bp1p() = [
   [0,"BFC","CCW"],
 // 
 // 0 !CATEGORY Brick
-// 0 !KEYWORDS bricklink 4066pb056, Home, house, Rebrickable 4066pr0123, Set 2792
-// 0 !KEYWORDS Set 2794, Set 2795, Set 2818, Set 9148, Set 9168, Set 9169, Set 9180
+// 0 !KEYWORDS bricklink 4066pb056, Brickowl 258263, Home, house
+// 0 !KEYWORDS Rebrickable 4066pr0123, Set 2792, Set 2794, Set 2795, Set 2818
+// 0 !KEYWORDS Set 9148, Set 9168, Set 9169, Set 9180
 // 
 // 0 !HISTORY 2022-01-14 [PTadmin] Official Update 2022-01
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\4066bs01.dat

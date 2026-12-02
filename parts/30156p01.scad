@@ -4,16 +4,20 @@ function ldraw_lib__30156p01() = [
 // 0 Panel  4 x  6 x  6 Sloped with Light Grey Rocks Pattern
 // 0 Name: 30156p01.dat
 // 0 Author: Evert-Jan Boer [ejboer]
-// 0 !LDRAW_ORG Part UPDATE 2019-02
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS BrickLink 30156px1, Ninja, Rebrickable 30156pr0003, set 6089
+// 0 !CATEGORY Panel
+// 0 !KEYWORDS BrickLink 30156px1, Brickowl 666822, Ninja, Rebrickable 30156pr0003
+// 0 !KEYWORDS set 6089
 // 
 // 0 !HISTORY 2019-09-09 [PTadmin] Official Update 2019-02
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\30156s01.dat

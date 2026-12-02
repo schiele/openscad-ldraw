@@ -7,19 +7,22 @@ function ldraw_lib__14769ptc() = [
 // 0 Tile  2 x  2 Round with Metallic Silver "C" on Black Background Pattern
 // 0 Name: 14769ptc.dat
 // 0 Author: Jens Brühl [jb70]
-// 0 !LDRAW_ORG Part UPDATE 2024-04
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS Bricklink 14769pb424, Font Luengo, Rebrickable 14769pr1211
-// 0 !KEYWORDS Set 10294, Set 21327, Titanic, typewriter
+// 0 !CATEGORY Tile
+// 0 !KEYWORDS Bricklink 14769pb0424, Brickowl 976734, Brickset 79403, Font Luengo
+// 0 !KEYWORDS Rebrickable 14769pr1211, Set 10294, Set 21327, Titanic, typewriter
 // 
 // 0 !HISTORY 2023-05-04 [GeraldLasser] Corrected Font
 // 0 !HISTORY 2024-03-23 [OrionP] Updated ring primitives
 // 0 !HISTORY 2024-05-28 [OrionP] Official Update 2024-04
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 0 // Txt2Dat Setting: Flatness: 0.2 - Font Height: 20 LDU - Font Size: 48

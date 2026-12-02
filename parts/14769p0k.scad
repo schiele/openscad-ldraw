@@ -17,17 +17,20 @@ function ldraw_lib__14769p0k() = [
 // 0 Tile  2 x  2 Round with Eye with Metallic Light Blue Iris and Black Pupil Pattern
 // 0 Name: 14769p0k.dat
 // 0 Author: Philippe Hurbain [Philo]
-// 0 !LDRAW_ORG Part UPDATE 2022-03
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS Bricklink 14769pb264, Rebrickable 14769pr1116, Set 11003, Set 45345
-// 0 !KEYWORDS Spike Essential
+// 0 !CATEGORY Tile
+// 0 !KEYWORDS Bricklink 14769pb0264, Brickowl 640122, Brickset 113420
+// 0 !KEYWORDS Rebrickable 14769pr1116, Set 11003, Set 45345, Spike Essential
 // 
 // 0 !HISTORY 2022-05-07 [PTadmin] Official Update 2022-03
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\14769s01.dat

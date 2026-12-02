@@ -4,17 +4,20 @@ function ldraw_lib__2431pzj() = [
 // 0 Tile  1 x  4 with Dark Bluish Grey Triangle and  3 Orange Stripes with Black Outlines Pattern
 // 0 Name: 2431pzj.dat
 // 0 Author: Vincent Messenet [Cheenzo]
-// 0 !LDRAW_ORG Part UPDATE 2020-03
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS Brickheadz, BrickLink 2431pb510, Rebrickable 2431pr0005, Rey
-// 0 !KEYWORDS Set 41602, Star Wars
+// 0 !CATEGORY Tile
+// 0 !KEYWORDS Brickheadz, Bricklink 2431pb0510, Brickowl 339520, Brickset 36989
+// 0 !KEYWORDS Rebrickable 2431pr0005, Rey, Set 41602, Star Wars
 // 
 // 0 !HISTORY 2020-12-29 [PTadmin] Official Update 2020-03
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\2431s01.dat

@@ -6,16 +6,20 @@ function ldraw_lib__3960px1() = [
 // 0 Dish  4 x  4 Inverted with Medium Blue, White, Sliver and Black Concentric Circles Pattern
 // 0 Name: 3960px1.dat
 // 0 Author: Gerald Lasser [GeraldLasser]
-// 0 !LDRAW_ORG Part UPDATE 2019-03
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS BrickLink 35394pb005, Rebrickable 35394pr0002, set 21314, Tron
+// 0 !CATEGORY Dish
+// 0 !KEYWORDS BrickLink 35394pb005, Brickowl 548356, Brickset 40568
+// 0 !KEYWORDS Rebrickable 35394pr0002, set 21314, Tron
 // 
 // 0 !HISTORY 2019-12-27 [PTadmin] Official Update 2019-03
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\3960s01.dat

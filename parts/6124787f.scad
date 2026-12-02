@@ -9,18 +9,22 @@ function ldraw_lib__6124787f() = [
 // 0 Sticker  1.6 x  1.7 with Medium Azure, Metallic Silver and White Buttons
 // 0 Name: 6124787f.dat
 // 0 Author: Evert-Jan Boer [ejboer]
-// 0 !LDRAW_ORG Part UPDATE 2024-10
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS Dimensions, Set 71200
+// 0 !CATEGORY Sticker
+// 0 !KEYWORDS Bricklink 71200stk01a, Brickowl 44019, Dimensions, Rebrickable 23759
+// 0 !KEYWORDS Set 71200
 // 
 // 0 !HISTORY 2022-09-15 [PTadmin] Official Update 2022-05
 // 0 !HISTORY 2024-09-21 [ejboer] Modified for 44676a
 // 0 !HISTORY 2024-12-01 [OrionP] Official Update 2024-10
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 1 16 16 0 -.3 1.5 0 0 0 -1 0 0 0 1.5 3-16chrd.dat
   [1,16,16,0,-.3,1.5,0,0,0,-1,0,0,0,1.5, ldraw_lib__3_16chrd()],

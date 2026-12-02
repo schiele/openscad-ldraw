@@ -4,7 +4,7 @@ function ldraw_lib__6442p02() = [
 // 0 Duplo Train Track Point Lever with Single-Ended Arrow Pattern
 // 0 Name: 6442p02.dat
 // 0 Author: Michael Heidemann [mikeheide]
-// 0 !LDRAW_ORG Part UPDATE 2013-02
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
@@ -12,10 +12,13 @@ function ldraw_lib__6442p02() = [
   [0,"BFC","CCW"],
 // 
 // 0 !CATEGORY Brick
-// 0 !KEYWORDS BrickLink 6442pb02, Rebrickable 6442pr0002, Set 2730
+// 0 !KEYWORDS BrickLink 6442pb02, Brickowl 653113, Rebrickable 6442pr0002
+// 0 !KEYWORDS Set 2730
 // 
 // 0 !HISTORY 2013-12-11 [MMR1988] reworked pattern
 // 0 !HISTORY 2013-12-23 [PTadmin] Official Update 2013-02
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\6442s01.dat

@@ -18,14 +18,15 @@ function ldraw_lib__6085() = [
 // 0 Cockpit  8 x  5 x  3
 // 0 Name: 6085.dat
 // 0 Author: Bram Lambrecht
-// 0 !LDRAW_ORG Part UPDATE 2015-01
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS Aquanauts, aquaraiders, Aquazone, base, octagonal
+// 0 !CATEGORY Cockpit
+// 0 !KEYWORDS Aquanauts, aquaraiders, Aquazone, base, Brickowl 316272, octagonal
 // 
 // 0 !HISTORY 2000-09-30 [PTadmin] Official Update 2000-02
 // 0 !HISTORY 2007-07-12 [PTadmin] Header formatted for Contributor Agreement
@@ -34,6 +35,8 @@ function ldraw_lib__6085() = [
 // 0 !HISTORY 2015-01-30 [Steffen] BFCed
 // 0 !HISTORY 2015-02-05 [MagFors] Closed gaps, added some cond-lines
 // 0 !HISTORY 2015-10-11 [PTadmin] Official Update 2015-01
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 0 // exterior lines (right)

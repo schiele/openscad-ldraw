@@ -16,8 +16,10 @@ function ldraw_lib__30367bps7() = [
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS astromech, BrickLink 553pb014, droid, head, minifig, R2-R7
-// 0 !KEYWORDS Rebrickable 30367cpr0023, Robot, Set 9498, Star Wars
+// 0 !CATEGORY Cylinder
+// 0 !KEYWORDS astromech, Bricklink 553pb002, Brickowl 277851, Brickset 60852
+// 0 !KEYWORDS droid, head, minifig, R2-R7, Rebrickable 30367bpr0005, Robot
+// 0 !KEYWORDS Set 9498, Star Wars
 // 
 // 0 !HISTORY 2012-12-28 [PTadmin] Official Update 2012-03
 // 

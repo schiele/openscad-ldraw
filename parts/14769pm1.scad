@@ -5,16 +5,20 @@ function ldraw_lib__14769pm1() = [
 // 0 Tile  2 x  2 Round with Round Underside Stud with Fire Element Pattern
 // 0 Name: 14769pm1.dat
 // 0 Author: Rolf Osterthun [Rolf]
-// 0 !LDRAW_ORG Part UPDATE 2016-01
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS BrickLink 14769pb032, Elves, Rebrickable 14769pr1014, set 41074
+// 0 !CATEGORY Tile
+// 0 !KEYWORDS Bricklink 14769pb0032, Brickowl 15356, Brickset 20294, Elves
+// 0 !KEYWORDS Rebrickable 14769pr1014, set 41074
 // 
 // 0 !HISTORY 2016-12-31 [PTadmin] Official Update 2016-01
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\14769s01.dat

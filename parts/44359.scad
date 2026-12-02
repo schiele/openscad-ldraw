@@ -5,7 +5,7 @@ function ldraw_lib__44359() = [
 // 0 Hemisphere  3 x  3 Ball Turret
 // 0 Name: 44359.dat
 // 0 Author: Greg Teft [gregteft]
-// 0 !LDRAW_ORG Part UPDATE 2013-02
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt
 // 
 // 0 !HELP origin is coincident with center of sphere, outside radius 29.75 LDU
@@ -16,8 +16,11 @@ function ldraw_lib__44359() = [
   [0,"BFC","CCW"],
 // 
 // 0 !CATEGORY Cylinder
+// 0 !KEYWORDS Brickowl 939649
 // 
 // 0 !HISTORY 2013-12-23 [PTadmin] Official Update 2013-02
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\44359s01.dat

@@ -17,14 +17,15 @@ function ldraw_lib__30535() = [
 // 0 Brick  2 x  4 x  4 with Propeller Housing
 // 0 Name: 30535.dat
 // 0 Author: John Riley [jriley]
-// 0 !LDRAW_ORG Part UPDATE 2024-02
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS Engine, intake, propulsion, rotor
+// 0 !CATEGORY Brick
+// 0 !KEYWORDS Brickowl 467925, Engine, intake, propulsion, rotor
 // 
 // 0 !HISTORY 2007-10-07 [mikeheide] fixed all 24 lines
 // 0 !HISTORY 2009-01-29 [mikeheide] changed header uses 4-4ring4.dat
@@ -35,6 +36,8 @@ function ldraw_lib__30535() = [
 // 0 !HISTORY 2022-01-14 [PTadmin] Official Update 2022-01
 // 0 !HISTORY 2024-03-23 [OrionP] Updated ring primitives
 // 0 !HISTORY 2024-03-24 [OrionP] Official Update 2024-02
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\30535s01.dat
   [1,16,0,0,0,1,0,0,0,1,0,0,0,1, ldraw_lib__s__30535s01()],

@@ -9,7 +9,7 @@ function ldraw_lib__6475() = [
 // 0 Duplo Baseplate 16 x 24
 // 0 Name: 6475.dat
 // 0 Author: Rolf Osterthun [Rolf]
-// 0 !LDRAW_ORG Part UPDATE 2020-01
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
@@ -17,11 +17,14 @@ function ldraw_lib__6475() = [
   [0,"BFC","CCW"],
 // 
 // 0 !CATEGORY Baseplate
+// 0 !KEYWORDS Brickowl 303540
 // 
 // 0 !HISTORY 2013-07-21 [PTadmin] Official Update 2013-01
 // 0 !HISTORY 2019-06-04 [Steffen] used subpart
 // 0 !HISTORY 2019-06-19 [MagFors] used chrd primitives
 // 0 !HISTORY 2020-06-28 [PTadmin] Official Update 2020-01
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\6475s01.dat

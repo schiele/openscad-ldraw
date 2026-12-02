@@ -19,18 +19,21 @@ function ldraw_lib__2431p11() = [
 // 0 Tile  1 x  4 with Lights with CD and Speakers on Light Aqua Background Pattern
 // 0 Name: 2431p11.dat
 // 0 Author: Takeshi Takahashi [RainbowDolphin]
-// 0 !LDRAW_ORG Part UPDATE 2024-08
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS Andrea, boombox, Bricklink 2431pb181, Friends
-// 0 !KEYWORDS Rebrickable 2431pr0050, Set 3932
+// 0 !CATEGORY Tile
+// 0 !KEYWORDS Andrea, boombox, Bricklink 2431pb0181, Brickowl 645358
+// 0 !KEYWORDS Brickset 99937, Friends, Rebrickable 2431pr0050, Set 3932
 // 
 // 0 !HISTORY 2024-03-23 [OrionP] Updated ring primitives
 // 0 !HISTORY 2024-09-30 [OrionP] Official Update 2024-08
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\2431s01.dat

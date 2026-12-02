@@ -4,17 +4,20 @@ function ldraw_lib__3004px1() = [
 // 0 Brick  1 x  2 with White Square and Black Square Pattern
 // 0 Name: 3004px1.dat
 // 0 Author: Vincent Messenet [Cheenzo]
-// 0 !LDRAW_ORG Part UPDATE 2020-01
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS BrickLink 3004pb183, Minecraft Eye, Rebrickable 3004pr0105
-// 0 !KEYWORDS Set 21152
+// 0 !CATEGORY Brick
+// 0 !KEYWORDS BrickLink 3004pb183, Brickowl 1155977, Brickset 103722
+// 0 !KEYWORDS Minecraft Eye, Rebrickable 3004pr0105, Set 21152
 // 
 // 0 !HISTORY 2020-06-28 [PTadmin] Official Update 2020-01
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\3004s01.dat

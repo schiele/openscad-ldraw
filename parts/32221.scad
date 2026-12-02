@@ -22,16 +22,21 @@ function ldraw_lib__32221() = [
 // 0 Znap Connector  3 x  3 -  4 Way Axial
 // 0 Name: 32221.dat
 // 0 Author: Michael Heidemann [mikeheide]
-// 0 !LDRAW_ORG Part UPDATE 2025-09
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
+// 0 !CATEGORY Znap
+// 0 !KEYWORDS Brickowl 669470
+// 
 // 0 !HISTORY 2011-07-25 [PTadmin] Official Update 2011-01
 // 0 !HISTORY 2025-09-27 [OrionP] Changed winding to CCW
 // 0 !HISTORY 2025-09-29 [OrionP] Official Update 2025-09
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 1 16 13 -0.5 0 0 1 0 9.5 0 0 0 0 10 rect.dat
   [1,16,13,-0.5,0,0,1,0,9.5,0,0,0,0,10, ldraw_lib__rect()],

@@ -6,18 +6,21 @@ function ldraw_lib__30371() = [
 // 0 Minifig Head Gungan with Split Eyes (Needs Work)
 // 0 Name: 30371.dat
 // 0 Author: Stan Isachenko [angmarec]
-// 0 !LDRAW_ORG Part UPDATE 2020-02
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS Jar Jar Binks, Star Wars
+// 0 !CATEGORY Minifig
+// 0 !KEYWORDS Brickowl 274680, Jar Jar Binks, Star Wars
 // 
 // 0 !HISTORY 2012-11-04 {LEGO Digital Designer} Original part shape
 // 0 !HISTORY 2012-11-07 [angmarec] File preparation for LDraw Parts Tracker
 // 0 !HISTORY 2020-09-05 [PTadmin] Official Update 2020-02
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\92743s01.dat

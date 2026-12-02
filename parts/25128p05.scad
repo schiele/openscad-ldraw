@@ -5,16 +5,20 @@ function ldraw_lib__25128p05() = [
 // 0 Minifig Baby Body with Classic Space Logo Pattern
 // 0 Name: 25128p05.dat
 // 0 Author: Fredrik Hareide [fhareide]
-// 0 !LDRAW_ORG Part UPDATE 2024-10
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS Bricklink 25128pb010, Rebrickable 25128pr0001, Set 71037
+// 0 !CATEGORY Minifig
+// 0 !KEYWORDS Bricklink 25128pb010, Brickowl 482320, Brickset 101309
+// 0 !KEYWORDS Rebrickable 25128pr0001, Set 71037
 // 
 // 0 !HISTORY 2024-12-01 [OrionP] Official Update 2024-10
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\25128s01.dat
   [1,16,0,0,0,1,0,0,0,1,0,0,0,1, ldraw_lib__s__25128s01()],

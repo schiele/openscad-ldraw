@@ -8,7 +8,7 @@ function ldraw_lib__15851() = [
 // 0 Minifig Helmet Motorcycle with Open Face and Visor
 // 0 Name: 15851.dat
 // 0 Author: Evert-Jan Boer [ejboer]
-// 0 !LDRAW_ORG Part UPDATE 2023-02
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
@@ -16,10 +16,13 @@ function ldraw_lib__15851() = [
   [0,"BFC","CCW"],
 // 
 // 0 !CATEGORY Minifig Headwear
+// 0 !KEYWORDS Brickowl 1060273
 // 
 // 0 !HISTORY 2014-05-16 {LEGO Digital Designer} Original part shape
 // 0 !HISTORY 2021-06-07 [ejboer] File preparation for LDraw Parts Tracker
 // 0 !HISTORY 2023-04-17 [OrionP] Official Update 2023-02
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 -5 0 1 0 0 0 -1.25 0 0 0 -1 stud4o.dat

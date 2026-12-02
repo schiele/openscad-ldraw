@@ -4,17 +4,20 @@ function ldraw_lib__2431pze() = [
 // 0 Tile  1 x  4 with Black Beard and Moustache Rectangular Pattern
 // 0 Name: 2431pze.dat
 // 0 Author: Vincent Messenet [Cheenzo]
-// 0 !LDRAW_ORG Part UPDATE 2019-03
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS Brickheadz, BrickLink 2431pb517, Frozone, Incredibles
-// 0 !KEYWORDS Rebrickable 2431pr0125, Set 41613
+// 0 !CATEGORY Tile
+// 0 !KEYWORDS Brickheadz, Bricklink 2431pb0517, Brickowl 115912, Brickset 39132
+// 0 !KEYWORDS Frozone, Incredibles, Rebrickable 2431pr0125, Set 41613
 // 
 // 0 !HISTORY 2019-12-27 [PTadmin] Official Update 2019-03
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\2431s01.dat

@@ -6,14 +6,16 @@ function ldraw_lib__6135b() = [
 // 0 Plant Tree Palm Trunk with Axlehole with  2 Teeth
 // 0 Name: 6135b.dat
 // 0 Author: Marc Klein [marckl]
-// 0 !LDRAW_ORG Part UPDATE 2020-03
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS BrickLink 2536d, Rebrickable 6135, Technic Horn
+// 0 !CATEGORY Plant
+// 0 !KEYWORDS BrickLink 2536d, Brickowl 187028, Brickset 6135, Rebrickable 6135
+// 0 !KEYWORDS Technic Horn
 // 
 // 0 !HISTORY 2003-03-12 [PTadmin] Official Update 2003-01
 // 0 !HISTORY 2004-08-06 [guyvivan] Made BFC Compliant
@@ -24,6 +26,8 @@ function ldraw_lib__6135b() = [
 // 0 !HISTORY 2009-09-03 [PTadmin] Official Update 2009-02
 // 0 !HISTORY 2019-12-15 [Philo] Corrected wrong dimensions (stud height, bottom hole, etc)
 // 0 !HISTORY 2020-12-29 [PTadmin] Official Update 2020-03
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 2536b.dat

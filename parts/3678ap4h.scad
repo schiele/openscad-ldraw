@@ -4,14 +4,16 @@ function ldraw_lib__3678ap4h() = [
 // 0 Slope Brick 65  2 x  2 x  2 with Blue Queen's Dress Pattern
 // 0 Name: 3678ap4h.dat
 // 0 Author: Matt Schild [mschild]
-// 0 !LDRAW_ORG Part UPDATE 2014-02
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS BrickLink 3678apx1, key, keys, Rebrickable 3678apr0002, Set 3739
+// 0 !CATEGORY Slope
+// 0 !KEYWORDS BrickLink 3678apx1, Brickowl 399231, key, keys
+// 0 !KEYWORDS Rebrickable 3678apr0002, Set 3739
 // 
 // 0 !CMDLINE -c4
 // 
@@ -23,6 +25,8 @@ function ldraw_lib__3678ap4h() = [
 // 0 !HISTORY 2010-05-08 [PTadmin] Renamed from 3678p4h
 // 0 !HISTORY 2014-11-16 [MagFors] Made BFC, inlined pattern subfile, corrected gold colour
 // 0 !HISTORY 2014-12-23 [PTadmin] Official Update 2014-02
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\3678as01.dat

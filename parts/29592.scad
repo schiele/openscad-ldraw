@@ -5,7 +5,7 @@ function ldraw_lib__29592() = [
 // 0 Minifig Sports Barbells
 // 0 Name: 29592.dat
 // 0 Author: Massimo Maso [Sirio]
-// 0 !LDRAW_ORG Part UPDATE 2020-02
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
@@ -13,11 +13,13 @@ function ldraw_lib__29592() = [
   [0,"BFC","CCW"],
 // 
 // 0 !CATEGORY Minifig Accessory
-// 0 !KEYWORDS BrickLink 29596, Rebrickable 29596, Sport equipment
+// 0 !KEYWORDS BrickLink 29596, Brickowl 313778, Rebrickable 29596, Sport equipment
 // 
 // 0 !HISTORY 2018-01-28 {LEGO Digital Designer} Original part shape
 // 0 !HISTORY 2020-03-10 [Sirio] File preparation for LDraw Parts Tracker
 // 0 !HISTORY 2020-09-05 [PTadmin] Official Update 2020-02
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 0 // Primitives

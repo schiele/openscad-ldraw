@@ -8,18 +8,22 @@ function ldraw_lib__3626bpsp() = [
 // 0 Minifig Head with SW Yellow Eyes, Black Eyebrows and Dark Bluish Grey Wrinkles Pattern
 // 0 Name: 3626bpsp.dat
 // 0 Author: Evert-Jan Boer [ejboer]
-// 0 !LDRAW_ORG Part UPDATE 2025-05
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS BrickLink 3626pb0321, Emperor Palpatine, Rebrickable 3626bpr0552
-// 0 !KEYWORDS Set 10188, Set 8096, Star Wars
+// 0 !CATEGORY Minifig
+// 0 !KEYWORDS BrickLink 3626pb0321, Brickowl 812291, Brickset 10262
+// 0 !KEYWORDS Emperor Palpatine, Rebrickable 3626bpr0552, Set 10188, Set 8096
+// 0 !KEYWORDS Star Wars
 // 
 // 0 !HISTORY 2025-05-20 [notmaster] updated to use s\3626bs04, changed eye color, moved conds to subfile
 // 0 !HISTORY 2025-05-28 [OrionP] Official Update 2025-05
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\3626bs02.dat
   [1,16,0,0,0,1,0,0,0,1,0,0,0,1, ldraw_lib__s__3626bs02()],

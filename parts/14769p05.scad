@@ -7,17 +7,20 @@ function ldraw_lib__14769p05() = [
 // 0 Tile  2 x  2 Round with Round Underside Stud with White Dot Pattern
 // 0 Name: 14769p05.dat
 // 0 Author: Damien Roux [Darats]
-// 0 !LDRAW_ORG Part UPDATE 2016-01
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS BrickLink 14769pb026, Globert, Mixel, Rebrickable 14769pr1007
-// 0 !KEYWORDS Set 41533
+// 0 !CATEGORY Tile
+// 0 !KEYWORDS Bricklink 14769pb0026, Brickowl 513265, Brickset 19197, Globert
+// 0 !KEYWORDS Mixel, Rebrickable 14769pr1007, Set 41533
 // 
 // 0 !HISTORY 2016-12-31 [PTadmin] Official Update 2016-01
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\14769s01.dat

@@ -7,17 +7,20 @@ function ldraw_lib__76382p5n() = [
 // 0 Minifig Torso with Arms and Hands with Bright Light Orange Pineapples and Light Aqua Leaves Pattern
 // 0 Name: 76382p5n.dat
 // 0 Author: Philippe Hurbain [Philo]
-// 0 !LDRAW_ORG Shortcut UPDATE 2024-09
+// 0 !LDRAW_ORG Shortcut UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS Animal Crossing, Audie, Bricklink 973pb5760c01
-// 0 !KEYWORDS Rebrickable 973c76h40pr0001, Set 77052
+// 0 !CATEGORY Minifig
+// 0 !KEYWORDS Animal Crossing, Audie, Bricklink 973pb5760c01, Brickowl 126769
+// 0 !KEYWORDS Rebrickable 973c76h44pr0001, Set 77052
 // 
 // 0 !HISTORY 2024-10-27 [OrionP] Official Update 2024-09
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 973p5n.dat
   [1,16,0,0,0,1,0,0,0,1,0,0,0,1, ldraw_lib__973p5n()],

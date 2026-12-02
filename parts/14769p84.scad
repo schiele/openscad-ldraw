@@ -7,21 +7,24 @@ function ldraw_lib__14769p84() = [
 // 0 Tile  2 x  2 Round with Round Underside Stud with Sunny Side Up Egg, Noodles and Vegetables Pattern
 // 0 Name: 14769p84.dat
 // 0 Author: Gerald Lasser [GeraldLasser]
-// 0 !LDRAW_ORG Part UPDATE 2024-02
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS Bricklink 14769pb458, food, Monkie Kid, Rebrickable 14769pr1219
-// 0 !KEYWORDS Set 80026
+// 0 !CATEGORY Tile
+// 0 !KEYWORDS Bricklink 14769pb0458, Brickowl 452510, Brickset 79575, food
+// 0 !KEYWORDS Monkie Kid, Rebrickable 14769pr1219, Set 80026
 // 
 // 0 !HISTORY 2022-01-29 {LEGO Instructions App} Original part pattern
 // 0 !HISTORY 2022-01-29 [GeraldLasser] File preparation with Img4Dat for LDraw Parts Tracker
 // 0 !HISTORY 2022-07-18 [PTadmin] Official Update 2022-04
 // 0 !HISTORY 2024-03-23 [OrionP] Updated ring primitives
 // 0 !HISTORY 2024-03-24 [OrionP] Official Update 2024-02
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\14769s01.dat
   [1,16,0,0,0,1,0,0,0,1,0,0,0,1, ldraw_lib__s__14769s01()],

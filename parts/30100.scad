@@ -20,16 +20,21 @@ function ldraw_lib__30100() = [
 // 0 Panel Wall  3 x  6 x  6 Double Wedge with Window
 // 0 Name: 30100.dat
 // 0 Author: Philippe Hurbain [Philo]
-// 0 !LDRAW_ORG Part UPDATE 2012-02
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
+// 0 !CATEGORY Panel
+// 0 !KEYWORDS Brickowl 220448
+// 
 // 0 !HISTORY 2012-01-31 {LEGO Digital Designer} Original part shape
 // 0 !HISTORY 2012-01-31 [Philo] File preparation for LDraw Parts Tracker
 // 0 !HISTORY 2012-08-09 [PTadmin] Official Update 2012-02
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 130 -10 -20 0 0 0 0 14 0 1 0 rect.dat

@@ -6,17 +6,20 @@ function ldraw_lib__44375aps3() = [
 // 0 Dish  6 x  6 Inverted Hollow Studs with SW Sith Infiltrator Pattern
 // 0 Name: 44375aps3.dat
 // 0 Author: Philippe Hurbain [Philo]
-// 0 !LDRAW_ORG Part UPDATE 2019-01
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS BrickLink 44375apb06, Radar Dish, Rebrickable 44375apr0008, Round
-// 0 !KEYWORDS set 7663, Space, Star Wars
+// 0 !CATEGORY Dish
+// 0 !KEYWORDS BrickLink 44375apb06, Brickowl 514561, Brickset 60487, Radar Dish
+// 0 !KEYWORDS Rebrickable 44375apr0008, Round, set 7663, Space, Star Wars
 // 
 // 0 !HISTORY 2019-06-28 [PTadmin] Official Update 2019-01
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\44375s01.dat

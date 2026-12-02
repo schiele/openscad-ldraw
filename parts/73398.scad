@@ -5,16 +5,20 @@ function ldraw_lib__73398() = [
 // 0 Wheel Rim 41 x 75 with  5 Spokes and  3 Pins #1 (Left)
 // 0 Name: 73398.dat
 // 0 Author: Jens Brühl [jb70]
-// 0 !LDRAW_ORG Part UPDATE 2024-01
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS 75 x 41, BrickLink 80281, Daytona, Ferrari, set 42143
+// 0 !CATEGORY Wheel
+// 0 !KEYWORDS 75 x 41, BrickLink 80281, Brickowl 1019801, Daytona, Ferrari
+// 0 !KEYWORDS Rebrickable 80281, set 42143
 // 
 // 0 !HISTORY 2024-01-29 [OrionP] Official Update 2024-01
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\73398s01.dat

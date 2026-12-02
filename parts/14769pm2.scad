@@ -5,16 +5,20 @@ function ldraw_lib__14769pm2() = [
 // 0 Tile  2 x  2 Round with Round Underside Stud with Earth Element Pattern
 // 0 Name: 14769pm2.dat
 // 0 Author: Rolf Osterthun [Rolf]
-// 0 !LDRAW_ORG Part UPDATE 2016-01
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS BrickLink 14769pb033, Elves, Rebrickable 14769pr1016, Set 41075
+// 0 !CATEGORY Tile
+// 0 !KEYWORDS Bricklink 14769pb0033, Brickowl 240042, Brickset 20299, Elves
+// 0 !KEYWORDS Rebrickable 14769pr1016, Set 41075
 // 
 // 0 !HISTORY 2016-12-31 [PTadmin] Official Update 2016-01
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\14769s01.dat

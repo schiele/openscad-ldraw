@@ -4,18 +4,22 @@ function ldraw_lib__3008p09() = [
 // 0 Brick  1 x  8 with Violet Thin "RESTAURANT" Pattern
 // 0 Name: 3008p09.dat
 // 0 Author: Tore Eriksson [Tore_Eriksson]
-// 0 !LDRAW_ORG Part UPDATE 2025-09
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS BrickLink crssprt01pb51, Rebrickable 3008apr0030, Set DATABASE
+// 0 !CATEGORY Brick
+// 0 !KEYWORDS Bricklink crssprt01pb051, Brickowl 218702, Rebrickable 3008apr0030
+// 0 !KEYWORDS Set DATABASE
 // 
 // 0 !HISTORY 2019-06-28 [PTadmin] Official Update 2019-01
 // 0 !HISTORY 2025-09-27 [OrionP] Changed winding to CCW
 // 0 !HISTORY 2025-09-29 [OrionP] Official Update 2025-09
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\3008s01.dat
   [1,16,0,0,0,1,0,0,0,1,0,0,0,1, ldraw_lib__s__3008s01()],

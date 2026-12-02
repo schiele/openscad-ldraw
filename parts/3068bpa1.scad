@@ -4,17 +4,20 @@ function ldraw_lib__3068bpa1() = [
 // 0 Tile  2 x  2 with Silver and Orange Circular Pattern
 // 0 Name: 3068bpa1.dat
 // 0 Author: Mikkel Bech Jensen [gaia]
-// 0 !LDRAW_ORG Part UPDATE 2017-01
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS Aquazone, BrickLink 3068px14, Hydronauts, Rebrickable 3068bpr9881
-// 0 !KEYWORDS Set 5382, Stingrays
+// 0 !CATEGORY Tile
+// 0 !KEYWORDS Aquazone, BrickLink 3068px14, Brickowl 394420, Hydronauts
+// 0 !KEYWORDS Rebrickable 3068bpr9881, Set 5382, Stingrays
 // 
 // 0 !HISTORY 2017-12-30 [PTadmin] Official Update 2017-01
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\3068bs01.dat

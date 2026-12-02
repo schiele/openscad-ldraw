@@ -5,17 +5,20 @@ function ldraw_lib__3068bpge() = [
 // 0 Tile  2 x  2 with Gold and Magenta Cushion Pattern
 // 0 Name: 3068bpge.dat
 // 0 Author: Takeshi Takahashi [RainbowDolphin]
-// 0 !LDRAW_ORG Part UPDATE 2025-06
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS Aurora, Bricklink 3068pb0898, Disney Princess
-// 0 !KEYWORDS Rebrickable 3068bpr0244, Set 41060, Sleeping Beauty
+// 0 !CATEGORY Tile
+// 0 !KEYWORDS Aurora, Bricklink 3068pb0898, Brickowl 459595, Brickset 19884
+// 0 !KEYWORDS Disney Princess, Rebrickable 3068bpr0244, Set 41060, Sleeping Beauty
 // 
 // 0 !HISTORY 2025-06-26 [OrionP] Official Update 2025-06
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\3068bs01.dat
   [1,16,0,0,0,1,0,0,0,1,0,0,0,1, ldraw_lib__s__3068bs01()],

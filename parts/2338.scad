@@ -4,7 +4,7 @@ function ldraw_lib__2338() = [
 // 0 Minifig Hat High Cone Shaped
 // 0 Name: 2338.dat
 // 0 Author: Philippe Hurbain [Philo]
-// 0 !LDRAW_ORG Part UPDATE 2012-03
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
@@ -12,11 +12,13 @@ function ldraw_lib__2338() = [
   [0,"BFC","CCW"],
 // 
 // 0 !CATEGORY Minifig Headwear
-// 0 !KEYWORDS Hennin
+// 0 !KEYWORDS Brickowl 672773, Hennin
 // 
 // 0 !HISTORY 2010-02-09 {LEGO Universe Team} Original part shape
 // 0 !HISTORY 2010-02-21 [Philo] File preparation for LDraw Parts Tracker
 // 0 !HISTORY 2012-12-28 [PTadmin] Official Update 2012-03
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\2338s01.dat

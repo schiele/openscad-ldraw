@@ -12,7 +12,7 @@ function ldraw_lib__92259() = [
 // 0 Figure Friends Hair Short, Bob Cut
 // 0 Name: 92259.dat
 // 0 Author: Philippe Hurbain [Philo]
-// 0 !LDRAW_ORG Part UPDATE 2013-02
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 !HELP Top accessory position: Y = -11.2
@@ -22,7 +22,12 @@ function ldraw_lib__92259() = [
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
+// 0 !CATEGORY Figure
+// 0 !KEYWORDS Brickowl 671758
+// 
 // 0 !HISTORY 2013-12-23 [PTadmin] Official Update 2013-02
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 0 BFC INVERTNEXT

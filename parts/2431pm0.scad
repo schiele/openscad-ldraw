@@ -4,16 +4,20 @@ function ldraw_lib__2431pm0() = [
 // 0 Tile  1 x  4 with Ruler and Golden Trim Pattern
 // 0 Name: 2431pm0.dat
 // 0 Author: Gerald Lasser [GeraldLasser]
-// 0 !LDRAW_ORG Part UPDATE 2015-01
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS BrickLink 2431pb370, Elves, Rebrickable 2431pr0078, Set 41071
+// 0 !CATEGORY Tile
+// 0 !KEYWORDS Bricklink 2431pb0370, Brickowl 42087, Brickset 20307, Elves
+// 0 !KEYWORDS Rebrickable 2431pr0078, Set 41071
 // 
 // 0 !HISTORY 2015-10-11 [PTadmin] Official Update 2015-01
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 0 // Subfile

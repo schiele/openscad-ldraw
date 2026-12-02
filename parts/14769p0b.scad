@@ -5,14 +5,15 @@ function ldraw_lib__14769p0b() = [
 // 0 Tile  2 x  2 Round with Round Underside Stud with Dart Board Pattern
 // 0 Name: 14769p0b.dat
 // 0 Author: Willy Tschager [Holly-Wood]
-// 0 !LDRAW_ORG Part UPDATE 2025-12
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS Bricklink 14769pb024, Brickowl 729259, Brickset 19603
+// 0 !CATEGORY Tile
+// 0 !KEYWORDS Bricklink 14769pb0024, Brickowl 729259, Brickset 19603
 // 0 !KEYWORDS Rebrickable 14769pr1010, set 10246, set 10292, set 30530, set 75827
 // 
 // 0 !HISTORY 2018-12-08 [PTadmin] Official Update 2018-02
@@ -20,6 +21,8 @@ function ldraw_lib__14769p0b() = [
 // 0 !HISTORY 2025-11-30 [OrionP] Official Update 2025-11
 // 0 !HISTORY 2025-12-25 [OrionP] Minor header edits
 // 0 !HISTORY 2025-12-25 [OrionP] Official Update 2025-12
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 0 // Subpart
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\14769s01.dat

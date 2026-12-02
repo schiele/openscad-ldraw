@@ -12,6 +12,7 @@ function ldraw_lib__6141875e() = [
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
+// 0 !CATEGORY Sticker
 // 0 !KEYWORDS Bricklink 75875stk01, Brickowl 53567, Rebrickable 24760, Set 75875
 // 0 !KEYWORDS Speed Champions
 // 

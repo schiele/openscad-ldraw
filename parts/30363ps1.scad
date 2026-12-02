@@ -5,21 +5,25 @@ function ldraw_lib__30363ps1() = [
 // 0 Slope Brick 18  4 x  2 with Orange and Grey Rectangles Pattern
 // 0 Name: 30363ps1.dat
 // 0 Author: John Riley [jriley]
-// 0 !LDRAW_ORG Part UPDATE 2010-02
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS BrickLink 30363px1, Dack Ralter, Empire Strikes Back, Episode Five
-// 0 !KEYWORDS Hoth, ice planet, Luke Skywalker, Rebel Alliance
-// 0 !KEYWORDS Rebrickable 30363pr0012, set 7130, Snowspeeder, Star Wars
+// 0 !CATEGORY Slope
+// 0 !KEYWORDS BrickLink 30363px1, Brickowl 194052, Dack Ralter
+// 0 !KEYWORDS Empire Strikes Back, Episode Five, Hoth, ice planet, Luke Skywalker
+// 0 !KEYWORDS Rebel Alliance, Rebrickable 30363pr0012, set 7130, Snowspeeder
+// 0 !KEYWORDS Star Wars
 // 
 // 0 !CMDLINE -c7
 // 
 // 0 !HISTORY 2006-07-31 [WilliamH] Inlined sub-pattern
 // 0 !HISTORY 2010-07-05 [PTadmin] Official Update 2010-02
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\30363s01.dat

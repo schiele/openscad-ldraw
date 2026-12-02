@@ -5,17 +5,21 @@ function ldraw_lib__44293() = [
 // 0 Wheel 14 x 29 Smooth with Black Tyre (Complete)
 // 0 Name: 44293.dat
 // 0 Author: Sven Moritz Hein [smhltec]
-// 0 !LDRAW_ORG Shortcut UPDATE 2012-02
+// 0 !LDRAW_ORG Shortcut UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS BrickLink 44293c01, Racers, Rebrickable 44293c01, Zonic Strike
+// 0 !CATEGORY Wheel
+// 0 !KEYWORDS Bricklink 47481pb01, Brickowl 136103, Brickset 47481, Racers
+// 0 !KEYWORDS Rebrickable 44293c01, Zonic Strike
 // 
 // 0 !HISTORY 2007-06-22 [mikeheide] made BFC
 // 0 !HISTORY 2012-08-09 [PTadmin] Official Update 2012-02
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 u9030.dat

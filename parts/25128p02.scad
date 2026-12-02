@@ -5,20 +5,24 @@ function ldraw_lib__25128p02() = [
 // 0 Minifig Baby Body with Yellow Hands and Bib with Elephant Pattern
 // 0 Name: 25128p02.dat
 // 0 Author: Philippe Hurbain [Philo]
-// 0 !LDRAW_ORG Part UPDATE 2022-05
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS Bricklink 25128pb002, Rebrickable 25128c01pr0001, Set 71013, Toddler
+// 0 !CATEGORY Minifig
+// 0 !KEYWORDS Bricklink 25128pb002, Brickowl 45739, Rebrickable 25128pat0001pr0001
+// 0 !KEYWORDS Set 71013, Toddler
 // 
 // 0 !HISTORY 2016-10-05 {LEGO Digital Designer} Original part shape
 // 0 !HISTORY 2016-10-12 [Philo] File preparation for LDraw Parts Tracker
 // 0 !HISTORY 2018-12-08 [PTadmin] Official Update 2018-02
 // 0 !HISTORY 2022-05-08 [OrionP] Renumber from 25126p02
 // 0 !HISTORY 2022-09-15 [PTadmin] Official Update 2022-05
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\25128s01.dat

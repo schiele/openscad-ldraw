@@ -16,18 +16,23 @@ function ldraw_lib__85970() = [
 // 0 Slope Brick Curved  1 x  8 with Plate  1 x  2
 // 0 Name: 85970.dat
 // 0 Author: Joerg Sommerer [Brickaneer]
-// 0 !LDRAW_ORG Part UPDATE 2022-03
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
+// 0 !CATEGORY Slope
+// 0 !KEYWORDS Brickowl 138832
+// 
 // 0 !HISTORY 2010-07-05 [PTadmin] Official Update 2010-02
 // 0 !HISTORY 2013-09-10 [cwdee] Adjusted description
 // 0 !HISTORY 2013-12-23 [PTadmin] Official Update 2013-02
 // 0 !HISTORY 2020-12-12 [Sirio] Fixed overlapping
 // 0 !HISTORY 2022-05-07 [PTadmin] Official Update 2022-03
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 0 // Subparts

@@ -11,18 +11,21 @@ function ldraw_lib__6032() = [
 // 0 Brick  2 x  3 x  1.667 Octagonal Offset
 // 0 Name: 6032.dat
 // 0 Author: Rolf Osterthun [Rolf]
-// 0 !LDRAW_ORG Part UPDATE 2022-02
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS Aquazone, pipe, sloped
+// 0 !CATEGORY Brick
+// 0 !KEYWORDS Aquazone, Brickowl 942024, pipe, sloped
 // 
 // 0 !HISTORY 2011-12-29 [PTadmin] Official Update 2011-02
 // 0 !HISTORY 2021-12-29 [MagFors] Reshaped axlehole
 // 0 !HISTORY 2022-03-06 [PTadmin] Official Update 2022-02
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\6032s01.dat

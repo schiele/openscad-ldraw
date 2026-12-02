@@ -6,16 +6,20 @@ function ldraw_lib__821420a() = [
 // 0 Sticker  0.8 x  1.85 with Black Oval
 // 0 Name: 821420a.dat
 // 0 Author: Max Martin Richter [MMR1988]
-// 0 !LDRAW_ORG Part UPDATE 2013-02
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS basin, set 10002, set 4547, sink
+// 0 !CATEGORY Sticker
+// 0 !KEYWORDS basin, Bricklink 10002stk01, Brickowl 279427, Rebrickable 821420
+// 0 !KEYWORDS set 10002, set 4547, sink
 // 
 // 0 !HISTORY 2013-12-23 [PTadmin] Official Update 2013-02
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 -0.25 0 18.5 0 0 0 0.25 0 0 0 -8 box5-12.dat

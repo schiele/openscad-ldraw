@@ -13,7 +13,6 @@ function ldraw_lib__4286d0b() = [
   [0,"BFC","CCW"],
 // 
 // 0 !CATEGORY Sticker Shortcut
-// 
 // 0 !KEYWORDS Baja blaster, Bricklink 4286pb005, Desert racer, Dune buggy
 // 0 !KEYWORDS Set 8818, Technic
 // 

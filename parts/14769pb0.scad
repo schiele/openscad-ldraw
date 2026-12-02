@@ -5,16 +5,20 @@ function ldraw_lib__14769pb0() = [
 // 0 Tile  2 x  2 Round with Round Underside Stud with Black Batman Logo Pattern
 // 0 Name: 14769pb0.dat
 // 0 Author: Gerald Lasser [GeraldLasser]
-// 0 !LDRAW_ORG Part UPDATE 2018-02
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS Bricklink 14769pb120, Rebrickable 14769pr1050, Set 10724
+// 0 !CATEGORY Tile
+// 0 !KEYWORDS Bricklink 14769pb0120, Brickowl 810751, Brickset 26619
+// 0 !KEYWORDS Rebrickable 14769pr1050, Set 10724
 // 
 // 0 !HISTORY 2018-12-08 [PTadmin] Official Update 2018-02
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\14769s01.dat

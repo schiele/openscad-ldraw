@@ -16,15 +16,20 @@ function ldraw_lib__30262() = [
 // 0 Car Base  4 x 14 x  1.667
 // 0 Name: 30262.dat
 // 0 Author: William Howard [WilliamH]
-// 0 !LDRAW_ORG Part UPDATE 2014-02
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
+// 0 !CATEGORY Car
+// 0 !KEYWORDS Brickowl 331272
+// 
 // 0 !HISTORY 2012-05-06 [MagFors] Added missing cavity under stud2 pairs
 // 0 !HISTORY 2014-12-23 [PTadmin] Official Update 2014-02
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 -100 0 0 1 0 0 0 1 0 0 0 1 s\30235s01.dat

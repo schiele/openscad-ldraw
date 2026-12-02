@@ -8,18 +8,21 @@ function ldraw_lib__2662() = [
 // 0 Door Frame  2 x 10 x 12
 // 0 Name: 2662.dat
 // 0 Author: Marek Idec [Maras]
-// 0 !LDRAW_ORG Part UPDATE 2010-03
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS Aquanauts, Arch
+// 0 !CATEGORY Door
+// 0 !KEYWORDS Aquanauts, Arch, Brickowl 803909
 // 
 // 0 !HISTORY 2006-08-07 [WilliamH] Fixed origin and stud orientation
 // 0 !HISTORY 2010-05-08 [cwdee] Further adjusted origin
 // 0 !HISTORY 2010-12-31 [PTadmin] Official Update 2010-03
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 0 // Studs

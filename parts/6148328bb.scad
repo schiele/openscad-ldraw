@@ -10,17 +10,20 @@ function ldraw_lib__6148328bb() = [
 // 0 Sticker  0.8 x  1.8 with White Adidas Logo on Black Background
 // 0 Name: 6148328bb.dat
 // 0 Author: Massimo Maso [Sirio]
-// 0 !LDRAW_ORG Part UPDATE 2024-09
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS 919, Bricklink 75876stk01, Brickowl 852010, Hybrid, Pit Lane
+// 0 !CATEGORY Sticker
+// 0 !KEYWORDS 919, Bricklink 75876stk01, Brickowl 333459, Hybrid, Pit Lane
 // 0 !KEYWORDS Rebrickable 26357, set 75876, Speed Champions
 // 
 // 0 !HISTORY 2024-10-27 [OrionP] Official Update 2024-09
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 0 // Logo primitive
 // 1 15 0 -.25 -3.955 .7 0 0 0 1 0 0 0 .7 logo-adidas-text.dat

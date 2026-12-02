@@ -7,19 +7,23 @@ function ldraw_lib__3626cpsi() = [
 // 0 Minifig Head with SW Dark Bluish Grey Chin Strap, Stern Eyebrows / Black Goggles 2-Sided Pattern
 // 0 Name: 3626cpsi.dat
 // 0 Author: Gerald Lasser [GeraldLasser]
-// 0 !LDRAW_ORG Part UPDATE 2018-02
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS BrickLink 3626pb0680, Death Star Trooper, Imperial AT-ST Driver
-// 0 !KEYWORDS Imperial Officer, Rebrickable 3626bpr0924, Set 9492, Star Wars
+// 0 !CATEGORY Minifig
+// 0 !KEYWORDS BrickLink 3626pb0680, Brickowl 535248, Brickset 73649
+// 0 !KEYWORDS Death Star Trooper, Imperial AT-ST Driver, Imperial Officer
+// 0 !KEYWORDS Rebrickable 3626bpr0924, Set 9492, Star Wars
 // 
 // 0 !CMDLINE -c78
 // 
 // 0 !HISTORY 2018-12-08 [PTadmin] Official Update 2018-02
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\3626cs02.dat

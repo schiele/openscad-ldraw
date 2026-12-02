@@ -13,7 +13,7 @@ function ldraw_lib__6141875j() = [
 // 0 Sticker  0.9 x  1.8 with Black Air Vent on Blue Background Right
 // 0 Name: 6141875j.dat
 // 0 Author: Massimo Maso [Sirio]
-// 0 !LDRAW_ORG Part UPDATE 2026-10
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
@@ -21,12 +21,14 @@ function ldraw_lib__6141875j() = [
   [0,"BFC","CCW"],
 // 
 // 0 !CATEGORY Sticker
-// 0 !KEYWORDS Bricklink 75875stk01, Brickowl 63567, F-150, Ford, Raptor
+// 0 !KEYWORDS Bricklink 75875stk01, Brickowl 53567, F-150, Ford, Raptor
 // 0 !KEYWORDS Rebrickable 24760, Set 75875, Speed Champions
 // 
 // 0 !HISTORY 2022-12-20 [PTadmin] Official Update 2022-06
 // 0 !HISTORY 2026-04-17 [Sirio] Introduced stickerback and adapted top face
 // 0 !HISTORY 2026-10-26 [OrionP] Official Update 2026-10
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 0 // Stickerback
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\stickerback009x018.dat

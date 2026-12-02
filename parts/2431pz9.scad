@@ -4,19 +4,22 @@ function ldraw_lib__2431pz9() = [
 // 0 Tile  1 x  4 with Medium Nougat Lightning Shape Pattern
 // 0 Name: 2431pz9.dat
 // 0 Author: Vincent Messenet [Cheenzo]
-// 0 !LDRAW_ORG Part UPDATE 2020-01
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS Brickheadz, bricklink 2431pb527, Harry Potter
-// 0 !KEYWORDS Rebrickable 2431pr0131, scar, Set 41615, zig zag
+// 0 !CATEGORY Tile
+// 0 !KEYWORDS Brickheadz, Bricklink 2431pb0527, Brickowl 500928, Brickset 104423
+// 0 !KEYWORDS Harry Potter, Rebrickable 2431pr0131, scar, Set 41615, zig zag
 // 
 // 0 !HISTORY 2019-06-28 [PTadmin] Official Update 2019-01
 // 0 !HISTORY 2020-05-10 [cwdee] Update colour name in description
 // 0 !HISTORY 2020-06-28 [PTadmin] Official Update 2020-01
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\2431s01.dat

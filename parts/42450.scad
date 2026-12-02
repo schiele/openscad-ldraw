@@ -4,7 +4,7 @@ function ldraw_lib__42450() = [
 // 0 Minifig Cape Cloth with Pointed Ends and Collar
 // 0 Name: 42450.dat
 // 0 Author: Philippe Hurbain [Philo]
-// 0 !LDRAW_ORG Part UPDATE 2019-01
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
@@ -12,9 +12,11 @@ function ldraw_lib__42450() = [
   [0,"BFC","CCW"],
 // 
 // 0 !CATEGORY Minifig Neckwear
-// 0 !KEYWORDS Cloak, Dracula, vampire
+// 0 !KEYWORDS Bricklink 43906, Brickowl 480836, Cloak, Dracula, vampire
 // 
 // 0 !HISTORY 2019-06-28 [PTadmin] Official Update 2019-01
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 -1 0 0 0 1 s\42450s01.dat

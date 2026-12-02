@@ -21,18 +21,22 @@ function ldraw_lib__2431pt6() = [
 // 0 Tile  1 x  4 with "S CU 6000" License Plate Pattern
 // 0 Name: 2431pt6.dat
 // 0 Author: Ulrich Röder [UR]
-// 0 !LDRAW_ORG Part UPDATE 2022-01
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS Bricklink 2431pb676, Porsche, Rebrickable 2431pr0166, Set 10295
+// 0 !CATEGORY Tile
+// 0 !KEYWORDS Bricklink 2431pb0676, Brickowl 612020, Brickset 78249, Porsche
+// 0 !KEYWORDS Rebrickable 2431pr0166, Set 10295
 // 
 // 0 !CMDLINE -c15
 // 
 // 0 !HISTORY 2022-01-14 [PTadmin] Official Update 2022-01
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\2431s01.dat

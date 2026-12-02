@@ -4,16 +4,20 @@ function ldraw_lib__821420c() = [
 // 0 Sticker  1.1 x  2.9 with Blue Sitting Person Icon
 // 0 Name: 821420c.dat
 // 0 Author: Gerald Lasser [GeraldLasser]
-// 0 !LDRAW_ORG Part UPDATE 2014-02
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS Metroliner, set 10002, set 4547, Train
+// 0 !CATEGORY Sticker
+// 0 !KEYWORDS Bricklink 10002stk01, Brickowl 279427, Metroliner
+// 0 !KEYWORDS Rebrickable 821420, set 10002, set 4547, Train
 // 
 // 0 !HISTORY 2014-12-23 [PTadmin] Official Update 2014-02
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 -0.25 0 29 0 0 0 0.25 0 0 0 11 box5-12.dat

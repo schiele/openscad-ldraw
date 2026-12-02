@@ -4,16 +4,20 @@ function ldraw_lib__3039p16() = [
 // 0 Slope Brick 45  2 x  2 with Headlights Pattern
 // 0 Name: 3039p16.dat
 // 0 Author: Victor Di Rienzo [tatubias]
-// 0 !LDRAW_ORG Part UPDATE 2019-02
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS BrickLink 3039pb012, Rebrickable 3039pr9983, set 6330
+// 0 !CATEGORY Slope
+// 0 !KEYWORDS BrickLink 3039pb012, Brickowl 658872, Rebrickable 3039pr9983
+// 0 !KEYWORDS set 6330
 // 
 // 0 !HISTORY 2019-09-09 [PTadmin] Official Update 2019-02
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\3039s01.dat

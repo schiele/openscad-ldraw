@@ -10,7 +10,7 @@ function ldraw_lib__74781_f1() = [
 // 0 Monorail Track Point Left (Straight)
 // 0 Name: 74781-f1.dat
 // 0 Author: Mikkel Bech Jensen [gaia]
-// 0 !LDRAW_ORG Shortcut UPDATE 2020-03
+// 0 !LDRAW_ORG Shortcut UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 !HELP Use the following transformation matrices for
@@ -22,13 +22,16 @@ function ldraw_lib__74781_f1() = [
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS Airport Shuttle, BrickLink 2890, Rebrickable 2890, Set 6347
-// 0 !KEYWORDS Set 6991, Unitron
+// 0 !CATEGORY Monorail
+// 0 !KEYWORDS Airport Shuttle, Bricklink 2886c01, Brickowl 107345
+// 0 !KEYWORDS Rebrickable 2886c01, Set 6347, Set 6991, Unitron
 // 
 // 0 !HISTORY 2020-02-02 [Holly-Wood] Fixed collision
 // 0 !HISTORY 2020-09-05 [PTadmin] Official Update 2020-02
 // 0 !HISTORY 2020-11-15 [cwdee] Update description
 // 0 !HISTORY 2020-12-29 [PTadmin] Official Update 2020-03
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 0 // Bottom

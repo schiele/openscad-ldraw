@@ -4,17 +4,20 @@ function ldraw_lib__4162p1g() = [
 // 0 Tile  1 x  8 with "Shanghai" Pattern
 // 0 Name: 4162p1g.dat
 // 0 Author: Vincent Messenet [Cheenzo]
-// 0 !LDRAW_ORG Part UPDATE 2019-02
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS Architecture, BrickLink 4162pb181, Rebrickable 4162pr0058, Set 21039
-// 0 !KEYWORDS Skyline
+// 0 !CATEGORY Tile
+// 0 !KEYWORDS Architecture, BrickLink 4162pb181, Brickowl 328390, Brickset 37065
+// 0 !KEYWORDS Rebrickable 4162pr0058, Set 21039, Skyline
 // 
 // 0 !HISTORY 2019-09-09 [PTadmin] Official Update 2019-02
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 0 // Produced by txt2dat, Copyright 2005-2007, 2009 R. Crawford

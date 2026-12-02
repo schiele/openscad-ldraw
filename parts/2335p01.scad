@@ -4,14 +4,15 @@ function ldraw_lib__2335p01() = [
 // 0 Flag  2 x  2 with Diver Pattern
 // 0 Name: 2335p01.dat
 // 0 Author: Thomas Burger [grapeape]
-// 0 !LDRAW_ORG Part UPDATE 2009-01
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS A, alfa, code, Rebrickable 2335pr0003, Set 5389
+// 0 !CATEGORY Flag
+// 0 !KEYWORDS A, alfa, Brickowl 107968, code, Rebrickable 2335pr0003, Set 5389
 // 
 // 0 !HISTORY 1998-03-23 [PTadmin] Official Update 1998-03
 // 0 !HISTORY 1998-07-15 [PTadmin] Official Update 1998-07
@@ -20,6 +21,8 @@ function ldraw_lib__2335p01() = [
 // 0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
 // 0 !HISTORY 2008-07-07 [nielsk] Made BFC compliant (2005-11-10)
 // 0 !HISTORY 2009-05-02 [PTadmin] Official Update 2009-01
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\2335s01.dat

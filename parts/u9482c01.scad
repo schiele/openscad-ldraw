@@ -11,14 +11,15 @@ function ldraw_lib__u9482c01() = [
 // 0 Electric Motor  4 x 12 x  3.333 Type 3  4.5V
 // 0 Name: u9482c01.dat
 // 0 Author: Alex Taylor [anathema]
-// 0 !LDRAW_ORG Shortcut UPDATE 2026-01
+// 0 !LDRAW_ORG Shortcut UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS Train
+// 0 !CATEGORY Electric
+// 0 !KEYWORDS Bricklink x469bopen, Brickowl 791918, Rebrickable upn0259c02, Train
 // 
 // 0 !CMDLINE -c0
 // 
@@ -29,6 +30,8 @@ function ldraw_lib__u9482c01() = [
 // 0 !HISTORY 2025-12-25 [OrionP] Official Update 2025-12
 // 0 !HISTORY 2026-01-29 [OrionP] Minor header edits
 // 0 !HISTORY 2026-01-29 [OrionP] Official Update 2026-01
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 u9483.dat
   [1,16,0,0,0,1,0,0,0,1,0,0,0,1, ldraw_lib__u9483()],

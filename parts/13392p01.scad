@@ -5,18 +5,22 @@ function ldraw_lib__13392p01() = [
 // 0 Animal Dolphin Jumping with Eyes and Eyelashes Pattern
 // 0 Name: 13392p01.dat
 // 0 Author: Philippe Hurbain [Philo]
-// 0 !LDRAW_ORG Part UPDATE 2016-01
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS BrickLink 13392pb01, Rebrickable 13392pr0001, Set 10723
+// 0 !CATEGORY Animal
+// 0 !KEYWORDS BrickLink 13392pb01, Brickowl 217531, Brickset 13987
+// 0 !KEYWORDS Rebrickable 13392pr0001, Set 10723
 // 
 // 0 !HISTORY 2013-08-30 {LEGO Digital Designer} Original part shape
 // 0 !HISTORY 2016-10-04 [Philo] File preparation for LDraw Parts Tracker
 // 0 !HISTORY 2016-12-31 [PTadmin] Official Update 2016-01
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\13392s01.dat

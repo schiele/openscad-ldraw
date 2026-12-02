@@ -4,15 +4,16 @@ function ldraw_lib__2507p01() = [
 // 0 Windscreen 10 x  4 x  2.333 Canopy with Silver Frame Pattern
 // 0 Name: 2507p01.dat
 // 0 Author: Steve Bliss [sbliss]
-// 0 !LDRAW_ORG Part UPDATE 2025-09
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS 5599, 5600, BrickLink 2507pb03, Model Team, Rebrickable 2507pr0001
-// 0 !KEYWORDS Set 5599
+// 0 !CATEGORY Windscreen
+// 0 !KEYWORDS 5599, 5600, BrickLink 2507pb03, Brickowl 501986, Model Team
+// 0 !KEYWORDS Rebrickable 2507pr0001, Set 5599
 // 
 // 0 !CMDLINE -c33
 // 
@@ -24,6 +25,8 @@ function ldraw_lib__2507p01() = [
 // 0 !HISTORY 2013-07-21 [PTadmin] Official Update 2013-01
 // 0 !HISTORY 2025-09-27 [OrionP] Changed winding to CCW
 // 0 !HISTORY 2025-09-29 [OrionP] Official Update 2025-09
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\2507s01.dat
   [1,16,0,0,0,1,0,0,0,1,0,0,0,1, ldraw_lib__s__2507s01()],

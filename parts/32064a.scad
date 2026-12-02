@@ -9,14 +9,15 @@ function ldraw_lib__32064a() = [
 // 0 Technic Brick  1 x  2 with Axlehole with Open Sides and Stud Blocker
 // 0 Name: 32064a.dat
 // 0 Author: Lutz Uhlmann [El-Lutzo]
-// 0 !LDRAW_ORG Part UPDATE 2022-02
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS BrickLink 32064
+// 0 !CATEGORY Technic
+// 0 !KEYWORDS Brickowl 954975, Brickset 32064, Rebrickable 32064c
 // 
 // 0 !HISTORY 1998-02-12 [PTadmin] Official Update 1998-02
 // 0 !HISTORY 2002-08-31 [izanette] Modified with WINDZ for BFC compliance
@@ -29,6 +30,8 @@ function ldraw_lib__32064a() = [
 // 0 !HISTORY 2009-12-29 [PTadmin] Official Update 2009-03
 // 0 !HISTORY 2022-01-29 [MagFors] Reworked axlehole
 // 0 !HISTORY 2022-03-06 [PTadmin] Official Update 2022-02
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\32064s01.dat

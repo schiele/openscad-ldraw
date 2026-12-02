@@ -7,16 +7,20 @@ function ldraw_lib__3626cp8k() = [
 // 0 Minifig Head with Brown Eyebrows, Open Lopsided Grin and White Pupils Pattern (Hollow Stud)
 // 0 Name: 3626cp8k.dat
 // 0 Author: Evert-Jan Boer [ejboer]
-// 0 !LDRAW_ORG Part UPDATE 2017-01
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS BrickLink 3626pb0405, Rebrickable 3626cpr0645, set 10229
+// 0 !CATEGORY Minifig
+// 0 !KEYWORDS BrickLink 3626pb0405, Brickowl 18304, Brickset 88950
+// 0 !KEYWORDS Rebrickable 3626cpr0645, set 10229
 // 
 // 0 !HISTORY 2017-12-30 [PTadmin] Official Update 2017-01
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\3626cs02.dat

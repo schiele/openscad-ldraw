@@ -6,19 +6,22 @@ function ldraw_lib__2431p08() = [
 // 0 Tile  1 x  4 with "--3--" Pattern
 // 0 Name: 2431p08.dat
 // 0 Author: John Riley [jriley]
-// 0 !LDRAW_ORG Part UPDATE 2004-03
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS BrickLink 2431pb002, Race, Racer, Racing, Rebrickable 2431pr0023
-// 0 !KEYWORDS Set 1497
+// 0 !CATEGORY Tile
+// 0 !KEYWORDS Bricklink 2431pb0002, Brickowl 261251, Race, Racer, Racing
+// 0 !KEYWORDS Rebrickable 2431pr0023, Set 1497
 // 
 // 0 !HISTORY 2004-09-15 [PTadmin] Official Update 2004-03
 // 0 !HISTORY 2007-05-12 [PTadmin] Header formatted for Contributor Agreement
 // 0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\2431s01.dat

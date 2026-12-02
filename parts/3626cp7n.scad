@@ -6,17 +6,20 @@ function ldraw_lib__3626cp7n() = [
 // 0 Minifig Head with Reddish Brown Eyebrows, White Pupils, Lopsided Smile and Dimple Pattern
 // 0 Name: 3626cp7n.dat
 // 0 Author: Evert-Jan Boer [ejboer]
-// 0 !LDRAW_ORG Part UPDATE 2024-04
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS BrickLink 3626pb1286, Rebrickable 3626cpr1579, Set 10263, set 10266
-// 0 !KEYWORDS Set 10687, Set 10720
+// 0 !CATEGORY Minifig
+// 0 !KEYWORDS BrickLink 3626pb1286, Brickowl 1150718, Brickset 19546
+// 0 !KEYWORDS Rebrickable 3626cpr1579, Set 10263, set 10266, Set 10687, Set 10720
 // 
 // 0 !HISTORY 2024-05-28 [OrionP] Official Update 2024-04
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\3626cs01.dat

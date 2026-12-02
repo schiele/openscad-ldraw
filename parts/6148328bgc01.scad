@@ -14,6 +14,7 @@ function ldraw_lib__6148328bgc01() = [
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
+// 0 !CATEGORY Sticker
 // 0 !KEYWORDS 919, Bricklink 75876stk01, Brickowl 333459, Hybrid, Pit Lane
 // 0 !KEYWORDS Rebrickable 26357, set 75876, Speed Champions
 // 

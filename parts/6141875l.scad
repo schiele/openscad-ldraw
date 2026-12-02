@@ -11,6 +11,7 @@ function ldraw_lib__6141875l() = [
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
+// 0 !CATEGORY Sticker
 // 0 !KEYWORDS Bricklink 75875stk01, Brickowl 53567, F-150, Ford, Raptor
 // 0 !KEYWORDS Rebrickable 24760, Set 75875, Speed Champions
 // 

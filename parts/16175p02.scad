@@ -5,7 +5,7 @@ function ldraw_lib__16175p02() = [
 // 0 Minifig Construction Helmet with Medium Nougat Hair Short Pattern
 // 0 Name: 16175p02.dat
 // 0 Author: Magnus Forsberg [MagFors]
-// 0 !LDRAW_ORG Part UPDATE 2020-01
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
@@ -13,11 +13,14 @@ function ldraw_lib__16175p02() = [
   [0,"BFC","CCW"],
 // 
 // 0 !CATEGORY Minifig Headwear
-// 0 !KEYWORDS BrickLink 16175pb02, Rebrickable 16175pr0002, Set 71008-9
+// 0 !KEYWORDS BrickLink 16175pb02, Brickowl 280336, Rebrickable 16175pat0002
+// 0 !KEYWORDS Set 71008-9
 // 
 // 0 !HISTORY 2019-09-09 [PTadmin] Official Update 2019-02
 // 0 !HISTORY 2020-05-10 [cwdee] Update colour name in description
 // 0 !HISTORY 2020-06-28 [PTadmin] Official Update 2020-01
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\16175s01.dat

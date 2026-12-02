@@ -5,16 +5,20 @@ function ldraw_lib__2507p61() = [
 // 0 Windscreen 10 x  4 x  2.333 Canopy with Insectoids Silver & Copper Circuitry Pattern
 // 0 Name: 2507p61.dat
 // 0 Author: Mikkel Bech Jensen [gaia]
-// 0 !LDRAW_ORG Part UPDATE 2019-02
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS BrickLink 2507px1, Rebrickable 2507pr0005, Set 6919, Space
+// 0 !CATEGORY Windscreen
+// 0 !KEYWORDS BrickLink 2507px1, Brickowl 515571, Rebrickable 2507pr0005, Set 6919
+// 0 !KEYWORDS Space
 // 
 // 0 !HISTORY 2019-09-09 [PTadmin] Official Update 2019-02
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\2507s01.dat

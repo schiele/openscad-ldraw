@@ -12,16 +12,20 @@ function ldraw_lib__30602p01() = [
 // 0 Slope Brick Curved Top  2 x  2 x  1 with Dark Turquoise and Dark Pink Energy Bolt and Number '4' Pattern
 // 0 Name: 30602p01.dat
 // 0 Author: Bertrand Lequy [Berth]
-// 0 !LDRAW_ORG Part UPDATE 2024-09
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS Bricklink 30602pb115, Rebrickable 30602pr9999, set 60400
+// 0 !CATEGORY Slope
+// 0 !KEYWORDS Bricklink 30602pb115, Brickowl 846971, Rebrickable 30602pr0039
+// 0 !KEYWORDS set 60400
 // 
 // 0 !HISTORY 2024-10-27 [OrionP] Official Update 2024-09
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 0 // pattern line 265
 // 

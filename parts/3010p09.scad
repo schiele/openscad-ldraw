@@ -7,14 +7,15 @@ function ldraw_lib__3010p09() = [
 // 0 Brick  1 x  4 with Basic Car Taillights Black Bumper Pattern
 // 0 Name: 3010p09.dat
 // 0 Author: James Jessiman
-// 0 !LDRAW_ORG Part UPDATE 2018-02
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS Rebrickable 3010pr9974, Set 1067
+// 0 !CATEGORY Brick
+// 0 !KEYWORDS Brickowl 166953, Rebrickable 3010apr0012, Set 1067
 // 
 // 0 !HISTORY 2007-06-06 [PTadmin] Header formatted for Contributor Agreement
 // 0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
@@ -23,6 +24,8 @@ function ldraw_lib__3010p09() = [
 // 0 !HISTORY 2011-07-25 [PTadmin] Official Update 2011-01
 // 0 !HISTORY 2018-04-30 [cwdee] Update description
 // 0 !HISTORY 2018-12-08 [PTadmin] Official Update 2018-02
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\3010s01.dat

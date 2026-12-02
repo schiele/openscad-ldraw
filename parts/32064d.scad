@@ -13,16 +13,19 @@ function ldraw_lib__32064d() = [
 // 0 Technic Brick  1 x  2 with Semi-Reduced Axlehole
 // 0 Name: 32064d.dat
 // 0 Author: Magnus Forsberg [MagFors]
-// 0 !LDRAW_ORG Part UPDATE 2022-03
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS BrickLink 32064, Rebrickable 32064b
+// 0 !CATEGORY Technic
+// 0 !KEYWORDS BrickLink 32064, Brickowl 844353, Rebrickable 32064b
 // 
 // 0 !HISTORY 2022-05-07 [PTadmin] Official Update 2022-03
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\32064s01.dat

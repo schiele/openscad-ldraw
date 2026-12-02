@@ -6,16 +6,20 @@ function ldraw_lib__3039pch() = [
 // 0 Slope Brick 45  2 x  2 with Aquazone Control Panel Pattern - Red/Black Panel with Light Turquoise Gridline Pattern
 // 0 Name: 3039pch.dat
 // 0 Author: Graham Wilkes [remorse]
-// 0 !LDRAW_ORG Part UPDATE 2017-01
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS BrickLink 3039pb019, Rebrickable 3039pr9980, Set 5160
+// 0 !CATEGORY Slope
+// 0 !KEYWORDS BrickLink 3039pb019, Brickowl 239803, Rebrickable 3039pr9980
+// 0 !KEYWORDS Set 5160
 // 
 // 0 !HISTORY 2017-12-30 [PTadmin] Official Update 2017-01
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\3039s01.dat

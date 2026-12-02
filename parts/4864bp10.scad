@@ -5,15 +5,17 @@ function ldraw_lib__4864bp10() = [
 // 0 Panel  1 x  2 x  2 Hollow Stud with Red/White/Blue Left Pattern
 // 0 Name: 4864bp10.dat
 // 0 Author: Thomas Burger [grapeape]
-// 0 !LDRAW_ORG Part UPDATE 2004-03
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS Metroliner Club Car, racing stripes, Rebrickable 4864bpr0003, red
-// 0 !KEYWORDS set 10002, Train, white and blue stripes
+// 0 !CATEGORY Panel
+// 0 !KEYWORDS Brickowl 252712, Metroliner Club Car, racing stripes
+// 0 !KEYWORDS Rebrickable 4864bpr0003, red, set 10002, Train
+// 0 !KEYWORDS white and blue stripes
 // 
 // 0 !PREVIEW 16 0 0 0 -1 0 0 0 1 0 0 0 -1
 // 
@@ -21,6 +23,8 @@ function ldraw_lib__4864bp10() = [
 // 0 !HISTORY 2004-09-15 [PTadmin] Official Update 2004-03
 // 0 !HISTORY 2007-07-09 [PTadmin] Header formatted for Contributor Agreement
 // 0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\4864s01.dat

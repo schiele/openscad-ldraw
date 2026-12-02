@@ -5,19 +5,23 @@ function ldraw_lib__925p0b() = [
 // 0 Brick  1 x  8 with VW Logo and "FÖRSÄLJNING" Bold Pattern
 // 0 Name: 925p0b.dat
 // 0 Author: J.C. Tchang [tchang]
-// 0 !LDRAW_ORG Part UPDATE 2014-01
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS BrickLink 3008pb073, Rebrickable 3008pr0060, Set 1307-1-DBASE
+// 0 !CATEGORY Brick
+// 0 !KEYWORDS Bricklink crssprt01pb074, Brickowl 661035, Rebrickable 3008pr0060
+// 0 !KEYWORDS Set 1307-1-DBASE
 // 
 // 0 !HISTORY 2014-01-06 [tchang] Change Underside without Center Studs
 // 0 !HISTORY 2014-01-28 [tchang] Suppress quad overlapping inside R
 // 0 !HISTORY 2014-02-01 [tchang] Change reference Logo
 // 0 !HISTORY 2014-06-21 [PTadmin] Official Update 2014-01
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\925s01.dat

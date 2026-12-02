@@ -5,17 +5,20 @@ function ldraw_lib__69938p02() = [
 // 0 Minifig Hat Beekeeper with Molded Trans-Black Visor Pattern
 // 0 Name: 69938p02.dat
 // 0 Author: Philippe Hurbain [Philo]
-// 0 !LDRAW_ORG Part UPDATE 2026-04
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS BrickLink 69938pb01, Brickowl 776044, Brickset 69938
-// 0 !KEYWORDS Rebrickable 69938pat0001, Set 45669
+// 0 !CATEGORY Minifig
+// 0 !KEYWORDS BrickLink 69938pb02, Brickowl 1000749, Brickset 69938
+// 0 !KEYWORDS Rebrickable 69938pat0002, Set 45669
 // 
 // 0 !HISTORY 2026-04-27 [OrionP] Official Update 2026-04
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\69938s01.dat
   [1,16,0,0,0,1,0,0,0,1,0,0,0,1, ldraw_lib__s__69938s01()],

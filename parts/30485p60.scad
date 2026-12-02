@@ -6,16 +6,20 @@ function ldraw_lib__30485p60() = [
 // 0 Windscreen  6 x  8 x  3 Curved Canopy with Life on Mars Pattern
 // 0 Name: 30485p60.dat
 // 0 Author: Daniel Goerner [TK-949]
-// 0 !LDRAW_ORG Part UPDATE 2012-02
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS BrickLink 30485pb02, Rebrickable 30485pr0001, Set 7315
+// 0 !CATEGORY Windscreen
+// 0 !KEYWORDS BrickLink 30485pb02, Brickowl 457359, Rebrickable 30485pr0001
+// 0 !KEYWORDS Set 7315
 // 
 // 0 !HISTORY 2012-08-09 [PTadmin] Official Update 2012-02
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\30485s01.dat

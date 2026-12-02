@@ -5,14 +5,15 @@ function ldraw_lib__3684a() = [
 // 0 Slope Brick 75  2 x  2 x  3 with Hollow Studs
 // 0 Name: 3684a.dat
 // 0 Author: James Jessiman
-// 0 !LDRAW_ORG Part UPDATE 2016-01
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS Rebrickable 3684
+// 0 !CATEGORY Slope
+// 0 !KEYWORDS Brickowl 868124, Brickset 30499, Rebrickable 3684
 // 
 // 0 !HISTORY 1998-06-20 [PTadmin] Official Update 1998-06
 // 0 !HISTORY 2002-09-13 [izanette] modified with WINDZ for BFC compliance
@@ -23,6 +24,8 @@ function ldraw_lib__3684a() = [
 // 0 !HISTORY 2016-12-26 [PTadmin] Renamed from 3684
 // 0 !HISTORY 2016-12-27 [RabbiT_CZ] Updated for subfile without studs
 // 0 !HISTORY 2016-12-31 [PTadmin] Official Update 2016-01
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\3684s01.dat

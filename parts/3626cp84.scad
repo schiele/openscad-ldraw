@@ -8,17 +8,21 @@ function ldraw_lib__3626cp84() = [
 // 0 Minifig Head with Black/Silver Sunglasses, Chin Dimple and Grim Mouth Pattern
 // 0 Name: 3626cp84.dat
 // 0 Author: Evert-Jan Boer [ejboer]
-// 0 !LDRAW_ORG Part UPDATE 2022-04
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS BrickLink 3626pb0642, Rebrickable 3626cpr0889, Set 30017, Set 4438
-// 0 !KEYWORDS Set 4440, Set 5885, Set 60034
+// 0 !CATEGORY Minifig
+// 0 !KEYWORDS BrickLink 3626pb0642, Brickowl 403452, Brickset 99509
+// 0 !KEYWORDS Rebrickable 3626cpr0889, Set 30017, Set 4438, Set 4440, Set 5885
+// 0 !KEYWORDS Set 60034
 // 
 // 0 !HISTORY 2022-07-18 [PTadmin] Official Update 2022-04
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\3626cs02.dat

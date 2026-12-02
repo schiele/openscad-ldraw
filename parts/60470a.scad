@@ -10,14 +10,15 @@ function ldraw_lib__60470a() = [
 // 0 Plate  1 x  2 with  2 Clips Horizontal (Thick U-Clips)
 // 0 Name: 60470a.dat
 // 0 Author: Philippe Hurbain [Philo]
-// 0 !LDRAW_ORG Part UPDATE 2020-03
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS BrickLink 60470
+// 0 !CATEGORY Plate
+// 0 !KEYWORDS Brickowl 20393, Brickset 60470
 // 
 // 0 !HISTORY 2009-05-02 [PTadmin] Official Update 2009-01
 // 0 !HISTORY 2013-02-01 [PTadmin] renamed from 60470
@@ -25,6 +26,8 @@ function ldraw_lib__60470a() = [
 // 0 !HISTORY 2013-07-21 [PTadmin] Official Update 2013-01
 // 0 !HISTORY 2020-10-23 [cwdee] Update description
 // 0 !HISTORY 2020-12-29 [PTadmin] Official Update 2020-03
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 -10 0 0 0 0 -1 0 1 0 1 0 0 stud.dat

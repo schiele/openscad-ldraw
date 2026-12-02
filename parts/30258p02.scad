@@ -7,18 +7,22 @@ function ldraw_lib__30258p02() = [
 // 0 Roadsign Clip-on  2 x  2 Square with Black Turn Arrow Pattern
 // 0 Name: 30258p02.dat
 // 0 Author: Chris Dee [cwdee]
-// 0 !LDRAW_ORG Part UPDATE 2025-09
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS BrickLink 30258pb005, Rebrickable 30258pr0002, Set 6427
+// 0 !CATEGORY Roadsign
+// 0 !KEYWORDS BrickLink 30258pb005, Brickowl 878953, Rebrickable 30258pr0002
+// 0 !KEYWORDS Set 6427
 // 
 // 0 !HISTORY 2009-12-29 [PTadmin] Official Update 2009-03
 // 0 !HISTORY 2025-09-27 [OrionP] Changed winding to CCW
 // 0 !HISTORY 2025-09-29 [OrionP] Official Update 2025-09
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 0 // Narrow black border
 // 

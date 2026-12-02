@@ -7,18 +7,21 @@ function ldraw_lib__76382ptk() = [
 // 0 Minifig Torso with Arms and Hands with White Lace Collar and Light Grey Bowtie Pattern
 // 0 Name: 76382ptk.dat
 // 0 Author: Chris Böhnke [KnightOfTarenta]
-// 0 !LDRAW_ORG Shortcut UPDATE 2025-06
+// 0 !LDRAW_ORG Shortcut UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS Arcade, Beach, Bricklink 973pb0038, Brickowl 443322, Fun fair
+// 0 !CATEGORY Minifig
+// 0 !KEYWORDS Arcade, Beach, Bricklink 973pb0038c01, Brickowl 301629, Fun fair
 // 0 !KEYWORDS Paradisa, Rebrickable 973c01h01pr0039, Seaside Holiday Cottage
 // 0 !KEYWORDS Set 6489, Set 6547, town
 // 
 // 0 !HISTORY 2025-06-26 [OrionP] Official Update 2025-06
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 973ptk.dat
   [1,16,0,0,0,1,0,0,0,1,0,0,0,1, ldraw_lib__973ptk()],

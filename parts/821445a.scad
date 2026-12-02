@@ -3,16 +3,20 @@ function ldraw_lib__821445a() = [
 // 0 Sticker  2.9 x  4.8 Trapezoid with Blue Stripes Left
 // 0 Name: 821445a.dat
 // 0 Author: Takeshi Takahashi [RainbowDolphin]
-// 0 !LDRAW_ORG Part UPDATE 2026-04
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS Hovercraft, set 8824, Technic
+// 0 !CATEGORY Sticker
+// 0 !KEYWORDS Bricklink 8824stk01, Brickowl 789719, Hovercraft, Rebrickable 821445
+// 0 !KEYWORDS set 8824, Technic
 // 
 // 0 !HISTORY 2026-04-27 [OrionP] Official Update 2026-04
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 4 16 10.5 0 29 47.5 0 29 28.5 0 -29 -47.5 0 -29
   [4,16,10.5,0,29,47.5,0,29,28.5,0,-29,-47.5,0,-29],

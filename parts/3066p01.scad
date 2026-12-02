@@ -5,14 +5,15 @@ function ldraw_lib__3066p01() = [
 // 0 Brick  1 x  4 without Centre Studs with LEGO Logo Open "O" on Red Background Pattern
 // 0 Name: 3066p01.dat
 // 0 Author: Michael Heidemann [mikeheide]
-// 0 !LDRAW_ORG Part UPDATE 2025-04
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS BrickLink 3066pb12, Rebrickable 3066pr0001, Set 995
+// 0 !CATEGORY Brick
+// 0 !KEYWORDS BrickLink 3066pb12, Brickowl 426439, Rebrickable 3066pr0001, Set 995
 // 
 // 0 !HISTORY 2010-04-05 [PTadmin] Official Update 2010-01
 // 0 !HISTORY 2013-01-27 [Steffen] used s\3066s01.dat, polished title
@@ -22,6 +23,8 @@ function ldraw_lib__3066p01() = [
 // 0 !HISTORY 2022-05-07 [PTadmin] Official Update 2022-03
 // 0 !HISTORY 2025-04-18 [Blechtaler] included NOCLIP
 // 0 !HISTORY 2025-04-27 [OrionP] Official Update 2025-04
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\3066s01.dat
   [1,16,0,0,0,1,0,0,0,1,0,0,0,1, ldraw_lib__s__3066s01()],

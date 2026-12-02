@@ -5,17 +5,20 @@ function ldraw_lib__25128p04() = [
 // 0 Minifig Baby Body with Black Lines, Reddish Brown Fur Collar and Sand Green Hands Pattern
 // 0 Name: 25128p04.dat
 // 0 Author: Philippe Hurbain [Philo]
-// 0 !LDRAW_ORG Part UPDATE 2022-05
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS Baby Yoda, Bricklink 25128pb008, Grogu, Rebrickable 25128c03pr0001
-// 0 !KEYWORDS Set 75318, Star Wars, SW, The Child
+// 0 !CATEGORY Minifig
+// 0 !KEYWORDS Baby Yoda, Bricklink 25128pb008, Brickowl 575690, Grogu
+// 0 !KEYWORDS Rebrickable 25128pat0003pr0001, Set 75318, Star Wars, SW, The Child
 // 
 // 0 !HISTORY 2022-09-15 [PTadmin] Official Update 2022-05
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\25128s01.dat

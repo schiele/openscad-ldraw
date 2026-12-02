@@ -22,19 +22,22 @@ function ldraw_lib__14769px2() = [
 // 0 Tile  2 x  2 Round with Round Underside Stud with Metallic Silver Mechanical Pattern
 // 0 Name: 14769px2.dat
 // 0 Author: Gerald Lasser [GeraldLasser]
-// 0 !LDRAW_ORG Part UPDATE 2024-02
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS Bricklink 14769pb226, Rebrickable 14769pr1112, set 21311, set 21321
-// 0 !KEYWORDS set 70423, Voltron
+// 0 !CATEGORY Tile
+// 0 !KEYWORDS Bricklink 14769pb0226, Brickowl 535340, Brickset 39746
+// 0 !KEYWORDS Rebrickable 14769pr1112, set 21311, set 21321, set 70423, Voltron
 // 
 // 0 !HISTORY 2020-09-05 [PTadmin] Official Update 2020-02
 // 0 !HISTORY 2024-03-23 [OrionP] Updated ring primitives
 // 0 !HISTORY 2024-03-24 [OrionP] Official Update 2024-02
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\14769s01.dat
   [1,16,0,0,0,1,0,0,0,1,0,0,0,1, ldraw_lib__s__14769s01()],

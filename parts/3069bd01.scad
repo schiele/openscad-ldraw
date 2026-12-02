@@ -13,7 +13,6 @@ function ldraw_lib__3069bd01() = [
   [0,"BFC","CCW"],
 // 
 // 0 !CATEGORY Sticker Shortcut
-// 
 // 0 !KEYWORDS basin, set 10002, set 4547, sink
 // 
 // 0 !HISTORY 2014-06-21 [PTadmin] Official Update 2014-01

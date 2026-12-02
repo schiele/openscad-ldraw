@@ -8,16 +8,20 @@ function ldraw_lib__3005pf2() = [
 // 0 Brick  1 x  1 with White Filled Glass Pattern
 // 0 Name: 3005pf2.dat
 // 0 Author: Vincent Messenet [Cheenzo]
-// 0 !LDRAW_ORG Part UPDATE 2022-01
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS BrickLink 3005pb044, Milk Carton, Rebrickable 3005pr0026, Set 41449
+// 0 !CATEGORY Brick
+// 0 !KEYWORDS BrickLink 3005pb044, Brickowl 917012, Brickset 73783, Milk Carton
+// 0 !KEYWORDS Rebrickable 3005pr0026, Set 41449
 // 
 // 0 !HISTORY 2022-01-14 [PTadmin] Official Update 2022-01
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\3005s01.dat

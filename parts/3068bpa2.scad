@@ -4,16 +4,20 @@ function ldraw_lib__3068bpa2() = [
 // 0 Tile  2 x  2 with Rock Drill Pattern
 // 0 Name: 3068bpa2.dat
 // 0 Author: Tim Lampmann [L4mpi]
-// 0 !LDRAW_ORG Part UPDATE 2019-03
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS Bricklink 3068px1, Rebrickable 3068bpr0352, rock raiders, Set 4920
+// 0 !CATEGORY Tile
+// 0 !KEYWORDS Bricklink 3068px1, Brickowl 787729, Rebrickable 3068bpr0352
+// 0 !KEYWORDS rock raiders, Set 4920
 // 
 // 0 !HISTORY 2019-12-27 [PTadmin] Official Update 2019-03
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\3068bs01.dat

@@ -12,8 +12,9 @@ function ldraw_lib__3496c01() = [
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS Bathroom, Belville, BrickLink 69c03, faucet, Kitchen, minifig
-// 0 !KEYWORDS Rebrickable 69c03, sink, spigot, town
+// 0 !CATEGORY Tap
+// 0 !KEYWORDS Bathroom, Belville, BrickLink 69c01, Brickowl 479440, Brickset 9044
+// 0 !KEYWORDS faucet, Kitchen, minifig, Rebrickable 69c01, sink, spigot, town
 // 
 // 0 !HISTORY 2016-09-22 [Holly-Wood] Moved origin of 3278.dat
 // 0 !HISTORY 2016-12-31 [PTadmin] Official Update 2016-01

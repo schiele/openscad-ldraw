@@ -8,20 +8,23 @@ function ldraw_lib__60475a() = [
 // 0 Brick  1 x  1 with Clip Vertical (Thick U-Clip) and Solid Stud
 // 0 Name: 60475a.dat
 // 0 Author: J.C. Tchang [tchang]
-// 0 !LDRAW_ORG Part UPDATE 2013-02
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS BrickLink 60475
+// 0 !CATEGORY Brick
+// 0 !KEYWORDS Brickowl 218830, Brickset 60475
 // 
 // 0 !HISTORY 2010-10-16 [Holly-Wood] Changed subpart to primitive clip2.dat; corrected stud orientation
 // 0 !HISTORY 2010-12-31 [PTadmin] Official Update 2010-03
 // 0 !HISTORY 2013-08-12 [PTadmin] Renamed from 60475
 // 0 !HISTORY 2013-08-13 [C3POwen] Updated description to match 60475b; utilised box4t primitive
 // 0 !HISTORY 2013-12-23 [PTadmin] Official Update 2013-02
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 4 16 -10 24 10 10 24 10 6 24 6 -6 24 6

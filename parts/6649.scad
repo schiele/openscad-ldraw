@@ -4,16 +4,21 @@ function ldraw_lib__6649() = [
 // 0 Animal Wolf
 // 0 Name: 6649.dat
 // 0 Author: Magnus Forsberg [MagFors]
-// 0 !LDRAW_ORG Part UPDATE 2026-03
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
+// 0 !CATEGORY Animal
+// 0 !KEYWORDS Brickowl 43861
+// 
 // 0 !HISTORY 2025-01-08 {LEGO Instructions App} Original part shape
 // 0 !HISTORY 2025-01-08 [MagFors] File preparation for LDraw Parts Tracker
 // 0 !HISTORY 2026-03-31 [OrionP] Official Update 2026-03
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\6649s01.dat
   [1,16,0,0,0,1,0,0,0,1,0,0,0,1, ldraw_lib__s__6649s01()],

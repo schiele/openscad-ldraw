@@ -6,17 +6,20 @@ function ldraw_lib__2431pt4() = [
 // 0 Tile  1 x  4 with Black "CATERHAM" Pattern
 // 0 Name: 2431pt4.dat
 // 0 Author: Ulrich Röder [UR]
-// 0 !LDRAW_ORG Part UPDATE 2020-02
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS Bricklink 2431pb442, Car, Caterham, Cuusoo, Ideas
-// 0 !KEYWORDS Rebrickable 2431pr0090, Set 21307
+// 0 !CATEGORY Tile
+// 0 !KEYWORDS Bricklink 2431pb0442, Brickowl 314287, Brickset 31909, Car, Caterham
+// 0 !KEYWORDS Cuusoo, Ideas, Rebrickable 2431pr0090, Set 21307
 // 
 // 0 !HISTORY 2020-09-05 [PTadmin] Official Update 2020-02
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 0 // Main

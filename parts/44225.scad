@@ -39,18 +39,23 @@ function ldraw_lib__44225() = [
 // 0 Technic Beam  3 with Rotation Joint 3 Pin
 // 0 Name: 44225.dat
 // 0 Author: Guy Vivan [guyvivan]
-// 0 !LDRAW_ORG Part UPDATE 2024-02
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
+// 0 !CATEGORY Technic
+// 0 !KEYWORDS Brickowl 57785
+// 
 // 0 !HISTORY 2010-04-05 [PTadmin] Official Update 2010-01
 // 0 !HISTORY 2023-07-25 [MagFors] Adapted to rounded npeg corners
 // 0 !HISTORY 2023-11-19 [OrionP] Official Update 2023-06
 // 0 !HISTORY 2024-03-23 [OrionP] Updated ring primitives
 // 0 !HISTORY 2024-03-24 [OrionP] Official Update 2024-02
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 1 16 0 -10 80 9 0 0 0 20 0 0 0 9 2-4cylo.dat
   [1,16,0,-10,80,9,0,0,0,20,0,0,0,9, ldraw_lib__2_4cylo()],

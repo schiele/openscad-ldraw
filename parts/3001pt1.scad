@@ -4,17 +4,21 @@ function ldraw_lib__3001pt1() = [
 // 0 Brick  2 x  4 with "SHELL" Pattern
 // 0 Name: 3001pt1.dat
 // 0 Author: Tore Eriksson [Tore_Eriksson]
-// 0 !LDRAW_ORG Part UPDATE 2022-02
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS BrickLink 3001oldpb02, Rebrickable 3001apr0002, set 325
+// 0 !CATEGORY Brick
+// 0 !KEYWORDS BrickLink 3001oldpb02, Brickowl 256714, Rebrickable 3001apr0002
+// 0 !KEYWORDS set 325
 // 
 // 0 !CMDLINE -c15
 // 
+// 0 !HISTORY 2002-05-07 {Kyle J. Mcdonald} BFC Certification
+// 0 !HISTORY 2004-02-08 [Steffen] used s\3001s01.dat
 // 0 !HISTORY 2004-09-15 [PTadmin] Official Update 2004-03
 // 0 !HISTORY 2007-05-07 [PTadmin] Header formatted for Contributor Agreement
 // 0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
@@ -22,7 +26,7 @@ function ldraw_lib__3001pt1() = [
 // 0 !HISTORY 2014-02-23 [MMR1988] Removed t-junctions
 // 0 !HISTORY 2014-06-21 [PTadmin] Official Update 2014-01
 // 0 !HISTORY 2022-03-06 [PTadmin] Official Update 2022-02
-// 
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\3001s01.dat
   [1,16,0,0,0,1,0,0,0,1,0,0,0,1, ldraw_lib__s__3001s01()],

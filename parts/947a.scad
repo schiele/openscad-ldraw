@@ -17,16 +17,19 @@ function ldraw_lib__947a() = [
 // 0 Train Steam Cylinder  2 x  2 x  1.667 Curved - Interior Smooth
 // 0 Name: 947a.dat
 // 0 Author: Alex Taylor [anathema]
-// 0 !LDRAW_ORG Part UPDATE 2011-01
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS BrickLink x461, Rebrickable upn0256
+// 0 !CATEGORY Train
+// 0 !KEYWORDS Bricklink x461a, Brickowl 250432, Rebrickable upn0256
 // 
 // 0 !HISTORY 2011-07-25 [PTadmin] Official Update 2011-01
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 -10 0 0 0 0 1 0 1 0 -1 0 0 stud.dat

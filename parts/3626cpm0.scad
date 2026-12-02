@@ -14,8 +14,9 @@ function ldraw_lib__3626cpm0() = [
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS BrickLink 3626pb0719, Lord of the Rings, Rebrickable 3626cpr0976
-// 0 !KEYWORDS Set 10237
+// 0 !CATEGORY Minifig
+// 0 !KEYWORDS BrickLink 3626pb0719, Brickowl 922788, Brickset 10756
+// 0 !KEYWORDS Lord of the Rings, Rebrickable 3626cpr0976, Set 10237
 // 
 // 0 !HISTORY 2014-12-23 [PTadmin] Official Update 2014-02
 // 

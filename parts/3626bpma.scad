@@ -8,19 +8,23 @@ function ldraw_lib__3626bpma() = [
 // 0 Minifig Head with LOTR Orc with Grey Hair Pattern
 // 0 Name: 3626bpma.dat
 // 0 Author: Philippe Hurbain [Philo]
-// 0 !LDRAW_ORG Part UPDATE 2024-10
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS BrickLink 3626pb0720, Rebrickable 3626cpr0980, Set 79002
+// 0 !CATEGORY Minifig
+// 0 !KEYWORDS BrickLink 3626pb0720, Brickowl 742706, Brickset 10449
+// 0 !KEYWORDS Rebrickable 3626cpr0980, Set 79002
 // 
 // 0 !HISTORY 2014-12-23 [PTadmin] Official Update 2014-02
 // 0 !HISTORY 2024-09-08 [Lego-Manfred] Reference and sets added
 // 0 !HISTORY 2024-10-06 [Philo] improved condlines
 // 0 !HISTORY 2024-12-01 [OrionP] Official Update 2024-10
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\3626bs02.dat
   [1,16,0,0,0,1,0,0,0,1,0,0,0,1, ldraw_lib__s__3626bs02()],

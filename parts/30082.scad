@@ -14,14 +14,16 @@ function ldraw_lib__30082() = [
 // 0 Arm Piece with Towball and Clip
 // 0 Name: 30082.dat
 // 0 Author: Steve Bliss [sbliss]
-// 0 !LDRAW_ORG Part UPDATE 2017-01
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS bendy-arm, Claw, Divers, grab, hand, outback, Robot, submarine
+// 0 !CATEGORY Arm
+// 0 !KEYWORDS bendy-arm, Brickowl 634652, Claw, Divers, grab, hand, outback, Robot
+// 0 !KEYWORDS submarine
 // 
 // 0 !HISTORY 1999-07-05 [PTadmin] Official Update 1999-05
 // 0 !HISTORY 2007-10-12 [PTadmin] Header formatted for Contributor Agreement
@@ -30,6 +32,8 @@ function ldraw_lib__30082() = [
 // 0 !HISTORY 2016-07-13 [Holly-Wood] BFCed, fixed scaled flat primitives, fixed non-coplanar quads, deleted identical lines, closed gaps, eliminated primitives, regenerated conds.
 // 0 !HISTORY 2017-04-05 [MagFors] Corrected the size of the ball, used sub-file and primitives
 // 0 !HISTORY 2017-12-30 [PTadmin] Official Update 2017-01
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 0 10 0 0 1.14286 -1.14286 0 0 0 -1.14286 0 s\30395s01.dat

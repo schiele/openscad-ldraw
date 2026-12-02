@@ -15,16 +15,20 @@ function ldraw_lib__30231p02() = [
 // 0 Wing Insectoid Small with Arm Hinge with Circuit Pattern on Bottom Surface
 // 0 Name: 30231p02.dat
 // 0 Author: Magnus Forsberg [MagFors]
-// 0 !LDRAW_ORG Part UPDATE 2020-02
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS BrickLink 30231pb01, Rebrickable 30231pr0001, Set 2490
+// 0 !CATEGORY Wing
+// 0 !KEYWORDS Bricklink 30231pb01R, Brickowl 327986, Brickset 83223
+// 0 !KEYWORDS Rebrickable 30231pr0001, Set 2490
 // 
 // 0 !HISTORY 2020-09-05 [PTadmin] Official Update 2020-02
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 0 0 -1 0 0 0 -1 0 0 0 1 s\30231s03.dat

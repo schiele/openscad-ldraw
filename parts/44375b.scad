@@ -8,16 +8,19 @@ function ldraw_lib__44375b() = [
 // 0 Dish  6 x  6 Inverted with Solid Studs
 // 0 Name: 44375b.dat
 // 0 Author: Philippe Hurbain [Philo]
-// 0 !LDRAW_ORG Part UPDATE 2012-02
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS Radar Dish, Round, Space
+// 0 !CATEGORY Dish
+// 0 !KEYWORDS Brickowl 807923, Brickset 21599, Radar Dish, Round, Space
 // 
 // 0 !HISTORY 2012-08-09 [PTadmin] Official Update 2012-02
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\44375s01.dat

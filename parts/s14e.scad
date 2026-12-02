@@ -11,6 +11,7 @@ function ldraw_lib__s14e() = [
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
+// 0 !CATEGORY Sticker
 // 0 !KEYWORDS ideas book 6000
 // 
 // 0 !HISTORY 2020-12-29 [PTadmin] Official Update 2020-03

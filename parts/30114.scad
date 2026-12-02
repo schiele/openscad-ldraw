@@ -14,7 +14,7 @@ function ldraw_lib__30114() = [
 // 0 Minifig Hair Long with Headband
 // 0 Name: 30114.dat
 // 0 Author: Willy Tschager [Holly-Wood]
-// 0 !LDRAW_ORG Part UPDATE 2024-05
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
@@ -22,8 +22,8 @@ function ldraw_lib__30114() = [
   [0,"BFC","CCW"],
 // 
 // 0 !CATEGORY Minifig Headwear
-// 0 !KEYWORDS American Indian, Feather, hippie, Native American, plait, Warrior
-// 0 !KEYWORDS west, western, wild west
+// 0 !KEYWORDS American Indian, Brickowl 853738, Brickset 88418, Feather, hippie
+// 0 !KEYWORDS Native American, plait, Warrior, west, western, wild west
 // 
 // 0 !HISTORY 2009-05-02 [PTadmin] Official Update 2009-01
 // 0 !HISTORY 2012-12-24 [cwdee] Update category
@@ -34,6 +34,8 @@ function ldraw_lib__30114() = [
 // 0 !HISTORY 2015-12-30 [PTadmin] Official Update 2015-02
 // 0 !HISTORY 2024-06-10 [OrionP] Update keywords
 // 0 !HISTORY 2024-06-30 [OrionP] Official Update 2024-05
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 2 24 0 10.706 15.078 0 10.3 15.76
   [2,24,0,10.706,15.078,0,10.3,15.76],

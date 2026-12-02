@@ -10,14 +10,15 @@ function ldraw_lib__4151a() = [
 // 0 Plate  8 x  8 with Grille without Hole
 // 0 Name: 4151a.dat
 // 0 Author: James Jessiman
-// 0 !LDRAW_ORG Part UPDATE 2009-02
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS BrickLink 4151
+// 0 !CATEGORY Plate
+// 0 !KEYWORDS Brickowl 176717, Brickset 4151
 // 
 // 0 !HISTORY 2007-07-01 [PTadmin] Header formatted for Contributor Agreement
 // 0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
@@ -25,6 +26,8 @@ function ldraw_lib__4151a() = [
 // 0 !HISTORY 2009-05-02 [PTadmin] Official Update 2009-01
 // 0 !HISTORY 2009-07-14 [PTadmin] Moved from 4151
 // 0 !HISTORY 2009-09-03 [PTadmin] Official Update 2009-02
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 4 0 1 0 0 0 -1 0 0 0 1 stud4.dat

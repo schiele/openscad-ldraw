@@ -15,18 +15,23 @@ function ldraw_lib__2627() = [
 // 0 Boat Top  6 x  6
 // 0 Name: 2627.dat
 // 0 Author: Luis E. Fernandez [lfernand]
-// 0 !LDRAW_ORG Part UPDATE 2014-02
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
+// 0 !CATEGORY Boat
+// 0 !KEYWORDS Brickowl 85190
+// 
 // 0 !HISTORY 1998-04-11 [PTadmin] Official Update 1998-04
 // 0 !HISTORY 2007-05-17 [PTadmin] Header formatted for Contributor Agreement
 // 0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
 // 0 !HISTORY 2014-11-09 [MagFors] BFCed, used box-primitives
 // 0 !HISTORY 2014-12-23 [PTadmin] Official Update 2014-02
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 -30 20 40 -1 0 0 0 -1 0 0 0 1 stud3.dat

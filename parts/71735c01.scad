@@ -4,16 +4,20 @@ function ldraw_lib__71735c01() = [
 // 0 Technic Tread Cybermaster (Formed for 5 Sprocket Wheel 20 Tooth)
 // 0 Name: 71735c01.dat
 // 0 Author: J.C. Tchang [tchang]
-// 0 !LDRAW_ORG Part UPDATE 2020-02
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS BrickLink x428, Rebrickable upn0248, Set 8482, Set 8483
+// 0 !CATEGORY Technic
+// 0 !KEYWORDS BrickLink x428, Brickowl 518874, Rebrickable 71735, Set 8482
+// 0 !KEYWORDS Set 8483
 // 
 // 0 !HISTORY 2020-09-05 [PTadmin] Official Update 2020-02
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 0 // Needs work : Rounded sections would be needed to get a perfect part

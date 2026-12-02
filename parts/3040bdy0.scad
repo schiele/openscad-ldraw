@@ -14,7 +14,6 @@ function ldraw_lib__3040bdy0() = [
   [0,"BFC","CCW"],
 // 
 // 0 !CATEGORY Sticker Shortcut
-// 
 // 0 !KEYWORDS 917K, Bricklink 75876stk01, Brickowl 852010, Pit Lane, Porsche
 // 0 !KEYWORDS Rebrickable 26357, set 75876, Speed Champions
 // 

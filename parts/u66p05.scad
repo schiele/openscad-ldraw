@@ -7,7 +7,7 @@ function ldraw_lib__u66p05() = [
 // 0 Sail  6 x 12 Triangular with Red and Blue Wavy Stripes Pattern
 // 0 Name: u66p05.dat
 // 0 Author: Takeshi Takahashi [RainbowDolphin]
-// 0 !LDRAW_ORG Part UPDATE 2026-07
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
@@ -15,11 +15,12 @@ function ldraw_lib__u66p05() = [
   [0,"BFC","CCW"],
 // 
 // 0 !CATEGORY Sheet Plastic
-// 0 !KEYWORDS Bricklink x66px8, Brickowl 214314, Paradisa
-// 0 !KEYWORDS Rebrickable upn0306pr0007, Sail, Sailboat, set 6342, Set 6414
-// 0 !KEYWORDS Set 6595, Surfboard
+// 0 !KEYWORDS Bricklink x66px8, Brickowl 214314, Paradisa, Rebrickable 71637pr0007
+// 0 !KEYWORDS Sail, Sailboat, set 6342, Set 6414, Set 6595, Surfboard
 // 
 // 0 !HISTORY 2026-07-30 [OrionP] Official Update 2026-07
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\u66s01.dat
   [1,16,0,0,0,1,0,0,0,1,0,0,0,1, ldraw_lib__s__u66s01()],

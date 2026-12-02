@@ -4,19 +4,23 @@ function ldraw_lib__3070bp00() = [
 // 0 Tile  1 x  1 with Top White Square Pattern
 // 0 Name: 3070bp00.dat
 // 0 Author: Heiko Jelnikar [KlotzKiste]
-// 0 !LDRAW_ORG Part UPDATE 2018-01
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS 3070bpb103, Brickheadz, BrickLink 3070pb103, Iron Man
-// 0 !KEYWORDS Rebrickable 3070bpr0162, Set 41590, Set 75873, Speed Champions
+// 0 !CATEGORY Tile
+// 0 !KEYWORDS 3070bpb103, Brickheadz, BrickLink 3070pb103, Brickowl 492949
+// 0 !KEYWORDS Brickset 25360, Iron Man, Rebrickable 3070bpr0162, Set 41590
+// 0 !KEYWORDS Set 75873, Speed Champions
 // 
 // 0 !HISTORY 2016-12-31 [PTadmin] Official Update 2016-01
 // 0 !HISTORY 2017-09-16 [Darats] Reduced Pattern Size, Added Keywords
 // 0 !HISTORY 2018-01-30 [PTadmin] Official Update 2018-01
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\3070bs01.dat

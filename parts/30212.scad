@@ -23,14 +23,19 @@ function ldraw_lib__30212() = [
 // 0 Support Insectoid Leg Large
 // 0 Name: 30212.dat
 // 0 Author: Philippe Hurbain [Philo]
-// 0 !LDRAW_ORG Part UPDATE 2009-02
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
+// 0 !CATEGORY Support
+// 0 !KEYWORDS Brickowl 186577
+// 
 // 0 !HISTORY 2009-09-03 [PTadmin] Official Update 2009-02
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 0 // Knee

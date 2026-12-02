@@ -5,16 +5,20 @@ function ldraw_lib__3037p05() = [
 // 0 Slope Brick 45  2 x  4 with Headlights and Indicators Pattern
 // 0 Name: 3037p05.dat
 // 0 Author: Magnus Forsberg [MagFors]
-// 0 !LDRAW_ORG Part UPDATE 2014-02
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS BrickLink 3037px1U, Rebrickable 3037pr0005, Set 4120
+// 0 !CATEGORY Slope
+// 0 !KEYWORDS BrickLink 3037px1U, Brickowl 440999, Brickset 82929
+// 0 !KEYWORDS Rebrickable 3037pr0005, Set 4120
 // 
 // 0 !HISTORY 2014-12-23 [PTadmin] Official Update 2014-02
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\3037s01.dat

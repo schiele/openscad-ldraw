@@ -5,17 +5,20 @@ function ldraw_lib__14769px1() = [
 // 0 Tile  2 x  2 Round with Round Underside Stud with Red and Pink Fan Pattern
 // 0 Name: 14769px1.dat
 // 0 Author: Bertrand Lequy [Berth]
-// 0 !LDRAW_ORG Part UPDATE 2017-01
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS Beatles, BrickLink 14769pb154, Rebrickable 14769pr1067, set 21306
-// 0 !KEYWORDS submarine, yellow
+// 0 !CATEGORY Tile
+// 0 !KEYWORDS Beatles, Bricklink 14769pb0154, Brickowl 327719, Brickset 29682
+// 0 !KEYWORDS Rebrickable 14769pr1067, set 21306, submarine, yellow
 // 
 // 0 !HISTORY 2017-12-30 [PTadmin] Official Update 2017-01
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\14769s01.dat

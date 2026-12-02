@@ -5,7 +5,7 @@ function ldraw_lib__75214() = [
 // 0 Electric Technic Pole Reverser with Dark Grey Bottom
 // 0 Name: 75214.dat
 // 0 Author: Magnus Forsberg [MagFors]
-// 0 !LDRAW_ORG Shortcut UPDATE 2022-06
+// 0 !LDRAW_ORG Shortcut UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 !HELP Place lever at 1 16 0 -48 0 0 0 1 0 1 0 -1 0 0 6553.dat
@@ -14,9 +14,12 @@ function ldraw_lib__75214() = [
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS BrickLink 6551c01, Rebrickable 6551c01
+// 0 !CATEGORY Electric
+// 0 !KEYWORDS BrickLink 6551c01, Brickowl 962468, Rebrickable 6551c01
 // 
 // 0 !HISTORY 2022-12-20 [PTadmin] Official Update 2022-06
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 6551c01.dat

@@ -11,14 +11,15 @@ function ldraw_lib__44302a() = [
 // 0 Hinge Plate  1 x  2 Locking with Dual Finger on End Vertical with Groove on Short Side
 // 0 Name: 44302a.dat
 // 0 Author: Chris Dee [cwdee]
-// 0 !LDRAW_ORG Part UPDATE 2019-01
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS BrickLink 44302
+// 0 !CATEGORY Hinge
+// 0 !KEYWORDS BrickLink 44302, Brickowl 180504, Brickset 44302
 // 
 // 0 !HISTORY 2003-12-19 [PTadmin] Official Update 2003-03
 // 0 !HISTORY 2004-01-26 [cwdee] Modified for corrected clh4
@@ -27,6 +28,8 @@ function ldraw_lib__44302a() = [
 // 0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
 // 0 !HISTORY 2019-03-02 [Philo] Renamed from initial 44302, minor improvements
 // 0 !HISTORY 2019-06-28 [PTadmin] Official Update 2019-01
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 4 0 1 0 0 0 -1 0 0 0 1 stud3.dat

@@ -4,14 +4,16 @@ function ldraw_lib__30387p03() = [
 // 0 Hinge Brick  1 x  4 Locking Double, Two Finger End with 9 Teeth with Red Stripes Type 2 Pattern
 // 0 Name: 30387p03.dat
 // 0 Author: Chris Dee [cwdee]
-// 0 !LDRAW_ORG Part UPDATE 2025-09
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS BrickLink 30387p02, Rebrickable 30387pr0002, Set 6477
+// 0 !CATEGORY Hinge
+// 0 !KEYWORDS BrickLink 30387p02, Brickowl 188279, Rebrickable 30387pr0002
+// 0 !KEYWORDS Set 6477
 // 
 // 0 !CMDLINE -c15
 // 
@@ -19,6 +21,8 @@ function ldraw_lib__30387p03() = [
 // 0 !HISTORY 2022-01-14 [PTadmin] Official Update 2022-01
 // 0 !HISTORY 2025-09-27 [OrionP] Changed winding to CCW
 // 0 !HISTORY 2025-09-29 [OrionP] Official Update 2025-09
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 4 4 -32 23 -10 -39 16 -10 -39 21 -10 -37 23 -10
   [4,4,-32,23,-10,-39,16,-10,-39,21,-10,-37,23,-10],

@@ -4,16 +4,20 @@ function ldraw_lib__3622p03() = [
 // 0 Brick  1 x  3 with Green and Blue Stripe and Cargo Logo Pattern
 // 0 Name: 3622p03.dat
 // 0 Author: Tomas Kralicek [RabbiT_CZ]
-// 0 !LDRAW_ORG Part UPDATE 2016-01
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS Bricklink 3622pb008, Rebrickable 3622pr9991, Set 6325
+// 0 !CATEGORY Brick
+// 0 !KEYWORDS Bricklink 3622pb008, Brickowl 89950, Rebrickable 3622pr9991
+// 0 !KEYWORDS Set 6325
 // 
 // 0 !HISTORY 2016-12-31 [PTadmin] Official Update 2016-01
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\3622s01.dat

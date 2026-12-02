@@ -4,17 +4,20 @@ function ldraw_lib__2431pzl() = [
 // 0 Tile  1 x  4 with The Flash Logo Pattern
 // 0 Name: 2431pzl.dat
 // 0 Author: Vincent Messenet [Cheenzo]
-// 0 !LDRAW_ORG Part UPDATE 2020-02
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS Brickheadz, BrickLink 2431pb501, Justice League
-// 0 !KEYWORDS Rebrickable 2431pr0006, Set 41598
+// 0 !CATEGORY Tile
+// 0 !KEYWORDS Brickheadz, Bricklink 2431pb0501, Brickowl 919194, Brickset 36746
+// 0 !KEYWORDS Justice League, Rebrickable 2431pr0006, Set 41598
 // 
 // 0 !HISTORY 2020-09-05 [PTadmin] Official Update 2020-02
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\2431s01.dat

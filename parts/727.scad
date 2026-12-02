@@ -16,7 +16,7 @@ function ldraw_lib__727() = [
 // 0 Trailer  4 x 16 Ramp
 // 0 Name: 727.dat
 // 0 Author: Tore Eriksson [Tore_Eriksson]
-// 0 !LDRAW_ORG Part UPDATE 2025-09
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
@@ -24,12 +24,14 @@ function ldraw_lib__727() = [
   [0,"BFC","CCW"],
 // 
 // 0 !CATEGORY Vehicle
-// 0 !KEYWORDS BrickLink 966a, Rebrickable 966a
+// 0 !KEYWORDS Bricklink bb1421, Brickowl 874789, Rebrickable 966a
 // 
 // 0 !HISTORY 2005-12-31 [nielsk] BFC'd and updated
 // 0 !HISTORY 2010-07-05 [PTadmin] Official Update 2010-02
 // 0 !HISTORY 2025-09-27 [OrionP] Changed winding to CCW
 // 0 !HISTORY 2025-09-29 [OrionP] Official Update 2025-09
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 1 16 32 0 0 0 1 0 0 0 -4 4 0 0 2-4edge.dat
   [1,16,32,0,0,0,1,0,0,0,-4,4,0,0, ldraw_lib__2_4edge()],

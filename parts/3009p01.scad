@@ -9,14 +9,15 @@ function ldraw_lib__3009p01() = [
 // 0 Brick  1 x  6 with Town Car Grille Black Pattern
 // 0 Name: 3009p01.dat
 // 0 Author: Arne Hackstein
-// 0 !LDRAW_ORG Part UPDATE 2024-02
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS Rebrickable 3009pr0004, set 367
+// 0 !CATEGORY Brick
+// 0 !KEYWORDS Brickowl 908164, Rebrickable 3009apr0004, set 367
 // 
 // 0 !HISTORY 1998-03-23 [PTadmin] Official Update 1998-03
 // 0 !HISTORY 2003-07-03 [Steffen] made use of subfile
@@ -28,6 +29,8 @@ function ldraw_lib__3009p01() = [
 // 0 !HISTORY 2020-06-28 [PTadmin] Official Update 2020-01
 // 0 !HISTORY 2024-03-23 [OrionP] Updated ring primitives
 // 0 !HISTORY 2024-03-24 [OrionP] Official Update 2024-02
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\3009s01.dat
   [1,16,0,0,0,1,0,0,0,1,0,0,0,1, ldraw_lib__s__3009s01()],

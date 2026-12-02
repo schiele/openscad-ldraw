@@ -31,12 +31,15 @@ function ldraw_lib__30200() = [
 // 0 Cockpit  6 x  6 x  3.333 Octagonal Canopy Base
 // 0 Name: 30200.dat
 // 0 Author: Paul Easter [pneaster]
-// 0 !LDRAW_ORG Part UPDATE 2017-01
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
+// 
+// 0 !CATEGORY Cockpit
+// 0 !KEYWORDS Brickowl 583744
 // 
 // 0 !HISTORY 2000-09-30 [PTadmin] Official Update 2000-02
 // 0 !HISTORY 2007-06-07 [PTadmin] Header formatted for Contributor Agreement
@@ -44,6 +47,8 @@ function ldraw_lib__30200() = [
 // 0 !HISTORY 2017-07-02 [MagFors] Modified with WINDZ for BFC compliance
 // 0 !HISTORY 2017-07-03 [MagFors] Removed overlapping surfaces
 // 0 !HISTORY 2017-12-30 [PTadmin] Official Update 2017-01
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 0 0 4 0 0 0 1 0 0 0 4 4-4edge.dat

@@ -5,17 +5,20 @@ function ldraw_lib__47545p01() = [
 // 0 Minifig Head Rodian with Eyes and Nose Pattern
 // 0 Name: 47545p01.dat
 // 0 Author: Philippe Hurbain [Philo]
-// 0 !LDRAW_ORG Part UPDATE 2013-01
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS bounty hunter, BrickLink x903px1, Greedo, Rebrickable 47545pr0003
-// 0 !KEYWORDS set 4501, Star Wars
+// 0 !CATEGORY Minifig
+// 0 !KEYWORDS bounty hunter, BrickLink x903px1, Brickowl 779331, Greedo
+// 0 !KEYWORDS Rebrickable 47545pr0003, set 4501, Star Wars
 // 
 // 0 !HISTORY 2013-07-21 [PTadmin] Official Update 2013-01
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\47545s01.dat

@@ -5,20 +5,24 @@ function ldraw_lib__92709c01() = [
 // 0 Boat Hull Floating 28 x  8 with Dark Bluish Grey Deck
 // 0 Name: 92709c01.dat
 // 0 Author: Philippe Hurbain [Philo]
-// 0 !LDRAW_ORG Shortcut UPDATE 2020-01
+// 0 !LDRAW_ORG Shortcut UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS BrickLink 92710c05, Rebrickable 92710c01
+// 0 !CATEGORY Boat
+// 0 !KEYWORDS Bricklink 92710c01, Brickowl 231086, Brickset 92709
+// 0 !KEYWORDS Rebrickable 92710c01
 // 
 // 0 !HISTORY 2013-08-14 {LEGO Digital Designer} Original part shape
 // 0 !HISTORY 2015-10-05 [Philo] File preparation for LDraw Parts Tracker
 // 0 !HISTORY 2015-12-30 [PTadmin] Official Update 2015-02
 // 0 !HISTORY 2019-12-11 [PTadmin] Renamed from 92710c01
 // 0 !HISTORY 2020-06-28 [PTadmin] Official Update 2020-01
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 72 0 0 0 1 0 0 0 1 0 0 0 1 92711.dat

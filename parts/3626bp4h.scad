@@ -7,17 +7,20 @@ function ldraw_lib__3626bp4h() = [
 // 0 Minifig Head with Big Smile/Sad with Tear 2-sided Pattern
 // 0 Name: 3626bp4h.dat
 // 0 Author: Evert-Jan Boer [ejboer]
-// 0 !LDRAW_ORG Part UPDATE 2020-03
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS BrickLink 3626pb0368, Jester, Rebrickable 3626bpr0579, Set 10216
-// 0 !KEYWORDS Set 7079, Set 7953
+// 0 !CATEGORY Minifig
+// 0 !KEYWORDS BrickLink 3626pb0368, Brickowl 696787, Brickset 86289, Jester
+// 0 !KEYWORDS Rebrickable 3626bpr0579, Set 10216, Set 7079, Set 7953
 // 
 // 0 !HISTORY 2020-12-29 [PTadmin] Official Update 2020-03
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\3626bs02.dat

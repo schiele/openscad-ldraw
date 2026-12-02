@@ -4,18 +4,22 @@ function ldraw_lib__19729p01() = [
 // 0 Minifig Head Cuboid with Minecraft Pumpkin Pattern
 // 0 Name: 19729p01.dat
 // 0 Author: Merlijn Wissink [legolijntje]
-// 0 !LDRAW_ORG Part UPDATE 2025-09
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS BrickLink 19729pb001, Rebrickable 19729pr0005, Set 21114
+// 0 !CATEGORY Minifig
+// 0 !KEYWORDS BrickLink 19729pb001, Brickowl 141315, Brickset 20054
+// 0 !KEYWORDS Rebrickable 19729pr0005, Set 21114
 // 
 // 0 !HISTORY 2017-12-30 [PTadmin] Official Update 2017-01
 // 0 !HISTORY 2025-09-27 [OrionP] Changed winding to CCW
 // 0 !HISTORY 2025-09-29 [OrionP] Official Update 2025-09
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\19729s01.dat
   [1,16,0,0,0,1,0,0,0,1,0,0,0,1, ldraw_lib__s__19729s01()],

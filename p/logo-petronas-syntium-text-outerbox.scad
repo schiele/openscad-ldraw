@@ -3,7 +3,7 @@ function ldraw_lib__logo_petronas_syntium_text_outerbox() = [
 // 0 Logo Petronas Syntium Text Outerbox
 // 0 Name: logo-petronas-syntium-text-outerbox.dat
 // 0 Author: Massimo Maso [Sirio]
-// 0 !LDRAW_ORG Unofficial_Primitive
+// 0 !LDRAW_ORG Primitive UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 !HELP Exact dimensions X = 36; Z = 10
@@ -12,6 +12,8 @@ function ldraw_lib__logo_petronas_syntium_text_outerbox() = [
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
+// 
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 0 // Faces
 // 3 16 -18 0 5 -15.4397 0 4.863 -14.7 0 5

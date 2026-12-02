@@ -4,17 +4,20 @@ function ldraw_lib__3004pf0() = [
 // 0 Brick  1 x  2 with Magenta Cross and Animal Paw Pattern
 // 0 Name: 3004pf0.dat
 // 0 Author: Takeshi Takahashi [RainbowDolphin]
-// 0 !LDRAW_ORG Part UPDATE 2025-06
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS Bricklink 3004pb126, Friends, Rebrickable 3004pr0015, Set 41086
-// 0 !KEYWORDS Set 41125, Vet
+// 0 !CATEGORY Brick
+// 0 !KEYWORDS Bricklink 3004pb126, Brickowl 121123, Brickset 19691, Friends
+// 0 !KEYWORDS Rebrickable 3004pr0015, Set 41086, Set 41125, Vet
 // 
 // 0 !HISTORY 2025-06-26 [OrionP] Official Update 2025-06
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\3004s01.dat
   [1,16,0,0,0,1,0,0,0,1,0,0,0,1, ldraw_lib__s__3004s01()],

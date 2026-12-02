@@ -6,16 +6,20 @@ function ldraw_lib__14769pb3() = [
 // 0 Tile  2 x  2 Round with Round Underside Stud with Sunny Side Up Egg Pattern
 // 0 Name: 14769pb3.dat
 // 0 Author: Gerald Lasser [GeraldLasser]
-// 0 !LDRAW_ORG Part UPDATE 2020-03
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS Bricklink 14769pb210, Fried Egg, Rebrickable 14769pr0023, Set 70920
+// 0 !CATEGORY Tile
+// 0 !KEYWORDS Bricklink 14769pb0210, Brickowl 158035, Brickset 36163, Fried Egg
+// 0 !KEYWORDS Rebrickable 14769pr0023, Set 70920
 // 
 // 0 !HISTORY 2020-12-29 [PTadmin] Official Update 2020-03
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\14769s01.dat

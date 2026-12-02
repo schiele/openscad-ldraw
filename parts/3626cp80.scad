@@ -6,19 +6,22 @@ function ldraw_lib__3626cp80() = [
 // 0 Minifig Head with Mouth Closed Stern / Mouth Open Scared 2-Sided Pattern
 // 0 Name: 3626cp80.dat
 // 0 Author: Philippe Hurbain [Philo]
-// 0 !LDRAW_ORG Part UPDATE 2024-09
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS BrickLink 3626pb1337, Rebrickable 3626cpr1760, Set 40336, Set 70657
-// 0 !KEYWORDS Set 80103
+// 0 !CATEGORY Minifig
+// 0 !KEYWORDS BrickLink 3626pb1337, Brickowl 100420, Brickset 23090
+// 0 !KEYWORDS Rebrickable 3626cpr1760, Set 40336, Set 70657, Set 80103
 // 
 // 0 !HISTORY 2019-06-28 [PTadmin] Official Update 2019-01
 // 0 !HISTORY 2024-10-26 [Lego-Manfred] Reference and sets added
 // 0 !HISTORY 2024-10-27 [OrionP] Official Update 2024-09
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\3626cs02.dat
   [1,16,0,0,0,1,0,0,0,1,0,0,0,1, ldraw_lib__s__3626cs02()],

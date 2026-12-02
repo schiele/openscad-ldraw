@@ -6,7 +6,7 @@ function ldraw_lib__3846p45() = [
 // 0 Minifig Shield Triangular with Black Falcon Blue Border Pattern
 // 0 Name: 3846p45.dat
 // 0 Author: Chris Dee [cwdee]
-// 0 !LDRAW_ORG Part UPDATE 2018-01
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
@@ -14,7 +14,8 @@ function ldraw_lib__3846p45() = [
   [0,"BFC","CCW"],
 // 
 // 0 !CATEGORY Minifig Accessory
-// 0 !KEYWORDS BrickLink 3846px9, Rebrickable 3846pr0028, Set 0011-3
+// 0 !KEYWORDS BrickLink 3846px9, Brickowl 851092, Rebrickable 3846pr0028
+// 0 !KEYWORDS Set 0011-3
 // 
 // 0 !HISTORY 2002-12-31 [cwdee] Made colour-specific part
 // 0 !HISTORY 2003-12-19 [PTadmin] Official Update 2003-03
@@ -22,6 +23,8 @@ function ldraw_lib__3846p45() = [
 // 0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
 // 0 !HISTORY 2017-08-13 [MagFors] bfc'd
 // 0 !HISTORY 2018-01-30 [PTadmin] Official Update 2018-01
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\3846s01.dat

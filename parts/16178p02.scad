@@ -5,7 +5,7 @@ function ldraw_lib__16178p02() = [
 // 0 Minifig Construction Helmet with Nougat Hair Ponytail
 // 0 Name: 16178p02.dat
 // 0 Author: Vincent Messenet [Cheenzo]
-// 0 !LDRAW_ORG Part UPDATE 2022-04
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
@@ -13,9 +13,12 @@ function ldraw_lib__16178p02() = [
   [0,"BFC","CCW"],
 // 
 // 0 !CATEGORY Minifig Headwear
-// 0 !KEYWORDS BrickLink 16178pb02, Rebrickable 16178pr0002, Set 60327
+// 0 !KEYWORDS BrickLink 16178pb02, Brickowl 765990, Brickset 29211
+// 0 !KEYWORDS Rebrickable 16178pat0002, Set 60327
 // 
 // 0 !HISTORY 2022-07-18 [PTadmin] Official Update 2022-04
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\16175s01.dat

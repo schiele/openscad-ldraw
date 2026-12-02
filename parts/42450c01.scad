@@ -4,7 +4,7 @@ function ldraw_lib__42450c01() = [
 // 0 Minifig Cape Cloth with Pointed Ends and Collar (Formed)
 // 0 Name: 42450c01.dat
 // 0 Author: Philippe Hurbain [Philo]
-// 0 !LDRAW_ORG Part UPDATE 2019-01
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
@@ -12,11 +12,14 @@ function ldraw_lib__42450c01() = [
   [0,"BFC","CCW"],
 // 
 // 0 !CATEGORY Minifig Neckwear
-// 0 !KEYWORDS BrickLink 42450, Cloak, Dracula, Rebrickable 42450, vampire
+// 0 !KEYWORDS Bricklink 43906, Brickowl 480836, Brickset 42450, Cloak, Dracula
+// 0 !KEYWORDS Rebrickable 42450, vampire
 // 
 // 0 !HISTORY 2013-08-14 {LEGO Digital Designer} Original part shape
 // 0 !HISTORY 2019-05-21 [Philo] File preparation for LDraw Parts Tracker
 // 0 !HISTORY 2019-06-28 [PTadmin] Official Update 2019-01
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 3 16 25.15 -6.35 8.85 19.13 -0.94 5.11 19.16 -5.6 15.6

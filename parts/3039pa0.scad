@@ -4,17 +4,20 @@ function ldraw_lib__3039pa0() = [
 // 0 Slope Brick 45  2 x  2 with Screen with Black and Yellow Border Pattern
 // 0 Name: 3039pa0.dat
 // 0 Author: Tim Lampmann [L4mpi]
-// 0 !LDRAW_ORG Part UPDATE 2019-03
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS Bricklink 3039px15, Rebrickable 3039pr9957, rock raiders
-// 0 !KEYWORDS Set 4127417
+// 0 !CATEGORY Slope
+// 0 !KEYWORDS Bricklink 3039px15, Brickowl 906646, Rebrickable 3039pr9957
+// 0 !KEYWORDS rock raiders, Set 4127417
 // 
 // 0 !HISTORY 2019-12-27 [PTadmin] Official Update 2019-03
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\3039s01.dat

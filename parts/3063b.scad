@@ -13,14 +13,15 @@ function ldraw_lib__3063b() = [
 // 0 Brick  2 x  2 Corner Round with Stud Notch
 // 0 Name: 3063b.dat
 // 0 Author: James Jessiman
-// 0 !LDRAW_ORG Part UPDATE 2013-01
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS BrickLink 3063, macaroni
+// 0 !CATEGORY Brick
+// 0 !KEYWORDS Brickowl 612208, Brickset 3063, macaroni
 // 
 // 0 !HISTORY 2002-07-08 [sbliss] Added keyword, made BFC compliant, recoded poor inside top
 // 0 !HISTORY 2002-08-18 [PTadmin] Official Update 2002-04
@@ -29,6 +30,8 @@ function ldraw_lib__3063b() = [
 // 0 !HISTORY 2013-06-09 [MMR1988] Completely rewritten
 // 0 !HISTORY 2013-06-10 [PTadmin] renamed from 3063
 // 0 !HISTORY 2013-07-21 [PTadmin] Official Update 2013-01
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 0 // outside

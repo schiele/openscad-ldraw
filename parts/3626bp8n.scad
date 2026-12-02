@@ -6,16 +6,20 @@ function ldraw_lib__3626bp8n() = [
 // 0 Minifig Head with Orange Sunglasses with Nose Piece, Open Mouth and Chin Dimple Pattern
 // 0 Name: 3626bp8n.dat
 // 0 Author: Evert-Jan Boer [ejboer]
-// 0 !LDRAW_ORG Part UPDATE 2025-04
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS BrickLink 3626pb0641, Rebrickable 3626cpr0914, Set 60005
+// 0 !CATEGORY Minifig
+// 0 !KEYWORDS BrickLink 3626pb0641, Brickowl 131972, Brickset 99810
+// 0 !KEYWORDS Rebrickable 3626cpr0914, Set 60005
 // 
 // 0 !HISTORY 2025-04-27 [OrionP] Official Update 2025-04
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\3626bs02.dat

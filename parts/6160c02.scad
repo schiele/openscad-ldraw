@@ -5,16 +5,19 @@ function ldraw_lib__6160c02() = [
 // 0 Window  1 x  4 x  6 with Fixed Transparent Green Glass
 // 0 Name: 6160c02.dat
 // 0 Author: Magnus Forsberg [MagFors]
-// 0 !LDRAW_ORG Shortcut UPDATE 2015-02
+// 0 !LDRAW_ORG Shortcut UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS BrickLink 6160c04
+// 0 !CATEGORY Window
+// 0 !KEYWORDS BrickLink 6160c04, Brickowl 132464
 // 
 // 0 !HISTORY 2015-12-30 [PTadmin] Official Update 2015-02
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 6160a.dat

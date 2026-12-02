@@ -17,14 +17,15 @@ function ldraw_lib__2923() = [
 // 0 Hinge Bar  2.5 with  2 and  3 Fingers on Ends
 // 0 Name: 2923.dat
 // 0 Author: James Jessiman
-// 0 !LDRAW_ORG Part UPDATE 2011-01
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS arm, Claw, pantograph, Rebrickable 2880, robot finger
+// 0 !CATEGORY Hinge
+// 0 !KEYWORDS arm, Brickowl 958512, Claw, pantograph, robot finger
 // 0 !KEYWORDS train catenary holder
 // 
 // 0 !HISTORY 1998-07-15 [PTadmin] Official Update 1998-07
@@ -39,6 +40,8 @@ function ldraw_lib__2923() = [
 // 0 !HISTORY 2010-07-15 [MMR1988] Add bumps, correct gaps, primitive substitution
 // 0 !HISTORY 2010-07-16 [MagFors] Closed hairline gaps
 // 0 !HISTORY 2011-07-25 [PTadmin] Official Update 2011-01
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 0 -20 4 0 0 0 0 4 0 1 0 4-4edge.dat

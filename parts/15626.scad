@@ -22,7 +22,7 @@ function ldraw_lib__15626() = [
 // 0 Panel  4 x 16 x 10 with Gate
 // 0 Name: 15626.dat
 // 0 Author: Massimo Maso [Sirio]
-// 0 !LDRAW_ORG Part UPDATE 2023-02
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 !HELP Left door position: -76 92 -20
@@ -32,9 +32,14 @@ function ldraw_lib__15626() = [
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
+// 0 !CATEGORY Panel
+// 0 !KEYWORDS Brickowl 836633
+// 
 // 0 !HISTORY 2015-11-03 {LEGO Digital Designer} Original part shape
 // 0 !HISTORY 2020-10-13 [Sirio] File preparation for LDraw Parts Tracker
 // 0 !HISTORY 2023-04-17 [OrionP] Official Update 2023-02
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 0 // Subparts

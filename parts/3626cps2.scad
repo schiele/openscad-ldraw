@@ -5,17 +5,20 @@ function ldraw_lib__3626cps2() = [
 // 0 Minifig Head with White Pupils, Dark Bluish Grey Eyebrows and Dark Red Scars Pattern
 // 0 Name: 3626cps2.dat
 // 0 Author: Evert-Jan Boer [ejboer]
-// 0 !LDRAW_ORG Part UPDATE 2022-06
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS BrickLink 3626pb0412, Darth Vader, Rebrickable 3626cpr0639
-// 0 !KEYWORDS Set 10212, set 75056, Star Wars
+// 0 !CATEGORY Minifig
+// 0 !KEYWORDS BrickLink 3626pb0412, Brickowl 191636, Brickset 92477, Darth Vader
+// 0 !KEYWORDS Rebrickable 3626cpr0639, Set 10212, set 75056, Star Wars
 // 
 // 0 !HISTORY 2022-12-20 [PTadmin] Official Update 2022-06
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 0 // 62 5 -9.1923 4 -9.1923 -9.1923 6.4433 -9.1923

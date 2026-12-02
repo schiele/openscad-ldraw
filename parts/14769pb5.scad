@@ -5,16 +5,20 @@ function ldraw_lib__14769pb5() = [
 // 0 Tile  2 x  2 Round with Round Underside Stud with Red X-Men Logo in Bright Light Orange Circle Pattern
 // 0 Name: 14769pb5.dat
 // 0 Author: Rolf Osterthun [Rolf]
-// 0 !LDRAW_ORG Part UPDATE 2022-04
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS BrickLink 14769pb516, Rebrickable 14769pr1233, Set 76202
+// 0 !CATEGORY Tile
+// 0 !KEYWORDS Bricklink 14769pb0516, Brickowl 1414205, Brickset 87210
+// 0 !KEYWORDS Rebrickable 14769pr1233, Set 76202
 // 
 // 0 !HISTORY 2022-07-18 [PTadmin] Official Update 2022-04
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\14769s01.dat

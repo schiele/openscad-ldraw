@@ -4,18 +4,21 @@ function ldraw_lib__4162p0r() = [
 // 0 Tile  1 x  8 with "Headquarters" Pattern
 // 0 Name: 4162p0r.dat
 // 0 Author: J.C. Tchang [tchang]
-// 0 !LDRAW_ORG Part UPDATE 2013-02
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS 1950, Architect, BrickLink 4162pb101, Le Corbusier, New York City
-// 0 !KEYWORDS Oscar Niemeyer, Rebrickable 4162pr0029, Set 21018
-// 0 !KEYWORDS United Nations Headquarters, USA
+// 0 !CATEGORY Tile
+// 0 !KEYWORDS 1950, Architect, BrickLink 4162pb101, Brickowl 543304
+// 0 !KEYWORDS Brickset 15622, Le Corbusier, New York City, Oscar Niemeyer
+// 0 !KEYWORDS Rebrickable 4162pr0029, Set 21018, United Nations Headquarters, USA
 // 
 // 0 !HISTORY 2013-12-23 [PTadmin] Official Update 2013-02
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 0 // Text produced by txt2dat, using "Arial" font

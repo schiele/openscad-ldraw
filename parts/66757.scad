@@ -6,16 +6,19 @@ function ldraw_lib__66757() = [
 // 0 Electric Powered Up 2 Port Hub Rechargeable Battery
 // 0 Name: 66757.dat
 // 0 Author: Philippe Hurbain [Philo]
-// 0 !LDRAW_ORG Shortcut UPDATE 2022-03
+// 0 !LDRAW_ORG Shortcut UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS BrickLink 63792c01, Spike Essential
+// 0 !CATEGORY Electric
+// 0 !KEYWORDS BrickLink 63792c01, Brickowl 1367360, Spike Essential
 // 
 // 0 !HISTORY 2022-05-07 [PTadmin] Official Update 2022-03
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 u9557.dat

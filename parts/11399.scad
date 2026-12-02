@@ -10,14 +10,19 @@ function ldraw_lib__11399() = [
 // 0 Plate  4 x  4 with 2 Clips Horizontal (Open C-Clips)
 // 0 Name: 11399.dat
 // 0 Author: Owen Burgoyne [C3POwen]
-// 0 !LDRAW_ORG Part UPDATE 2013-01
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
+// 0 !CATEGORY Plate
+// 0 !KEYWORDS Brickowl 949638
+// 
 // 0 !HISTORY 2013-07-21 [PTadmin] Official Update 2013-01
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 4 0 1 0 0 0 -1 0 0 0 1 stug4-3x3.dat

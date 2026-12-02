@@ -13,7 +13,6 @@ function ldraw_lib__2744d02() = [
   [0,"BFC","CCW"],
 // 
 // 0 !CATEGORY Sticker Shortcut
-// 
 // 0 !KEYWORDS Bricklink 2744pb008, Hovercraft, set 8824, Technic
 // 
 // 0 !HISTORY 2026-04-27 [OrionP] Official Update 2026-04

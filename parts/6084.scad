@@ -16,12 +16,15 @@ function ldraw_lib__6084() = [
 // 0 Windscreen  8 x  3.6 x  4.5 Octagonal Canopy Half
 // 0 Name: 6084.dat
 // 0 Author: Bram Lambrecht
-// 0 !LDRAW_ORG Part UPDATE 2017-01
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
+// 
+// 0 !CATEGORY Windscreen
+// 0 !KEYWORDS Brickowl 920825
 // 
 // 0 !HISTORY 1998-02-12 [PTadmin] Official Update 1998-02
 // 0 !HISTORY 1999-05-17 [PTadmin] Official Update 1999-03
@@ -32,6 +35,8 @@ function ldraw_lib__6084() = [
 // 0 !HISTORY 2015-01-12 [Steffen] modified with WINDZ for BFC compliance
 // 0 !HISTORY 2017-02-04 [MagFors] Added hinge bumps
 // 0 !HISTORY 2017-12-30 [PTadmin] Official Update 2017-01
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 0 // exterior lines (right)

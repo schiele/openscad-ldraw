@@ -15,12 +15,15 @@ function ldraw_lib__4747() = [
 // 0 Brick  2 x  4 with Coupling, Male
 // 0 Name: 4747.dat
 // 0 Author: Tore Eriksson [Tore_Eriksson]
-// 0 !LDRAW_ORG Part UPDATE 2015-01
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
+// 
+// 0 !CATEGORY Brick
+// 0 !KEYWORDS Bricklink 4747a, Brickowl 898735
 // 
 // 0 !HISTORY 1998-05-21 [PTadmin] Official Update 1998-05
 // 0 !HISTORY 2007-07-08 [PTadmin] Header formatted for Contributor Agreement
@@ -28,6 +31,8 @@ function ldraw_lib__4747() = [
 // 0 !HISTORY 2014-11-21 [roland] Auto-corrected with libfix version of LDCad 1.4
 // 0 !HISTORY 2015-02-25 [MMR1988] BFCed, used more primitives
 // 0 !HISTORY 2015-10-11 [PTadmin] Official Update 2015-01
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 4 0 1 0 0 0 -5 0 0 0 1 stug4-1x3.dat

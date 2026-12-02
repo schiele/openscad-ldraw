@@ -5,16 +5,20 @@ function ldraw_lib__14769p06() = [
 // 0 Tile  2 x  2 Round with Round Underside Stud with Black and Dark Bluish Grey Grid Pattern
 // 0 Name: 14769p06.dat
 // 0 Author: Damien Roux [Darats]
-// 0 !LDRAW_ORG Part UPDATE 2017-01
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS BrickLink 14769pb003, Rebrickable 14769pr0004, set 10242
+// 0 !CATEGORY Tile
+// 0 !KEYWORDS Bricklink 14769pb0003, Brickowl 20950, Brickset 49039
+// 0 !KEYWORDS Rebrickable 14769pr0004, set 10242
 // 
 // 0 !HISTORY 2017-12-30 [PTadmin] Official Update 2017-01
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\14769s01.dat

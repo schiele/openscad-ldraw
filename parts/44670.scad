@@ -5,7 +5,7 @@ function ldraw_lib__44670() = [
 // 0 Duplo Plate  2 x  8 with 4L Bar
 // 0 Name: 44670.dat
 // 0 Author: Steffen [Steffen]
-// 0 !LDRAW_ORG Part UPDATE 2015-01
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
@@ -13,9 +13,12 @@ function ldraw_lib__44670() = [
   [0,"BFC","CCW"],
 // 
 // 0 !CATEGORY Plate
+// 0 !KEYWORDS Brickowl 630233
 // 
 // 0 !HISTORY 2015-01-10 [cwdee] Adjusted bar diameter
 // 0 !HISTORY 2015-10-11 [PTadmin] Official Update 2015-01
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 0 -120 -1 0 0 0 1 0 0 0 -1 s\44670s01.dat

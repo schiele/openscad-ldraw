@@ -6,19 +6,22 @@ function ldraw_lib__3006() = [
 // 0 Brick  2 x 10
 // 0 Name: 3006.dat
 // 0 Author: James Jessiman
-// 0 !LDRAW_ORG Part UPDATE 2002-03
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
+// 0 !CATEGORY Brick
+// 0 !KEYWORDS Brickowl 312451
+// 
 // 0 !HISTORY 2001-10-26 [PTadmin] Official Update 2001-01
-// 0 !HISTORY 2002-05-07 {unknown} BFC Certification
+// 0 !HISTORY 2002-05-07 {Kyle J. Mcdonald} BFC Certification
 // 0 !HISTORY 2002-06-11 [PTadmin] Official Update 2002-03
 // 0 !HISTORY 2007-05-11 [PTadmin] Header formatted for Contributor Agreement
 // 0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
-// 
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 1 16 80 4 0 1 0 0 0 -5 0 0 0 1 stud4.dat
   [1,16,80,4,0,1,0,0,0,-5,0,0,0,1, ldraw_lib__stud4()],
@@ -98,7 +101,6 @@ function ldraw_lib__3006() = [
   [1,16,-70,0,-10,1,0,0,0,1,0,0,0,1, ldraw_lib__stud()],
 // 1 16 -90 0 -10 1 0 0 0 1 0 0 0 1 stud.dat
   [1,16,-90,0,-10,1,0,0,0,1,0,0,0,1, ldraw_lib__stud()],
-// 0
 ];
 module ldraw_lib__3006(step=0, col=false, unit=2/5, alt=false, line=0.2, solid=!$preview)
     makepoly(ldraw_lib__3006(), step=step, col=col, unit=unit, alt=alt, line=line, solid=solid);

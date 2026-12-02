@@ -5,16 +5,19 @@ function ldraw_lib__700a() = [
 // 0 Brick 10 x 20 without Underside Studs
 // 0 Name: 700a.dat
 // 0 Author: Michael Heidemann [mikeheide]
-// 0 !LDRAW_ORG Part UPDATE 2010-01
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS BrickLink bb0340, Rebrickable 700b
+// 0 !CATEGORY Brick
+// 0 !KEYWORDS Bricklink 700eX, Brickowl 334075, Rebrickable 700b
 // 
 // 0 !HISTORY 2010-04-05 [PTadmin] Official Update 2010-01
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 0 BFC INVERTNEXT

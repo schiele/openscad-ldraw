@@ -9,18 +9,23 @@ function ldraw_lib__44567a() = [
 // 0 Hinge Plate  1 x  2 Locking with Groove with Single Finger On Side Vertical
 // 0 Name: 44567a.dat
 // 0 Author: Orion Pobursky [OrionP]
-// 0 !LDRAW_ORG Part UPDATE 2022-05
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
+// 0 !CATEGORY Hinge
+// 0 !KEYWORDS Brickowl 438566, Brickset 44567
+// 
 // 0 !HISTORY 2004-11-06 [PTadmin] Official Update 2004-04
 // 0 !HISTORY 2007-07-04 [PTadmin] Header formatted for Contributor Agreement
 // 0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
 // 0 !HISTORY 2019-07-20 [MagFors] Renamed from 44567
 // 0 !HISTORY 2022-09-15 [PTadmin] Official Update 2022-05
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 4 0 0 0 1 0 -1 0 -1 0 0 stud3.dat

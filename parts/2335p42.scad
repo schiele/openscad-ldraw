@@ -5,17 +5,20 @@ function ldraw_lib__2335p42() = [
 // 0 Flag  2 x  2 with Lion Head on Blue and Yellow Diagonal Stripes Background Pattern
 // 0 Name: 2335p42.dat
 // 0 Author: Evert-Jan Boer [ejboer]
-// 0 !LDRAW_ORG Part UPDATE 2020-03
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS Bricklink 2335px10, Knights Kingdom, Rebrickable 2335pr0025
-// 0 !KEYWORDS Set 4816, Set 6091, Set 6098
+// 0 !CATEGORY Flag
+// 0 !KEYWORDS Bricklink 2335px10, Brickowl 956321, Knights Kingdom
+// 0 !KEYWORDS Rebrickable 2335pr0025, Set 4816, Set 6091, Set 6098
 // 
 // 0 !HISTORY 2020-12-29 [PTadmin] Official Update 2020-03
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\2335s01.dat

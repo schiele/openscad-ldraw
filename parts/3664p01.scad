@@ -18,7 +18,7 @@ function ldraw_lib__3664p01() = [
 // 0 Duplo Brick  2 x  2 x  2 Curved Top with Clock Hands 10:08 Pattern
 // 0 Name: 3664p01.dat
 // 0 Author: Tim Lampmann [L4mpi]
-// 0 !LDRAW_ORG Part UPDATE 2024-04
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
@@ -26,13 +26,16 @@ function ldraw_lib__3664p01() = [
   [0,"BFC","CCW"],
 // 
 // 0 !CATEGORY Brick
-// 0 !KEYWORDS Bricklink 3664pb12, Fire Station, police, Rebrickable 3664pr0023
-// 0 !KEYWORDS Set 2220, Set 2683, Set 2741, Set 2745, Train
+// 0 !KEYWORDS Bricklink 3664pb12, Brickowl 443659, Fire Station, police
+// 0 !KEYWORDS Rebrickable 3664pr0023, Set 2220, Set 2683, Set 2741, Set 2745
+// 0 !KEYWORDS Train
 // 
 // 0 !HISTORY 2020-06-28 [PTadmin] Official Update 2020-01
 // 0 !HISTORY 2022-09-07 [RainbowDolphin] Made top semi-cylinder hi-res to comply with latest part regulations
 // 0 !HISTORY 2024-03-23 [OrionP] Updated ring primitives
 // 0 !HISTORY 2024-05-28 [OrionP] Official Update 2024-04
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\3664s01.dat
   [1,16,0,0,0,1,0,0,0,1,0,0,0,1, ldraw_lib__s__3664s01()],

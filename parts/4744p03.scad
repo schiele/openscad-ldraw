@@ -13,6 +13,7 @@ function ldraw_lib__4744p03() = [
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
+// 0 !CATEGORY Brick
 // 0 !KEYWORDS basic, Bricklink 4744px15, Brickowl 322995, dacta, Dad, Father
 // 0 !KEYWORDS fireman, Freestyle, Rebrickable 4744pr0007, Set 1504, Set 1688
 // 0 !KEYWORDS Set 1699, Set 1701, Set 1703, Set 1706, Set 1716, Set 345, Set 4145

@@ -8,7 +8,7 @@ function ldraw_lib__6177973fc01() = [
 // 0 Sticker  4.0 x  1.8 with Red "6", Black Logos and Green Stripes on Silver Background (Formed)
 // 0 Name: 6177973fc01.dat
 // 0 Author: Massimo Maso [Sirio]
-// 0 !LDRAW_ORG Unofficial_Part
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
@@ -19,6 +19,8 @@ function ldraw_lib__6177973fc01() = [
 // 0 !KEYWORDS 2016, AMG, BrickLink 75883stk01, Brickowl 129746, F1, Formula one
 // 0 !KEYWORDS Hybrid, Mercedes, Nico Rosberg, Petronas, Rebrickable 30901
 // 0 !KEYWORDS Set 75883, Speed Champions, Team, W07
+// 
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 1 16 0 1.2836 19.12 1 0 0 0 .9981 -.0614 0 .0614 .9981 s\6177973fs01.dat
   [1,16,0,1.2836,19.12,1,0,0,0,.9981,-.0614,0,.0614,.9981, ldraw_lib__s__6177973fs01()],

@@ -4,17 +4,22 @@ function ldraw_lib__32212() = [
 // 0 Znap Connector  1 x  3 -  2 Way Axial
 // 0 Name: 32212.dat
 // 0 Author: Michael Heidemann [mikeheide]
-// 0 !LDRAW_ORG Part UPDATE 2025-09
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
+// 0 !CATEGORY Znap
+// 0 !KEYWORDS Brickowl 255805
+// 
 // 0 !HISTORY 2005-07-17 [t.woelk] Secondary author
 // 0 !HISTORY 2010-07-05 [PTadmin] Official Update 2010-02
 // 0 !HISTORY 2025-09-27 [OrionP] Changed winding to CCW
 // 0 !HISTORY 2025-09-29 [OrionP] Official Update 2025-09
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 4 16 10 -10 -15 10 10 -15 10 10 15 10 -10 15
   [4,16,10,-10,-15,10,10,-15,10,10,15,10,-10,15],

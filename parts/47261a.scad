@@ -7,17 +7,22 @@ function ldraw_lib__47261a() = [
 // 0 Sticker  2.9 x  2.9 Round with 16 LDU Hole with 4 Alternating Black/White Sectors
 // 0 Name: 47261a.dat
 // 0 Author: Michael Heidemann [mikeheide]
-// 0 !LDRAW_ORG Part UPDATE 2018-02
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
+// 0 !CATEGORY Sticker
+// 0 !KEYWORDS Bricklink 8454stk01, Brickowl 144309, Rebrickable 47261
+// 
 // 0 !HISTORY 2011-07-25 [PTadmin] Official Update 2011-01
 // 0 !HISTORY 2017-07-03 [cwdee] Use cylinder primitives with conditional lines
 // 0 !HISTORY 2017-08-19 [MagFors] primitive substitution to reduce number of triangles
 // 0 !HISTORY 2018-12-08 [PTadmin] Official Update 2018-02
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 15 0 -.25 0 29 0 0 0 .25 0 0 0 29 4-4cyli.dat

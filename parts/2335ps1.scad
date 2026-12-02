@@ -5,15 +5,16 @@ function ldraw_lib__2335ps1() = [
 // 0 Flag  2 x  2 with SW Pod Racer Circuitry Pattern
 // 0 Name: 2335ps1.dat
 // 0 Author: Carsten Schmitz [Deckard]
-// 0 !LDRAW_ORG Part UPDATE 2018-02
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS conduit, cover, Episode One, flap, machinery, Rebrickable 2335pr0028
-// 0 !KEYWORDS Sebulba, Set 7171, Star Wars
+// 0 !CATEGORY Flag
+// 0 !KEYWORDS Brickowl 822618, conduit, cover, Episode One, flap, machinery
+// 0 !KEYWORDS Rebrickable 2335pr0028, Sebulba, Set 7171, Star Wars
 // 
 // 0 !HISTORY 2002-04-25 [PTadmin] Official Update 2002-02
 // 0 !HISTORY 2002-06-22 [fwcain] #1: References to dithered colors' subfiles were not using proper color codes...
@@ -28,6 +29,8 @@ function ldraw_lib__2335ps1() = [
 // 0 !HISTORY 2013-03-15 [mikeheide] modified with WINDZ for BFC compliance
 // 0 !HISTORY 2017-03-30 [ejboer] Rewrote from scratch and subparted pattern
 // 0 !HISTORY 2018-12-08 [PTadmin] Official Update 2018-02
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\2335s01.dat

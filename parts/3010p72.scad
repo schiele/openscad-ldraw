@@ -4,20 +4,24 @@ function ldraw_lib__3010p72() = [
 // 0 Brick  1 x  4 with Stripes and Wrench Pattern
 // 0 Name: 3010p72.dat
 // 0 Author: Niels Karsdorp [nielsk]
-// 0 !LDRAW_ORG Part UPDATE 2025-09
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS BrickLink 3010px6, Garage, Rebrickable 3010apr9959, Set 6468, tool
+// 0 !CATEGORY Brick
+// 0 !KEYWORDS BrickLink 3010px6, Brickowl 137013, Garage, Rebrickable 3010apr9959
+// 0 !KEYWORDS Set 6468, tool
 // 
 // 0 !CMDLINE -c4
 // 
 // 0 !HISTORY 2010-12-31 [PTadmin] Official Update 2010-03
 // 0 !HISTORY 2025-09-27 [OrionP] Changed winding to CCW
 // 0 !HISTORY 2025-09-29 [OrionP] Official Update 2025-09
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\3010s01.dat
   [1,16,0,0,0,1,0,0,0,1,0,0,0,1, ldraw_lib__s__3010s01()],

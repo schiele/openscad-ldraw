@@ -12,15 +12,16 @@ function ldraw_lib__30213() = [
 // 0 Rock  2 x  2 Crystal 3 Point
 // 0 Name: 30213.dat
 // 0 Author: Paul Easter [pneaster]
-// 0 !LDRAW_ORG Part UPDATE 2017-01
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS Aquazone, rock raiders, rockraiders, space port, Spaceport
-// 0 !KEYWORDS underground
+// 0 !CATEGORY Rock
+// 0 !KEYWORDS Aquazone, Brickowl 215696, rock raiders, rockraiders, space port
+// 0 !KEYWORDS Spaceport, underground
 // 
 // 0 !HISTORY 2000-05-07 [PTadmin] Official Update 2000-01
 // 0 !HISTORY 2007-06-07 [PTadmin] Header formatted for Contributor Agreement
@@ -28,6 +29,8 @@ function ldraw_lib__30213() = [
 // 0 !HISTORY 2017-07-06 [MagFors] Modified with WINDZ for BFC compliance
 // 0 !HISTORY 2017-07-07 [MagFors] Closed gaps
 // 0 !HISTORY 2017-12-30 [PTadmin] Official Update 2017-01
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 4 0 6 0 0 0 1 0 0 0 6 4-4edge.dat

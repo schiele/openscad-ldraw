@@ -14,7 +14,9 @@ function ldraw_lib__3626bph7() = [
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS BrickLink 3626pb0475, Rebrickable 3626cpr0703, Set 0756692571
+// 0 !CATEGORY Minifig
+// 0 !KEYWORDS BrickLink 3626pb0475, Brickowl 849247, Brickset 92602
+// 0 !KEYWORDS Rebrickable 3626cpr0703, Set 0756692571
 // 
 // 0 !CMDLINE -c78
 // 

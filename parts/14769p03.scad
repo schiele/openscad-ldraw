@@ -5,21 +5,24 @@ function ldraw_lib__14769p03() = [
 // 0 Tile  2 x  2 Round with Round Underside Stud with Magenta and Bright Pink Life Preserver with Curved Bands Pattern
 // 0 Name: 14769p03.dat
 // 0 Author: Philippe Hurbain [Philo]
-// 0 !LDRAW_ORG Part UPDATE 2020-03
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS Beach, boat, Bricklink 14769pb002, Friends, Pool
-// 0 !KEYWORDS Rebrickable 14769pr0009, Set 10747, Set 41028, Set 41033, Set 41099
-// 0 !KEYWORDS Set 41306, Set 41313, Set 41316, Set 41317, Set 41347, Set 471801
-// 0 !KEYWORDS Set 853778, ship
+// 0 !CATEGORY Tile
+// 0 !KEYWORDS Beach, boat, Bricklink 14769pb0002, Brickowl 835104, Brickset 10213
+// 0 !KEYWORDS Friends, Pool, Rebrickable 14769pr0009, Set 10747, Set 41028
+// 0 !KEYWORDS Set 41033, Set 41099, Set 41306, Set 41313, Set 41316, Set 41317
+// 0 !KEYWORDS Set 41347, Set 471801, Set 853778, ship
 // 
 // 0 !HISTORY 2014-12-23 [PTadmin] Official Update 2014-02
 // 0 !HISTORY 2020-09-17 [RainbowDolphin] Subfiled for common print pattern with 4150p08, added Bricklink reference and set numbers
 // 0 !HISTORY 2020-12-29 [PTadmin] Official Update 2020-03
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\14769s01.dat

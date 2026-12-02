@@ -7,17 +7,20 @@ function ldraw_lib__76382p5k() = [
 // 0 Minifig Torso with Arms and Hands with Vest with Black Pockets and Buttons, Dark Azure Stripes and White Waistband Pattern
 // 0 Name: 76382p5k.dat
 // 0 Author: Philippe Hurbain [Philo]
-// 0 !LDRAW_ORG Shortcut UPDATE 2025-01
+// 0 !LDRAW_ORG Shortcut UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS Animal Crossing, Bricklink 973pb5584c01, marshal, Nintendo
-// 0 !KEYWORDS Rebrickable 973c27h11pr7052, Set 77048
+// 0 !CATEGORY Minifig
+// 0 !KEYWORDS Animal Crossing, Bricklink 973pb5584c01, Brickowl 814706, marshal
+// 0 !KEYWORDS Nintendo, Rebrickable 973c27h26pr0001, Set 77048
 // 
 // 0 !HISTORY 2025-01-20 [OrionP] Official Update 2025-01
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 973p5k.dat
   [1,16,0,0,0,1,0,0,0,1,0,0,0,1, ldraw_lib__973p5k()],

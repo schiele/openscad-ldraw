@@ -7,7 +7,7 @@ function ldraw_lib__74948p02() = [
 // 0 Minifig Compass with White and Yellow Pattern
 // 0 Name: 74948p02.dat
 // 0 Author: Magnus Forsberg [MagFors]
-// 0 !LDRAW_ORG Shortcut UPDATE 2022-06
+// 0 !LDRAW_ORG Shortcut UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
@@ -16,9 +16,12 @@ function ldraw_lib__74948p02() = [
 // 
 // 0 !CATEGORY Minifig Accessory
 // 0 !KEYWORDS Aquanauts, Aquaraider, aquashark, Aquazone, BrickLink 70001c01pb01
-// 0 !KEYWORDS Hydronauts, Rebrickable 70001pr0001, Set 1822, Stingray
+// 0 !KEYWORDS Brickowl 94181, Hydronauts, Rebrickable 70001pr0001, Set 1822
+// 0 !KEYWORDS Stingray
 // 
 // 0 !HISTORY 2022-12-20 [PTadmin] Official Update 2022-06
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 47 0 0 0 1 0 0 0 1 0 0 0 1 6095.dat

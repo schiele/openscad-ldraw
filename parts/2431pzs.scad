@@ -4,17 +4,20 @@ function ldraw_lib__2431pzs() = [
 // 0 Tile  1 x  4 with  6 Black Pouches Pattern
 // 0 Name: 2431pzs.dat
 // 0 Author: Evert-Jan Boer [ejboer]
-// 0 !LDRAW_ORG Part UPDATE 2022-04
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS Boba Fett, Brickheadz, Bricklink 2431pb544, Rebrickable 2431pr0134
-// 0 !KEYWORDS Set 41629
+// 0 !CATEGORY Tile
+// 0 !KEYWORDS Boba Fett, Brickheadz, Bricklink 2431pb0544, Brickowl 934380
+// 0 !KEYWORDS Brickset 42805, Rebrickable 2431pr0134, Set 41629
 // 
 // 0 !HISTORY 2022-07-18 [PTadmin] Official Update 2022-04
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\2431s01.dat

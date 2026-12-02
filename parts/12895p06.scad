@@ -10,7 +10,7 @@ function ldraw_lib__12895p06() = [
 // 0 Minifig Captains Hat with Black Visor, Gold Anchor and Narrow Braid Pattern
 // 0 Name: 12895p06.dat
 // 0 Author: Magnus Forsberg [MagFors]
-// 0 !LDRAW_ORG Part UPDATE 2023-05
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
@@ -18,10 +18,13 @@ function ldraw_lib__12895p06() = [
   [0,"BFC","CCW"],
 // 
 // 0 !CATEGORY Minifig Headwear
-// 0 !KEYWORDS Bricklink 12895pb05, CMF, Collectible Minifigures Series 23
-// 0 !KEYWORDS Rebrickable 12895pr0002, Set 71034
+// 0 !KEYWORDS Bricklink 12895pb05, Brickowl 1108922, CMF
+// 0 !KEYWORDS Collectible Minifigures Series 23, Rebrickable 12895pr0002
+// 0 !KEYWORDS Set 71034
 // 
 // 0 !HISTORY 2023-10-31 [OrionP] Official Update 2023-05
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 0 // Top and Inside

@@ -8,7 +8,7 @@ function ldraw_lib__4066bp1x() = [
 // 0 Duplo Brick  1 x  2 x  2 with Book and Pencil Pattern
 // 0 Name: 4066bp1x.dat
 // 0 Author: Takeshi Takahashi [RainbowDolphin]
-// 0 !LDRAW_ORG Part UPDATE 2025-04
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
@@ -16,11 +16,13 @@ function ldraw_lib__4066bp1x() = [
   [0,"BFC","CCW"],
 // 
 // 0 !CATEGORY Brick
-// 0 !KEYWORDS BrickLink 4066pb033, house, Rebrickable 4066pr0077, Set 2390
-// 0 !KEYWORDS Set 2818, Set 9148
+// 0 !KEYWORDS BrickLink 4066pb033, Brickowl 56496, house, Rebrickable 4066pr0077
+// 0 !KEYWORDS Set 2390, Set 2818, Set 9148
 // 
 // 0 !HISTORY 2025-03-28 [Holly-Wood] Removed overlap, changed prim
 // 0 !HISTORY 2025-04-27 [OrionP] Official Update 2025-04
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\4066bs01.dat
   [1,16,0,0,0,1,0,0,0,1,0,0,0,1, ldraw_lib__s__4066bs01()],

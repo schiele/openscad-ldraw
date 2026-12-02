@@ -4,7 +4,7 @@ function ldraw_lib__4066bp0w() = [
 // 0 Duplo Brick  1 x  2 x  2 with Mail Bag Large Pattern
 // 0 Name: 4066bp0w.dat
 // 0 Author: Takeshi Takahashi [RainbowDolphin]
-// 0 !LDRAW_ORG Part UPDATE 2020-02
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
@@ -12,10 +12,12 @@ function ldraw_lib__4066bp0w() = [
   [0,"BFC","CCW"],
 // 
 // 0 !CATEGORY Brick
-// 0 !KEYWORDS bricklink 4066pb063, Cargo, Rebrickable 4066pr0139, Set 2433
-// 0 !KEYWORDS Set 2701, Set 2720, Set 2745, Set 2933, Set 9161, Train
+// 0 !KEYWORDS bricklink 4066pb063, Brickowl 147999, Cargo, Rebrickable 4066pr0139
+// 0 !KEYWORDS Set 2433, Set 2701, Set 2720, Set 2745, Set 2933, Set 9161, Train
 // 
 // 0 !HISTORY 2020-09-05 [PTadmin] Official Update 2020-02
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\4066bs01.dat

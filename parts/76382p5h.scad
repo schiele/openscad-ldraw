@@ -7,17 +7,20 @@ function ldraw_lib__76382p5h() = [
 // 0 Minifig Torso with Arms and Hands with Bright Pink/Bright Light Blue/Bright Light Yellow Diagonal Checkered Shirt and White Collar Pattern
 // 0 Name: 76382p5h.dat
 // 0 Author: Philippe Hurbain [Philo]
-// 0 !LDRAW_ORG Shortcut UPDATE 2025-01
+// 0 !LDRAW_ORG Shortcut UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS Animal Crossing, Bricklink 973pb5580c01, Nintendo
-// 0 !KEYWORDS Rebrickable 973c29h27pr7048, Rosie, set 77050
+// 0 !CATEGORY Minifig
+// 0 !KEYWORDS Animal Crossing, Bricklink 973pb5580c01, Brickowl 367080, Nintendo
+// 0 !KEYWORDS Rebrickable 973c32h27pr0001, Rosie, set 77050
 // 
 // 0 !HISTORY 2025-01-20 [OrionP] Official Update 2025-01
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 973p5h.dat
   [1,16,0,0,0,1,0,0,0,1,0,0,0,1, ldraw_lib__973p5h()],

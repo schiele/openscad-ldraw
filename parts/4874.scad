@@ -16,7 +16,7 @@ function ldraw_lib__4874() = [
 // 0 Fabuland Merry-Go-Round Platform
 // 0 Name: 4874.dat
 // 0 Author: Chris Dee [cwdee]
-// 0 !LDRAW_ORG Part UPDATE 2025-09
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
@@ -24,13 +24,15 @@ function ldraw_lib__4874() = [
   [0,"BFC","CCW"],
 // 
 // 0 !CATEGORY Turntable
-// 0 !KEYWORDS Roundabout
+// 0 !KEYWORDS Brickowl 1472406, Roundabout
 // 
 // 0 !HISTORY 2014-12-23 [PTadmin] Official Update 2014-02
 // 0 !HISTORY 2024-03-23 [OrionP] Updated ring primitives
 // 0 !HISTORY 2024-03-24 [OrionP] Official Update 2024-02
 // 0 !HISTORY 2025-09-27 [OrionP] Changed winding to CCW
 // 0 !HISTORY 2025-09-29 [OrionP] Official Update 2025-09
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 1 16 10 0 10 1 0 0 0 1 0 0 0 1 stud10.dat
   [1,16,10,0,10,1,0,0,0,1,0,0,0,1, ldraw_lib__stud10()],

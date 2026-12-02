@@ -6,17 +6,20 @@ function ldraw_lib__2431pzb() = [
 // 0 Tile  1 x  4 with Black Stormtrooper Utility Belt Pattern
 // 0 Name: 2431pzb.dat
 // 0 Author: Damien Roux [Darats]
-// 0 !LDRAW_ORG Part UPDATE 2019-02
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS Brickheadz, Bricklink 2431pb489, Finn, Rebrickable 2431pr0103
-// 0 !KEYWORDS Set 41485
+// 0 !CATEGORY Tile
+// 0 !KEYWORDS Brickheadz, Bricklink 2431pb0489, Brickowl 297993, Brickset 36440
+// 0 !KEYWORDS Finn, Rebrickable 2431pr0103, Set 41485
 // 
 // 0 !HISTORY 2019-09-09 [PTadmin] Official Update 2019-02
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\2431s01.dat

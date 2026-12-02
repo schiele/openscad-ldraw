@@ -16,7 +16,9 @@ function ldraw_lib__6124787c() = [
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS Dimensions, Set 71200
+// 0 !CATEGORY Sticker
+// 0 !KEYWORDS Bricklink 71200stk01a, Brickowl 44019, Dimensions, Rebrickable 23759
+// 0 !KEYWORDS Set 71200
 // 
 // 0 !HISTORY 2022-05-07 [PTadmin] Official Update 2022-03
 // 

@@ -14,6 +14,7 @@ function ldraw_lib__67906() = [
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
+// 0 !CATEGORY Figure
 // 0 !KEYWORDS Minions
 // 
 // 0 !HISTORY 2024-09-30 [OrionP] Official Update 2024-08

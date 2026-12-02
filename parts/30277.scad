@@ -15,12 +15,15 @@ function ldraw_lib__30277() = [
 // 0 Car Base  2 x  8 x  1.333
 // 0 Name: 30277.dat
 // 0 Author: Leonardo Zide [leozide]
-// 0 !LDRAW_ORG Part UPDATE 2009-03
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
+// 
+// 0 !CATEGORY Car
+// 0 !KEYWORDS Brickowl 411062
 // 
 // 0 !HISTORY 1998-07-15 [PTadmin] Official Update 1998-07
 // 0 !HISTORY 2007-06-07 [PTadmin] Header formatted for Contributor Agreement
@@ -31,6 +34,8 @@ function ldraw_lib__30277() = [
 // 0 !HISTORY 2008-07-10 [WilliamH] Added missing lines above wpin2 (2006-09-07)
 // 0 !HISTORY 2008-07-11 [WilliamH] Fixed length of internal box4-1's (2006-09-30)
 // 0 !HISTORY 2009-12-29 [PTadmin] Official Update 2009-03
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 40 4 0 1 0 0 0 -7 0 0 0 1 stud4.dat

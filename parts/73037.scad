@@ -5,14 +5,15 @@ function ldraw_lib__73037() = [
 // 0 Winch  2 x  4 x  2 with Light Grey Drum
 // 0 Name: 73037.dat
 // 0 Author: James Jessiman
-// 0 !LDRAW_ORG Shortcut UPDATE 2017-01
+// 0 !LDRAW_ORG Shortcut UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS BrickLink 73037c00
+// 0 !CATEGORY Winch
+// 0 !KEYWORDS Brickowl 770424
 // 
 // 0 !HISTORY 1998-06-20 [PTadmin] Official Update 1998-06
 // 0 !HISTORY 2003-01-22 [sbliss] Completed header; BFC'ed
@@ -23,6 +24,8 @@ function ldraw_lib__73037() = [
 // 0 !HISTORY 2010-04-05 [PTadmin] Official Update 2010-01
 // 0 !HISTORY 2017-12-23 [cwdee] Use winch body shortcut
 // 0 !HISTORY 2017-12-30 [PTadmin] Official Update 2017-01
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 3750c01.dat

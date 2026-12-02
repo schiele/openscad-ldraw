@@ -8,7 +8,7 @@ function ldraw_lib__4548294b() = [
 // 0 Sticker  1.8 x  1.8 with TV Screen with Man and "CITY"
 // 0 Name: 4548294b.dat
 // 0 Author: Evert-Jan Boer [ejboer]
-// 0 !LDRAW_ORG Part UPDATE 2026-10
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
@@ -16,9 +16,12 @@ function ldraw_lib__4548294b() = [
   [0,"BFC","CCW"],
 // 
 // 0 !CATEGORY Sticker
-// 0 !KEYWORDS Camper, Set 7639
+// 0 !KEYWORDS Bricklink 7639stk01, Brickowl 707867, Camper, Rebrickable 86089
+// 0 !KEYWORDS Set 7639
 // 
 // 0 !HISTORY 2026-10-26 [OrionP] Official Update 2026-10
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\stickerback018x018.dat
   [1,16,0,0,0,1,0,0,0,1,0,0,0,1, ldraw_lib__s__stickerback018x018()],

@@ -7,7 +7,7 @@ function ldraw_lib__4003() = [
 // 0 Wheelbarrow with 1 Wheel
 // 0 Name: 4003.dat
 // 0 Author: Niels Karsdorp [nielsk]
-// 0 !LDRAW_ORG Part UPDATE 2025-09
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
@@ -15,7 +15,7 @@ function ldraw_lib__4003() = [
   [0,"BFC","CCW"],
 // 
 // 0 !CATEGORY Minifig Accessory
-// 0 !KEYWORDS BrickLink bb1310, Fabuland, Rebrickable 503
+// 0 !KEYWORDS Brickowl 1003678, Fabuland, Rebrickable 503
 // 
 // 0 !HISTORY 2009-05-02 [PTadmin] Official Update 2009-01
 // 0 !HISTORY 2010-10-18 [PTadmin] Renamed from 503
@@ -25,6 +25,8 @@ function ldraw_lib__4003() = [
 // 0 !HISTORY 2017-12-30 [PTadmin] Official Update 2017-01
 // 0 !HISTORY 2025-09-27 [OrionP] Changed winding to CCW
 // 0 !HISTORY 2025-09-29 [OrionP] Official Update 2025-09
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 0 // Top layer with studs
 // 2 24 -27 0 -26.5 -32 0 24.5

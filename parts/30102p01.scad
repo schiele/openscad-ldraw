@@ -6,15 +6,16 @@ function ldraw_lib__30102p01() = [
 // 0 Door  2 x  8 x  6 Revolving with Ninja Pattern
 // 0 Name: 30102p01.dat
 // 0 Author: Franklin W. Cain [fwcain]
-// 0 !LDRAW_ORG Part UPDATE 2013-01
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS BrickLink 30102px1, Castle, Rebrickable 30102pr0001, revolving door
-// 0 !KEYWORDS secret door, Set 3052, Wall
+// 0 !CATEGORY Door
+// 0 !KEYWORDS BrickLink 30102px1, Brickowl 674510, Castle, Rebrickable 30102pr0001
+// 0 !KEYWORDS revolving door, secret door, Set 3052, Wall
 // 
 // 0 !CMDLINE -C6
 // 
@@ -22,6 +23,8 @@ function ldraw_lib__30102p01() = [
 // 0 !HISTORY 2010-07-05 [PTadmin] Official Update 2010-02
 // 0 !HISTORY 2013-03-02 [MagFors] Color corrections
 // 0 !HISTORY 2013-07-21 [PTadmin] Official Update 2013-01
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 82 -49 0 0 1 0 0 0 1 0 0 0 1 s\30102p1a.dat

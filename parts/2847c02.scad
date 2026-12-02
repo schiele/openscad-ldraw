@@ -5,7 +5,7 @@ function ldraw_lib__2847c02() = [
 // 0 Electric 9V Battery Box  4 x 14 x  4 Bottom with Red Buttons Complete
 // 0 Name: 2847c02.dat
 // 0 Author: Magnus Forsberg [MagFors]
-// 0 !LDRAW_ORG Shortcut UPDATE 2024-08
+// 0 !LDRAW_ORG Shortcut UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 !HELP Place Batteries here:
@@ -20,8 +20,13 @@ function ldraw_lib__2847c02() = [
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
+// 0 !CATEGORY Electric
+// 0 !KEYWORDS Brickowl 20149, Brickset 74650
+// 
 // 0 !HISTORY 2024-08-03 [GeraldLasser] Used Shortcuts with further details
 // 0 !HISTORY 2024-09-30 [OrionP] Official Update 2024-08
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 2847c00.dat
   [1,16,0,0,0,1,0,0,0,1,0,0,0,1, ldraw_lib__2847c00()],

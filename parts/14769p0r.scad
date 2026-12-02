@@ -9,17 +9,20 @@ function ldraw_lib__14769p0r() = [
 // 0 Tile  2 x  2 Round with White Eye Pattern
 // 0 Name: 14769p0r.dat
 // 0 Author: Marc Giraudet [Mad_Marc]
-// 0 !LDRAW_ORG Part UPDATE 2023-01
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS Bricklink 14769pb332, Rebrickable 14769pr1163, Set 40501
-// 0 !KEYWORDS The Wooden Duck
+// 0 !CATEGORY Tile
+// 0 !KEYWORDS Bricklink 14769pb0332, Brickowl 136217, Brickset 69227
+// 0 !KEYWORDS Rebrickable 14769pr1163, Set 40501, The Wooden Duck
 // 
 // 0 !HISTORY 2023-03-05 [OrionP] Official Update 2023-01
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\14769s01.dat

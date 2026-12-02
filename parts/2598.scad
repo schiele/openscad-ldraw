@@ -4,14 +4,15 @@ function ldraw_lib__2598() = [
 // 0 Windscreen 10 x 10 x  4 Octagonal Canopy
 // 0 Name: 2598.dat
 // 0 Author: Luis E. Fernandez [lfernand]
-// 0 !LDRAW_ORG Part UPDATE 2010-01
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS Adventurers, Aquanauts, Arctic, Star Wars UCS
+// 0 !CATEGORY Windscreen
+// 0 !KEYWORDS Adventurers, Aquanauts, Arctic, Brickowl 925923, Star Wars UCS
 // 
 // 0 !HISTORY 1998-03-23 [PTadmin] Official Update 1998-03
 // 0 !HISTORY 1999-05-17 [PTadmin] Official Update 1999-03
@@ -21,6 +22,8 @@ function ldraw_lib__2598() = [
 // 0 !HISTORY 2008-07-07 [OrionP] Moved guts to subpart (2003-07-03)
 // 0 !HISTORY 2008-07-08 [guyvivan] Made BFC'ed (2005-12-27)
 // 0 !HISTORY 2010-04-05 [PTadmin] Official Update 2010-01
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\2598s01.dat

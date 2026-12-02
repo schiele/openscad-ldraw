@@ -6,16 +6,20 @@ function ldraw_lib__3626bp0i() = [
 // 0 Minifig Head with Grey Frame Glasses, Brown Eyebrows and Open Smile Pattern
 // 0 Name: 3626bp0i.dat
 // 0 Author: Philippe Hurbain [Philo]
-// 0 !LDRAW_ORG Part UPDATE 2022-01
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS BrickLink 3626pb0331, Rebrickable 3626bpr0646, Set 10219
+// 0 !CATEGORY Minifig
+// 0 !KEYWORDS BrickLink 3626pb0331, Brickowl 148927, Brickset 89164
+// 0 !KEYWORDS Rebrickable 3626bpr0646, Set 10219
 // 
 // 0 !HISTORY 2022-01-14 [PTadmin] Official Update 2022-01
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\3626bs02.dat

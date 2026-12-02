@@ -6,18 +6,22 @@ function ldraw_lib__3626cp8s() = [
 // 0 Minifig Head with Black Eyebrows, Freckles, Smile / Worried 2-Sided Pattern
 // 0 Name: 3626cp8s.dat
 // 0 Author: Philippe Hurbain [Philo]
-// 0 !LDRAW_ORG Part UPDATE 2022-04
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS BrickLink 3626pb0595, Rebrickable 3626cpr0752, set 10235, Set 70620
+// 0 !CATEGORY Minifig
+// 0 !KEYWORDS BrickLink 3626pb0595, Brickowl 922521, Brickset 96004
+// 0 !KEYWORDS Rebrickable 3626cpr0752, set 10235, Set 70620
 // 
 // 0 !HISTORY 2019-06-28 [PTadmin] Official Update 2019-01
 // 0 !HISTORY 2022-07-11 [MagFors] Update description, added keywords
 // 0 !HISTORY 2022-07-18 [PTadmin] Official Update 2022-04
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\3626cs02.dat

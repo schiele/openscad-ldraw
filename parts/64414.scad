@@ -6,17 +6,20 @@ function ldraw_lib__64414() = [
 // 0 Train Buffer Beam with Plow and Sealed Magnet (Complete)
 // 0 Name: 64414.dat
 // 0 Author: Philippe Hurbain [Philo]
-// 0 !LDRAW_ORG Shortcut UPDATE 2011-02
+// 0 !LDRAW_ORG Shortcut UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS BrickLink 64415c01
+// 0 !CATEGORY Train
+// 0 !KEYWORDS BrickLink 64415c01, Brickowl 753977, Rebrickable 64415c01
 // 
 // 0 !HISTORY 2011-12-17 [Steffen] replaced color 383 by 494
 // 0 !HISTORY 2011-12-29 [PTadmin] Official Update 2011-02
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 64415.dat

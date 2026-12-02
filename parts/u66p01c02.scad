@@ -5,7 +5,7 @@ function ldraw_lib__u66p01c02() = [
 // 0 Sail  6 x 12 Triangular with Blue and Red Triangles and Blue Lines Pattern (Formed Shape 2)
 // 0 Name: u66p01c02.dat
 // 0 Author: Damien Roux [Darats]
-// 0 !LDRAW_ORG Part UPDATE 2025-05
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 !HELP 1 16 0 0 0 1 0 0 0 1 0 0 0 1 u66p01c02.dat
@@ -17,13 +17,15 @@ function ldraw_lib__u66p01c02() = [
   [0,"BFC","CCW"],
 // 
 // 0 !CATEGORY Sheet Plastic
-// 0 !KEYWORDS BrickLink multipls06, Rebrickable upn0306pr0006
+// 0 !KEYWORDS BrickLink multipls06, Brickowl 590043, Rebrickable 71637pr0006
 // 
 // 0 !HISTORY 2015-12-30 [PTadmin] Official Update 2015-02
 // 0 !HISTORY 2019-01-25 [cwdee] Set new category
 // 0 !HISTORY 2019-06-28 [PTadmin] Official Update 2019-01
 // 0 !HISTORY 2025-05-14 [Holly-Wood] Update description
 // 0 !HISTORY 2025-05-28 [OrionP] Official Update 2025-05
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 1 16 0 0 0 -1 0 0 0 1 0 0 0 1 s\u66c01s01.dat
   [1,16,0,0,0,-1,0,0,0,1,0,0,0,1, ldraw_lib__s__u66c01s01()],

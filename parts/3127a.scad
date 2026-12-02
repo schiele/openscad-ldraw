@@ -16,14 +16,16 @@ function ldraw_lib__3127a() = [
 // 0 Plate  1 x  2 with Crane Hook Left
 // 0 Name: 3127a.dat
 // 0 Author: Steve Bliss [sbliss]
-// 0 !LDRAW_ORG Part UPDATE 2025-09
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS BrickLink 3127, Claw, Construction, grab, Rebrickable 3127, town
+// 0 !CATEGORY Plate
+// 0 !KEYWORDS Brickowl 204510, Brickset 3127, Claw, Construction, grab
+// 0 !KEYWORDS Rebrickable 3127, town
 // 
 // 0 !HISTORY 1999-02-01 [PTadmin] Official Update 1999-01
 // 0 !HISTORY 2007-06-24 [PTadmin] Header formatted for Contributor Agreement
@@ -33,6 +35,8 @@ function ldraw_lib__3127a() = [
 // 0 !HISTORY 2010-12-31 [PTadmin] Official Update 2010-03
 // 0 !HISTORY 2025-09-27 [OrionP] Changed winding to CCW
 // 0 !HISTORY 2025-09-29 [OrionP] Official Update 2025-09
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 1 16 0 4 0 1 0 0 0 -1 0 0 0 1 stud3.dat
   [1,16,0,4,0,1,0,0,0,-1,0,0,0,1, ldraw_lib__stud3()],

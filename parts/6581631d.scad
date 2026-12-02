@@ -5,7 +5,7 @@ function ldraw_lib__6581631d() = [
 // 0 Sticker  2.1 x  1.2 with "Notes", Scribbles and Cat Drawing
 // 0 Name: 6581631d.dat
 // 0 Author: Philippe Hurbain [Philo]
-// 0 !LDRAW_ORG Part UPDATE 2026-08
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
@@ -13,9 +13,12 @@ function ldraw_lib__6581631d() = [
   [0,"BFC","CCW"],
 // 
 // 0 !CATEGORY Sticker
-// 0 !KEYWORDS Friends, Garden Restaurant, Rebrickable 10115470, Set 42691
+// 0 !KEYWORDS Bricklink 42691stk01, Brickowl 1187587, Friends, Garden Restaurant
+// 0 !KEYWORDS Rebrickable 10115470, Set 42691
 // 
 // 0 !HISTORY 2026-08-31 [OrionP] Official Update 2026-08
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 1 16 0 0 0 0 0 -1 0 1 0 1 0 0 s\stickerback012x021.dat
   [1,16,0,0,0,0,0,-1,0,1,0,1,0,0, ldraw_lib__s__stickerback012x021()],

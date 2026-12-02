@@ -12,17 +12,21 @@ function ldraw_lib__30180p02() = [
 // 0 Slope Brick 45 10 x  2 x  2 Double with Tools and Motorcycle Pattern
 // 0 Name: 30180p02.dat
 // 0 Author: Andrew Ananjev [woozle]
-// 0 !LDRAW_ORG Part UPDATE 2017-01
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS BrickLink 30180pb02, Rebrickable 30180pr0003, set 6426
+// 0 !CATEGORY Slope
+// 0 !KEYWORDS BrickLink 30180pb02, Brickowl 371819, Rebrickable 30180pr0003
+// 0 !KEYWORDS set 6426
 // 
 // 0 !HISTORY 2013-11-20 [MagFors] Removed emphasis lines and overlapping areas
 // 0 !HISTORY 2017-12-30 [PTadmin] Official Update 2017-01
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\30180s01.dat

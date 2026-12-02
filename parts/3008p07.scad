@@ -4,16 +4,20 @@ function ldraw_lib__3008p07() = [
 // 0 Brick  1 x  8 with Blue Long "ESSO SERVICE" Pattern
 // 0 Name: 3008p07.dat
 // 0 Author: J.C. Tchang [tchang]
-// 0 !LDRAW_ORG Part UPDATE 2009-01
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS BrickLink crssprt01pb14, Rebrickable 3008apr0014, Set 1310
+// 0 !CATEGORY Brick
+// 0 !KEYWORDS Bricklink crssprt01pb014a, Brickowl 708182, Rebrickable 3008apr0014
+// 0 !KEYWORDS Set 1310
 // 
 // 0 !HISTORY 2009-05-02 [PTadmin] Official Update 2009-01
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 0 // Partially used txt2dat with Font 0 "Trebuchet MS", "Franklin Gothic Book" and "Bitstream Vera Sans"

@@ -5,17 +5,20 @@ function ldraw_lib__14769p0e() = [
 // 0 Tile  2 x  2 Round with Black Spiral Pattern
 // 0 Name: 14769p0e.dat
 // 0 Author: Philippe Hurbain [Philo]
-// 0 !LDRAW_ORG Part UPDATE 2019-03
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS BrickLink 14769pb209, Rebrickable 14769pr0080, Set 10712
-// 0 !KEYWORDS Spike Prime, Swirl
+// 0 !CATEGORY Tile
+// 0 !KEYWORDS Bricklink 14769pb0209, Brickowl 884344, Brickset 37006
+// 0 !KEYWORDS Rebrickable 14769pr0080, Set 10712, Spike Prime, Swirl
 // 
 // 0 !HISTORY 2019-12-27 [PTadmin] Official Update 2019-03
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\14769s01.dat

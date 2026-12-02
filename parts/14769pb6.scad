@@ -5,16 +5,20 @@ function ldraw_lib__14769pb6() = [
 // 0 Tile  2 x  2 Round with Round Underside Stud with White "POW!" on Red and Yellow Burst Cloud Pattern
 // 0 Name: 14769pb6.dat
 // 0 Author: Gerald Lasser [GeraldLasser]
-// 0 !LDRAW_ORG Part UPDATE 2023-03
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS Bricklink 14769pb172, Rebrickable 14769pr1060, Set 41231, set 41238
+// 0 !CATEGORY Tile
+// 0 !KEYWORDS Bricklink 14769pb0172, Brickowl 219676, Brickset 29378
+// 0 !KEYWORDS Rebrickable 14769pr1060, Set 41231, set 41238
 // 
 // 0 !HISTORY 2023-06-24 [OrionP] Official Update 2023-03
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\14769s01.dat

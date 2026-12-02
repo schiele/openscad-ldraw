@@ -7,16 +7,20 @@ function ldraw_lib__76382() = [
 // 0 Minifig Torso with Arms and Hands
 // 0 Name: 76382.dat
 // 0 Author: Magnus Forsberg [MagFors]
-// 0 !LDRAW_ORG Shortcut UPDATE 2024-09
+// 0 !LDRAW_ORG Shortcut UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS Rebrickable 973c00
+// 0 !CATEGORY Minifig
+// 0 !KEYWORDS Bricklink 973pb6508c01, Brickowl 1353083
+// 0 !KEYWORDS Rebrickable 973c03h10pr0002
 // 
 // 0 !HISTORY 2024-10-27 [OrionP] Official Update 2024-09
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 973.dat
   [1,16,0,0,0,1,0,0,0,1,0,0,0,1, ldraw_lib__973()],

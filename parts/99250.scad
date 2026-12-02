@@ -5,7 +5,7 @@ function ldraw_lib__99250() = [
 // 0 Minifig Neckwear Ribbon with Medal
 // 0 Name: 99250.dat
 // 0 Author: Massimo Maso [Sirio]
-// 0 !LDRAW_ORG Part UPDATE 2023-05
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
@@ -13,11 +13,13 @@ function ldraw_lib__99250() = [
   [0,"BFC","CCW"],
 // 
 // 0 !CATEGORY Minifig Neckwear
-// 0 !KEYWORDS Accessories, sport
+// 0 !KEYWORDS Accessories, Brickowl 1647457, sport
 // 
 // 0 !HISTORY 2013-08-14 {LEGO Digital Designer} Original part shape
 // 0 !HISTORY 2022-01-31 [Sirio] File preparation for LDraw Parts Tracker
 // 0 !HISTORY 2023-10-31 [OrionP] Official Update 2023-05
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 0 // Subparts

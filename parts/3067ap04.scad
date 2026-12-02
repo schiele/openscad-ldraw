@@ -4,18 +4,22 @@ function ldraw_lib__3067ap04() = [
 // 0 Brick  1 x  6 without Centre Studs with Black Thin "TAXI" Pattern
 // 0 Name: 3067ap04.dat
 // 0 Author: Tore Eriksson [Tore_Eriksson]
-// 0 !LDRAW_ORG Part UPDATE 2025-09
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS BrickLink crssprt02pb64a, Rebrickable 3009apr0033, Set DATABASE
+// 0 !CATEGORY Brick
+// 0 !KEYWORDS Bricklink crssprt02pb064a, Brickowl 350099, Rebrickable 3009apr0033
+// 0 !KEYWORDS Set DATABASE
 // 
 // 0 !HISTORY 2017-12-30 [PTadmin] Official Update 2017-01
 // 0 !HISTORY 2025-09-27 [OrionP] Changed winding to CCW
 // 0 !HISTORY 2025-09-29 [OrionP] Official Update 2025-09
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\3067s02.dat
   [1,16,0,0,0,1,0,0,0,1,0,0,0,1, ldraw_lib__s__3067s02()],

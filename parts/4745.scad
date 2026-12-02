@@ -19,12 +19,15 @@ function ldraw_lib__4745() = [
 // 0 Propeller  2 Blade  5.5 Diameter
 // 0 Name: 4745.dat
 // 0 Author: Tore Eriksson [Tore_Eriksson]
-// 0 !LDRAW_ORG Part UPDATE 2022-01
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
+// 
+// 0 !CATEGORY Propeller
+// 0 !KEYWORDS Brickowl 474055
 // 
 // 0 !HISTORY 1998-05-21 [PTadmin] Official Update 1998-05
 // 0 !HISTORY 2001-10-26 [PTadmin] Official Update 2001-01
@@ -35,6 +38,8 @@ function ldraw_lib__4745() = [
 // 0 !HISTORY 2016-12-31 [PTadmin] Official Update 2016-01
 // 0 !HISTORY 2021-03-17 [cwdee] Update description
 // 0 !HISTORY 2022-01-14 [PTadmin] Official Update 2022-01
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 -2.6789 2 6.4673 0 -1 -0.38275 2 0 0 0 0 0.92395 rect.dat

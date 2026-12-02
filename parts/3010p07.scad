@@ -7,16 +7,20 @@ function ldraw_lib__3010p07() = [
 // 0 Brick  1 x  4 with Basic Car Taillights White Bumper Pattern
 // 0 Name: 3010p07.dat
 // 0 Author: Tore Eriksson [Tore_Eriksson]
-// 0 !LDRAW_ORG Part UPDATE 2018-02
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS BrickLink 3010p09, Rebrickable 3010pr9974, Set 1067
+// 0 !CATEGORY Brick
+// 0 !KEYWORDS BrickLink 3010p09, Brickowl 166953, Rebrickable 3010apr0012
+// 0 !KEYWORDS Set 1067
 // 
 // 0 !HISTORY 2018-12-08 [PTadmin] Official Update 2018-02
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\3010s01.dat

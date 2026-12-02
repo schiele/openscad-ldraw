@@ -11,7 +11,7 @@ function ldraw_lib__61898a() = [
 // 0 Sheet Plastic 10 x 10 Disc with Eye Pattern
 // 0 Name: 61898a.dat
 // 0 Author: Philippe Hurbain [Philo]
-// 0 !LDRAW_ORG Part UPDATE 2019-01
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
@@ -19,11 +19,13 @@ function ldraw_lib__61898a() = [
   [0,"BFC","CCW"],
 // 
 // 0 !CATEGORY Sheet Plastic
-// 0 !KEYWORDS dacta, Duplo, Early Simple Machines
+// 0 !KEYWORDS Bricklink 4520270a, dacta, Duplo, Early Simple Machines
 // 
 // 0 !HISTORY 2018-12-08 [PTadmin] Official Update 2018-02
 // 0 !HISTORY 2019-01-25 [cwdee] Set new category
 // 0 !HISTORY 2019-06-28 [PTadmin] Official Update 2019-01
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\61898s01.dat

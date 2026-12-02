@@ -4,19 +4,22 @@ function ldraw_lib__2431pzd() = [
 // 0 Tile  1 x  4 with 10 Medium Nougat Squares Pattern
 // 0 Name: 2431pzd.dat
 // 0 Author: Vincent Messenet [Cheenzo]
-// 0 !LDRAW_ORG Part UPDATE 2020-01
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS Anna, Brickheadz, BrickLink 2431pb528, Freckles, Frozen
-// 0 !KEYWORDS Rebrickable 2431pr0130, Set 41618
+// 0 !CATEGORY Tile
+// 0 !KEYWORDS Anna, Brickheadz, Bricklink 2431pb0528, Brickowl 106785
+// 0 !KEYWORDS Brickset 39702, Freckles, Frozen, Rebrickable 2431pr0130, Set 41618
 // 
 // 0 !HISTORY 2019-06-28 [PTadmin] Official Update 2019-01
 // 0 !HISTORY 2020-05-10 [cwdee] Update colour name in description
 // 0 !HISTORY 2020-06-28 [PTadmin] Official Update 2020-01
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\2431s01.dat

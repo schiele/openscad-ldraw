@@ -4,17 +4,20 @@ function ldraw_lib__2582pa0() = [
 // 0 Hinge Panel  2 x  4 x  3.333 with Submarine Pattern
 // 0 Name: 2582pa0.dat
 // 0 Author: Mikkel Bech Jensen [gaia]
-// 0 !LDRAW_ORG Part UPDATE 2020-03
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS Aquanauts, Aquazone, BrickLink 2582px2, Rebrickable 2582pr0006
-// 0 !KEYWORDS Set 1822
+// 0 !CATEGORY Hinge
+// 0 !KEYWORDS Aquanauts, Aquazone, BrickLink 2582px2, Brickowl 859186
+// 0 !KEYWORDS Rebrickable 2582pr0006, Set 1822
 // 
 // 0 !HISTORY 2020-12-29 [PTadmin] Official Update 2020-03
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\2582s01.dat

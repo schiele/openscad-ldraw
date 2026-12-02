@@ -4,17 +4,20 @@ function ldraw_lib__6636p10() = [
 // 0 Tile  1 x  6 with Wood Grain Pattern
 // 0 Name: 6636p10.dat
 // 0 Author: Ulrich Röder [UR]
-// 0 !LDRAW_ORG Part UPDATE 2019-03
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS Bricklink 6636px1, Rebrickable 6636pr0005, Set 4756, Set 6584
-// 0 !KEYWORDS Set 7417
+// 0 !CATEGORY Tile
+// 0 !KEYWORDS Bricklink 6636px1, Brickowl 801425, Rebrickable 6636pr0005, Set 4756
+// 0 !KEYWORDS Set 6584, Set 7417
 // 
 // 0 !HISTORY 2019-12-27 [PTadmin] Official Update 2019-03
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\6636s01.dat

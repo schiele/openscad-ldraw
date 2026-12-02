@@ -4,14 +4,15 @@ function ldraw_lib__3678ap01() = [
 // 0 Slope Brick 65  2 x  2 x  2 with Witch's Dress Pattern
 // 0 Name: 3678ap01.dat
 // 0 Author: Jaco van der Molen [Jaco]
-// 0 !LDRAW_ORG Part UPDATE 2010-02
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS Rebrickable 3678apr0001, Set 2872
+// 0 !CATEGORY Slope
+// 0 !KEYWORDS Brickowl 255437, Rebrickable 3678apr0001, Set 2872
 // 
 // 0 !PREVIEW 16 0 0 0 -1 0 0 0 1 0 0 0 -1
 // 
@@ -23,6 +24,8 @@ function ldraw_lib__3678ap01() = [
 // 0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
 // 0 !HISTORY 2010-05-08 [PTadmin] Renamed from 3678p01
 // 0 !HISTORY 2010-07-05 [PTadmin] Official Update 2010-02
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\3678as01.dat

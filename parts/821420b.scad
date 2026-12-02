@@ -11,6 +11,7 @@ function ldraw_lib__821420b() = [
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
+// 0 !CATEGORY Sticker
 // 0 !KEYWORDS Bricklink 10002stk01, Brickowl 279427, Metroliner
 // 0 !KEYWORDS Rebrickable 821420, set 10002, set 4547, Train
 // 

@@ -6,12 +6,15 @@ function ldraw_lib__32218() = [
 // 0 Znap Beam Curved Double  4 Holes
 // 0 Name: 32218.dat
 // 0 Author: Michael Heidemann [mikeheide]
-// 0 !LDRAW_ORG Part UPDATE 2024-02
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
+// 
+// 0 !CATEGORY Znap
+// 0 !KEYWORDS Brickowl 599745
 // 
 // 0 !HISTORY 2005-07-18 [mikeheide] Corrected optional lines
 // 0 !HISTORY 2010-02-21 [mikeheide] Corrected edgelines, BFC error, closed gap.
@@ -19,6 +22,8 @@ function ldraw_lib__32218() = [
 // 0 !HISTORY 2011-07-25 [PTadmin] Official Update 2011-01
 // 0 !HISTORY 2024-02-19 [GeraldLasser] Subfiled, removed overlaps
 // 0 !HISTORY 2024-03-24 [OrionP] Official Update 2024-02
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\32218s01.dat
   [1,16,0,0,0,1,0,0,0,1,0,0,0,1, ldraw_lib__s__32218s01()],

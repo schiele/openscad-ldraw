@@ -6,19 +6,22 @@ function ldraw_lib__3027() = [
 // 0 Plate  6 x 16
 // 0 Name: 3027.dat
 // 0 Author: James Jessiman
-// 0 !LDRAW_ORG Part UPDATE 2002-03
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
+// 0 !CATEGORY Plate
+// 0 !KEYWORDS Brickowl 102605
+// 
 // 0 !HISTORY 2001-10-26 [PTadmin] Official Update 2001-01
-// 0 !HISTORY 2002-05-07 {unknown} BFC Certification
+// 0 !HISTORY 2002-05-07 {Kyle J. Mcdonald} BFC Certification
 // 0 !HISTORY 2002-06-11 [PTadmin] Official Update 2002-03
 // 0 !HISTORY 2007-06-07 [PTadmin] Header formatted for Contributor Agreement
 // 0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
-// 
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 1 16 140 4 40 1 0 0 0 -1 0 0 0 1 stud4.dat
   [1,16,140,4,40,1,0,0,0,-1,0,0,0,1, ldraw_lib__stud4()],
@@ -382,7 +385,6 @@ function ldraw_lib__3027() = [
   [1,16,-130,0,-50,1,0,0,0,1,0,0,0,1, ldraw_lib__stud()],
 // 1 16 -150 0 -50 1 0 0 0 1 0 0 0 1 stud.dat
   [1,16,-150,0,-50,1,0,0,0,1,0,0,0,1, ldraw_lib__stud()],
-// 0
 ];
 module ldraw_lib__3027(step=0, col=false, unit=2/5, alt=false, line=0.2, solid=!$preview)
     makepoly(ldraw_lib__3027(), step=step, col=col, unit=unit, alt=alt, line=line, solid=solid);

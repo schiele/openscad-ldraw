@@ -5,16 +5,20 @@ function ldraw_lib__14769p0n() = [
 // 0 Tile  2 x  2 Round with Round Underside Stud with Gold H, 5 Stars and Ornamented Vine Pattern
 // 0 Name: 14769p0n.dat
 // 0 Author: Philippe Hurbain [Philo]
-// 0 !LDRAW_ORG Part UPDATE 2022-04
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS BrickLink 14769pb497, Hotel, Rebrickable 14769pr1231, Set 10297
+// 0 !CATEGORY Tile
+// 0 !KEYWORDS Bricklink 14769pb0497, Brickowl 264220, Brickset 80819, Hotel
+// 0 !KEYWORDS Rebrickable 14769pr1231, Set 10297
 // 
 // 0 !HISTORY 2022-07-18 [PTadmin] Official Update 2022-04
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\14769s01.dat

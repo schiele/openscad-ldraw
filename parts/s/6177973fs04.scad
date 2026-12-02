@@ -8,12 +8,14 @@ function ldraw_lib__s__6177973fs04() = [
 // 0 ~Sticker  4.0 x  1.8 with Red "6", Black Logos and Green Stripes on Silver Background - Fourth Face
 // 0 Name: s\6177973fs04.dat
 // 0 Author: Massimo Maso [Sirio]
-// 0 !LDRAW_ORG Unofficial_Subpart
+// 0 !LDRAW_ORG Subpart UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
+// 
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 0 // Logo primitives
 // 1 0 0 -.25 -8.9903 .2 0 0 0 1 0 0 0 .2 logo-petronas-text.dat

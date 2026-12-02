@@ -4,17 +4,20 @@ function ldraw_lib__2431pzq() = [
 // 0 Tile  1 x  4 with Shaded Black Skeleton Eyes Pattern
 // 0 Name: 2431pzq.dat
 // 0 Author: Magnus Forsberg [MagFors]
-// 0 !LDRAW_ORG Part UPDATE 2020-03
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS Brickheadz, bricklink 2431pb550, Jack Skellington
-// 0 !KEYWORDS Rebrickable 2431pr0136, set 41630
+// 0 !CATEGORY Tile
+// 0 !KEYWORDS Brickheadz, Bricklink 2431pb0550, Brickowl 253181, Brickset 42214
+// 0 !KEYWORDS Jack Skellington, Rebrickable 2431pr0136, set 41630
 // 
 // 0 !HISTORY 2020-12-29 [PTadmin] Official Update 2020-03
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\2431s01.dat

@@ -7,17 +7,21 @@ function ldraw_lib__3070bp06() = [
 // 0 Tile  1 x  1 with Red & Black Buttons Pattern
 // 0 Name: 3070bp06.dat
 // 0 Author: James Jessiman
-// 0 !LDRAW_ORG Part UPDATE 2009-03
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS BrickLink 3070p06, Rebrickable 3070bpr0031, Set 4476
+// 0 !CATEGORY Tile
+// 0 !KEYWORDS BrickLink 3070p06, Brickowl 289982, Rebrickable 3070bpr0031
+// 0 !KEYWORDS Set 4476
 // 
 // 0 !HISTORY 2009-08-10 [anathema] Rewrite with more accurate pattern and BFC'd
 // 0 !HISTORY 2009-12-29 [PTadmin] Official Update 2009-03
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\3070bs01.dat

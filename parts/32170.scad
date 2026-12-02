@@ -20,20 +20,23 @@ function ldraw_lib__32170() = [
 // 0 Technic Gear Rack Double with Ball Joint
 // 0 Name: 32170.dat
 // 0 Author: Michael Heidemann [mikeheide]
-// 0 !LDRAW_ORG Part UPDATE 2025-09
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS Slizer, Throwbot
+// 0 !CATEGORY Technic
+// 0 !KEYWORDS Brickowl 352224, Slizer, Throwbot
 // 
 // 0 !HISTORY 2010-04-05 [PTadmin] Official Update 2010-01
 // 0 !HISTORY 2024-03-23 [OrionP] Updated ring primitives
 // 0 !HISTORY 2024-03-24 [OrionP] Official Update 2024-02
 // 0 !HISTORY 2025-09-27 [OrionP] Changed winding to CCW
 // 0 !HISTORY 2025-09-29 [OrionP] Official Update 2025-09
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 1 16 0 -10 82 1 0 0 0 1 0 0 0 1 s\32170s01.dat
   [1,16,0,-10,82,1,0,0,0,1,0,0,0,1, ldraw_lib__s__32170s01()],

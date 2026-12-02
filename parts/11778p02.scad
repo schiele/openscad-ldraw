@@ -5,17 +5,20 @@ function ldraw_lib__11778p02() = [
 // 0 Animal Eagle Wing Left with Metallic Gold Feathers Pattern
 // 0 Name: 11778p02.dat
 // 0 Author: Magnus Forsberg [MagFors]
-// 0 !LDRAW_ORG Part UPDATE 2022-01
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS bricklink 11777pb02, Fantastic Beasts, Potter
-// 0 !KEYWORDS Rebrickable 11777pr0002, set 75952
+// 0 !CATEGORY Animal
+// 0 !KEYWORDS bricklink 11778pb02, Brickowl 989905, Brickset 40142
+// 0 !KEYWORDS Fantastic Beasts, Potter, Rebrickable 11778pr0002, set 75952
 // 
 // 0 !HISTORY 2022-01-14 [PTadmin] Official Update 2022-01
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\11778s01.dat

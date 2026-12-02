@@ -20,16 +20,19 @@ function ldraw_lib__7335() = [
 // 0 Technic 2-Stage Pulley 1D + 2D
 // 0 Name: 7335.dat
 // 0 Author: Philippe Hurbain [Philo]
-// 0 !LDRAW_ORG Part UPDATE 2026-04
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS Computer and AI, Education, Science
+// 0 !CATEGORY Technic
+// 0 !KEYWORDS Brickowl 1152853, Computer and AI, Education, Science
 // 
 // 0 !HISTORY 2026-04-27 [OrionP] Official Update 2026-04
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 1 16 0 0 -10 1 0 0 0 0 1 0 20 0 axl3hole.dat
   [1,16,0,0,-10,1,0,0,0,0,1,0,20,0, ldraw_lib__axl3hole()],

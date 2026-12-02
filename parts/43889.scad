@@ -6,18 +6,21 @@ function ldraw_lib__43889() = [
 // 0 Animal Tail Joint with Short Pin Connector
 // 0 Name: 43889.dat
 // 0 Author: Massimo Maso [Sirio]
-// 0 !LDRAW_ORG Part UPDATE 2024-08
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS Dinosaur, elephant, Round, smokestack, whale
+// 0 !CATEGORY Animal
+// 0 !KEYWORDS Brickowl 902404, Dinosaur, elephant, Round, smokestack, whale
 // 
 // 0 !HISTORY 2013-08-14 {LEGO Digital Designer} Original part shape
 // 0 !HISTORY 2020-11-10 [Sirio] File preparation for LDraw Parts Tracker
 // 0 !HISTORY 2024-09-30 [OrionP] Official Update 2024-08
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 0 // Subpart

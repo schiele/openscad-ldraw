@@ -11,18 +11,23 @@ function ldraw_lib__6235() = [
 // 0 Door  2 x  6 x  6 Frame Freestyle
 // 0 Name: 6235.dat
 // 0 Author: James Jessiman
-// 0 !LDRAW_ORG Part UPDATE 2009-02
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
+// 0 !CATEGORY Door
+// 0 !KEYWORDS Brickowl 643466
+// 
 // 0 !HISTORY 2007-07-16 [PTadmin] Header formatted for Contributor Agreement
 // 0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
 // 0 !HISTORY 2008-07-07 [Steffen] Changed part name to fit in "Door" category (2004-04-24)
 // 0 !HISTORY 2008-07-07 [guyvivan] Made BFC'ed and fixed error L3P and bad edges (2005-12-26)
 // 0 !HISTORY 2009-09-03 [PTadmin] Official Update 2009-02
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 40 140 0 1 0 0 0 -1 0 0 0 1 stud4.dat

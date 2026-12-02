@@ -5,18 +5,22 @@ function ldraw_lib__14769p08() = [
 // 0 Tile  2 x  2 Round with Round Underside Stud with Green Foliage Pattern
 // 0 Name: 14769p08.dat
 // 0 Author: Philippe Hurbain [Philo]
-// 0 !LDRAW_ORG Part UPDATE 2018-02
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS BrickLink 14769pb093, Rebrickable 14769pr1042, Set 41171
+// 0 !CATEGORY Tile
+// 0 !KEYWORDS Bricklink 14769pb0093, Brickowl 755346, Brickset 25663
+// 0 !KEYWORDS Rebrickable 14769pr1042, Set 41171
 // 
 // 0 !HISTORY 2017-12-30 [PTadmin] Official Update 2017-01
 // 0 !HISTORY 2018-03-14 [cwdee] Update description
 // 0 !HISTORY 2018-12-08 [PTadmin] Official Update 2018-02
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\14769s01.dat

@@ -4,17 +4,20 @@ function ldraw_lib__2431pz4() = [
 // 0 Tile  1 x  4 with 11 Light Bluish Grey Rectangles Pattern
 // 0 Name: 2431pz4.dat
 // 0 Author: Gerald Lasser [GeraldLasser]
-// 0 !LDRAW_ORG Part UPDATE 2019-01
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS Brickheadz, BrickLink 2431pb526, Rebrickable 2431pr0129, Set 41620
-// 0 !KEYWORDS Stormtrooper
+// 0 !CATEGORY Tile
+// 0 !KEYWORDS Brickheadz, Bricklink 2431pb0526, Brickowl 608555, Brickset 39602
+// 0 !KEYWORDS Rebrickable 2431pr0129, Set 41620, Stormtrooper
 // 
 // 0 !HISTORY 2019-06-28 [PTadmin] Official Update 2019-01
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\2431s01.dat

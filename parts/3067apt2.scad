@@ -5,20 +5,24 @@ function ldraw_lib__3067apt2() = [
 // 0 Brick  1 x  6 without Centre Studs with Black "ANNO 1762" Pattern
 // 0 Name: 3067apt2.dat
 // 0 Author: Michael Heidemann [mikeheide]
-// 0 !LDRAW_ORG Part UPDATE 2018-01
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS BrickLink crssprt02pb08, Rebrickable 3009apr0018, Set 1309
+// 0 !CATEGORY Brick
+// 0 !KEYWORDS Bricklink crssprt02pb008, Brickowl 986846, Rebrickable 3009apr0018
+// 0 !KEYWORDS Set 1309
 // 
 // 0 !HISTORY 2004-11-07 [mikeheide] changed subpart to 3067s01
 // 0 !HISTORY 2005-01-07 [mikeheide] fixed gap again
 // 0 !HISTORY 2009-09-03 [PTadmin] Official Update 2009-02
 // 0 !HISTORY 2017-12-05 [PTadmin] Renamed from 3067pt2
 // 0 !HISTORY 2018-01-30 [PTadmin] Official Update 2018-01
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\3067s01.dat

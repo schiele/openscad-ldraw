@@ -5,17 +5,20 @@ function ldraw_lib__3626bp8e() = [
 // 0 Minifig Head with Scowl, White Pupils and Angry Eyebrows Pattern
 // 0 Name: 3626bp8e.dat
 // 0 Author: Evert-Jan Boer [ejboer]
-// 0 !LDRAW_ORG Part UPDATE 2022-01
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS BrickLink 3626px302, Rebrickable 3626cpr0411, Set 10196, set 10210
-// 0 !KEYWORDS Set 4210, Set 7738
+// 0 !CATEGORY Minifig
+// 0 !KEYWORDS BrickLink 3626px302, Brickowl 947517, Brickset 95645
+// 0 !KEYWORDS Rebrickable 3626cpr0411, Set 10196, set 10210, Set 4210, Set 7738
 // 
 // 0 !HISTORY 2022-01-14 [PTadmin] Official Update 2022-01
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\3626bs02.dat

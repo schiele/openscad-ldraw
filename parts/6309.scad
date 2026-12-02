@@ -11,6 +11,7 @@ function ldraw_lib__6309() = [
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
+// 0 !CATEGORY Duplo
 // 0 !KEYWORDS Brickowl 430749
 // 
 // 0 !HISTORY 2003-12-19 [PTadmin] Official Update 2003-03

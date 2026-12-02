@@ -5,7 +5,7 @@ function ldraw_lib__3846p4e() = [
 // 0 Minifig Shield Triangular with Lion Head, Blue & Yellow Pattern
 // 0 Name: 3846p4e.dat
 // 0 Author: Bernd Broich [bbroich]
-// 0 !LDRAW_ORG Part UPDATE 2014-02
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
@@ -13,14 +13,16 @@ function ldraw_lib__3846p4e() = [
   [0,"BFC","CCW"],
 // 
 // 0 !CATEGORY Minifig Accessory
-// 0 !KEYWORDS BrickLink 3846px5, Castle, King Richard, Rebrickable 3846pr0022
-// 0 !KEYWORDS Set 10066
+// 0 !KEYWORDS BrickLink 3846px5, Brickowl 24439, Castle, King Richard
+// 0 !KEYWORDS Rebrickable 3846pr0022, Set 10066
 // 
 // 0 !HISTORY 2004-11-06 [PTadmin] Official Update 2004-04
 // 0 !HISTORY 2007-06-30 [PTadmin] Header formatted for Contributor Agreement
 // 0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
 // 0 !HISTORY 2014-12-06 [MagFors] Modified with WINDZ for BFC compliance
 // 0 !HISTORY 2014-12-23 [PTadmin] Official Update 2014-02
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\3846s01.dat

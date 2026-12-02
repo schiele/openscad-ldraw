@@ -5,21 +5,25 @@ function ldraw_lib__14769ps1() = [
 // 0 Tile  2 x  2 Round with Round Underside Stud with SW Reactor Vent with Bar and Red Circle Pattern
 // 0 Name: 14769ps1.dat
 // 0 Author: Bertrand Lequy [Berth]
-// 0 !LDRAW_ORG Part UPDATE 2024-11
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS 170, ARC, ARC-170, BrickLink 14769pb022, microfighter
-// 0 !KEYWORDS Rebrickable 14769pr1005, set 75072, Star Wars, starfighter
+// 0 !CATEGORY Tile
+// 0 !KEYWORDS 170, ARC, ARC-170, Bricklink 14769pb0022, Brickowl 54762
+// 0 !KEYWORDS Brickset 19145, microfighter, Rebrickable 14769pr1005, set 75072
+// 0 !KEYWORDS Star Wars, starfighter
 // 
 // 0 !HISTORY 2016-12-31 [PTadmin] Official Update 2016-01
 // 0 !HISTORY 2018-03-14 [cwdee] Update description
 // 0 !HISTORY 2018-12-08 [PTadmin] Official Update 2018-02
 // 0 !HISTORY 2024-12-27 [OrionP] Remove scientific notation
 // 0 !HISTORY 2024-12-30 [OrionP] Official Update 2024-11
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\14769s01.dat
   [1,16,0,0,0,1,0,0,0,1,0,0,0,1, ldraw_lib__s__14769s01()],

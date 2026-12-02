@@ -6,16 +6,19 @@ function ldraw_lib__63522() = [
 // 0 Electric Power Functions Tilt Sensor
 // 0 Name: 63522.dat
 // 0 Author: Philippe Hurbain [Philo]
-// 0 !LDRAW_ORG Shortcut UPDATE 2012-01
+// 0 !LDRAW_ORG Shortcut UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS WeDo
+// 0 !CATEGORY Electric
+// 0 !KEYWORDS Bricklink 14618, Brickowl 676272, Rebrickable 14618, WeDo
 // 
 // 0 !HISTORY 2012-03-30 [PTadmin] Official Update 2012-01
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 72 0 0 0 1 0 0 0 1 0 0 0 1 64051.dat

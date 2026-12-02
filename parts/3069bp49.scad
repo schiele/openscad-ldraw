@@ -4,18 +4,21 @@ function ldraw_lib__3069bp49() = [
 // 0 Tile  1 x  2 with Red and Gold Circuitry and Roboforce Logo Pattern
 // 0 Name: 3069bp49.dat
 // 0 Author: Chris Böhnke [KnightOfTarenta]
-// 0 !LDRAW_ORG Part UPDATE 2026-03
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS BrickLink 3069px33, BrickOwl 252961, Chevron, control panel
-// 0 !KEYWORDS controls, Rebrickable 3069bpr0104, Robo Disc, Robo Disk, Robo Force
-// 0 !KEYWORDS Set 2151, set 2152, Set 2153, Set 2154, Space
+// 0 !CATEGORY Tile
+// 0 !KEYWORDS BrickLink 3069px33, BrickOwl 252961, Brickset 82940, Chevron
+// 0 !KEYWORDS control panel, controls, Rebrickable 3069bpr0104, Robo Disc
+// 0 !KEYWORDS Robo Disk, Robo Force, Set 2151, set 2152, Set 2153, Set 2154, Space
 // 
 // 0 !HISTORY 2026-03-31 [OrionP] Official Update 2026-03
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 0 // Base Part
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\3069bs01.dat

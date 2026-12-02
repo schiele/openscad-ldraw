@@ -5,17 +5,21 @@ function ldraw_lib__925p07() = [
 // 0 Brick  1 x  8 with VW Logo and "DEALER" Bold Pattern
 // 0 Name: 925p07.dat
 // 0 Author: J.C. Tchang [tchang]
-// 0 !LDRAW_ORG Part UPDATE 2014-01
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS BrickLink crssprt01pb23, Rebrickable 3008apr0009, Set DATABASE
+// 0 !CATEGORY Brick
+// 0 !KEYWORDS Bricklink crssprt01pb023, Brickowl 661569, Rebrickable 3008apr0009
+// 0 !KEYWORDS Set DATABASE
 // 
 // 0 !HISTORY 2014-01-06 [tchang] Change Underside without Center Studs
 // 0 !HISTORY 2014-06-21 [PTadmin] Official Update 2014-01
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\925s01.dat

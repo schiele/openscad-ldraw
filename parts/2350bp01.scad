@@ -8,17 +8,21 @@ function ldraw_lib__2350bp01() = [
 // 0 Crane Arm Outside Narrow 15 Studs With Liftarm and Arrows Pattern
 // 0 Name: 2350bp01.dat
 // 0 Author: Gerald Lasser [GeraldLasser]
-// 0 !LDRAW_ORG Part UPDATE 2015-01
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS BrickLink 2350dpb01, Rebrickable 2350dpr0001, Set 1489
+// 0 !CATEGORY Crane
+// 0 !KEYWORDS BrickLink 2350dpb01, Brickowl 139533, Rebrickable 2350apr0001
+// 0 !KEYWORDS Set 1489
 // 
 // 0 !HISTORY 2015-04-15 [GeraldLasser] Reorganised the 2350 part family
 // 0 !HISTORY 2015-10-11 [PTadmin] Official Update 2015-01
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 0 140 1 0 0 0 1 0 0 0 1 s\2350s01.dat

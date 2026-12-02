@@ -10,7 +10,7 @@ function ldraw_lib__30370ps4() = [
 // 0 Minifig Helmet SW Rebel Pilot with Checkered Pattern
 // 0 Name: 30370ps4.dat
 // 0 Author: Daniel Goerner [TK-949]
-// 0 !LDRAW_ORG Part UPDATE 2012-02
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
@@ -18,10 +18,12 @@ function ldraw_lib__30370ps4() = [
   [0,"BFC","CCW"],
 // 
 // 0 !CATEGORY Minifig Headwear
-// 0 !KEYWORDS Biggs Darklighter, BrickLink x164px4, Rebrickable 30370pr0021
-// 0 !KEYWORDS Set 7140, X-Wing, Y-Wing
+// 0 !KEYWORDS Biggs Darklighter, BrickLink x164px4, Brickowl 825189
+// 0 !KEYWORDS Rebrickable 30370pr0021, Set 7140, X-Wing, Y-Wing
 // 
 // 0 !HISTORY 2012-08-09 [PTadmin] Official Update 2012-02
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\30370s01.dat

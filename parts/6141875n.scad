@@ -14,7 +14,9 @@ function ldraw_lib__6141875n() = [
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS F-150, Hot Rod, Model A, Raptor, Set 75875, Speed Champions
+// 0 !CATEGORY Sticker
+// 0 !KEYWORDS Bricklink 75875stk01, Brickowl 53567, F-150, Hot Rod, Model A
+// 0 !KEYWORDS Raptor, Rebrickable 24760, Set 75875, Speed Champions
 // 
 // 0 !HISTORY 2024-12-01 [OrionP] Official Update 2024-10
 // 

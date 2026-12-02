@@ -9,16 +9,21 @@ function ldraw_lib__41835() = [
 // 0 Animal Bird Songbird
 // 0 Name: 41835.dat
 // 0 Author: Philippe Hurbain [Philo]
-// 0 !LDRAW_ORG Part UPDATE 2022-02
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
+// 0 !CATEGORY Animal
+// 0 !KEYWORDS Brickowl 939879
+// 
 // 0 !HISTORY 2021-04-28 {LEGO/Unity Microgame} Original part shape
 // 0 !HISTORY 2021-11-10 [Philo] File preparation for LDraw Parts Tracker
 // 0 !HISTORY 2022-03-06 [PTadmin] Official Update 2022-02
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\41835s01.dat

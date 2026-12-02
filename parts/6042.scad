@@ -17,14 +17,15 @@ function ldraw_lib__6042() = [
 // 0 Brick  2 x  2 x  3.333 Octagonal With Side Studs
 // 0 Name: 6042.dat
 // 0 Author: Steve Bliss [sbliss]
-// 0 !LDRAW_ORG Part UPDATE 2022-02
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS Aquazone, pipe, side stud
+// 0 !CATEGORY Brick
+// 0 !KEYWORDS Aquazone, Brickowl 163696, pipe, side stud
 // 
 // 0 !HISTORY 1998-10-15 [PTadmin] Official Update 1998-09
 // 0 !HISTORY 1999-04-14 [sbliss] Fixed 2 bad subfile references by inlining.
@@ -35,6 +36,8 @@ function ldraw_lib__6042() = [
 // 0 !HISTORY 2018-12-08 [PTadmin] Official Update 2018-02
 // 0 !HISTORY 2021-12-29 [MagFors] Reshaped axleholes
 // 0 !HISTORY 2022-03-06 [PTadmin] Official Update 2022-02
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\6042s01.dat

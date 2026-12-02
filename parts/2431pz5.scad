@@ -14,17 +14,20 @@ function ldraw_lib__2431pz5() = [
 // 0 Tile  1 x  4 with Gold Dotted Lines and Dark Purple and Reddish Brown Swaths Pattern
 // 0 Name: 2431pz5.dat
 // 0 Author: Ulrich Röder [UR]
-// 0 !LDRAW_ORG Part UPDATE 2019-02
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS Albus Dumbledore, Brickheadz, BrickLink 2431pb534
-// 0 !KEYWORDS Rebrickable 2431pr0132, Set 41621
+// 0 !CATEGORY Tile
+// 0 !KEYWORDS Albus Dumbledore, Brickheadz, Bricklink 2431pb0534, Brickowl 598662
+// 0 !KEYWORDS Brickset 40283, Rebrickable 2431pr0132, Set 41621
 // 
 // 0 !HISTORY 2019-09-09 [PTadmin] Official Update 2019-02
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 0 // Main

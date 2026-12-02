@@ -8,18 +8,22 @@ function ldraw_lib__4751c() = [
 // 0 Propeller  4 Blade 13 Diameter with Pin Hole without Studs
 // 0 Name: 4751c.dat
 // 0 Author: Philippe Hurbain [Philo]
-// 0 !LDRAW_ORG Part UPDATE 2022-01
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS Build-N-Store, helicopter, rotor, Round, spin, spinner
+// 0 !CATEGORY Propeller
+// 0 !KEYWORDS Brickowl 884894, Build-N-Store, helicopter, rotor, Round, spin
+// 0 !KEYWORDS spinner
 // 
 // 0 !HISTORY 2020-09-05 [PTadmin] Official Update 2020-02
 // 0 !HISTORY 2021-03-17 [cwdee] Update description
 // 0 !HISTORY 2022-01-14 [PTadmin] Official Update 2022-01
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\4751s01.dat

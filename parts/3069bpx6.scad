@@ -4,17 +4,20 @@ function ldraw_lib__3069bpx6() = [
 // 0 Tile  1 x  2 with and Purple and Bright Pink Squares Pattern
 // 0 Name: 3069bpx6.dat
 // 0 Author: Vincent Messenet [Cheenzo]
-// 0 !LDRAW_ORG Part UPDATE 2022-04
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS BrickLink 3069pb0700, dragon, Minecraft, Rebrickable 3069bpr0249
-// 0 !KEYWORDS Set 21151
+// 0 !CATEGORY Tile
+// 0 !KEYWORDS BrickLink 3069pb0700, Brickowl 119902, Brickset 47129, dragon
+// 0 !KEYWORDS Minecraft, Rebrickable 3069bpr0249, Set 21151
 // 
 // 0 !HISTORY 2022-07-18 [PTadmin] Official Update 2022-04
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\3069bs01.dat

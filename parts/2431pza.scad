@@ -4,17 +4,20 @@ function ldraw_lib__2431pza() = [
 // 0 Tile  1 x  4 with Dark Red Rectangle and  2 Dark Red Trapezoids Pattern
 // 0 Name: 2431pza.dat
 // 0 Author: Damien Roux [Darats]
-// 0 !LDRAW_ORG Part UPDATE 2019-01
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS Boba Fett, Brickheadz, BrickLink 2431pb852, Rebrickable 2431pr0146
-// 0 !KEYWORDS Set 41498
+// 0 !CATEGORY Tile
+// 0 !KEYWORDS Boba Fett, Brickheadz, Bricklink 2431pb0852, Brickowl 137514
+// 0 !KEYWORDS Rebrickable 2431pr0146, Set 41498
 // 
 // 0 !HISTORY 2019-06-28 [PTadmin] Official Update 2019-01
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\2431s01.dat

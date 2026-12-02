@@ -5,19 +5,22 @@ function ldraw_lib__14769p0c() = [
 // 0 Tile  2 x  2 Round with Round Underside Stud with Octan Logo and Classic "OCTAN GAS" Pattern
 // 0 Name: 14769p0c.dat
 // 0 Author: Ulrich Röder [UR]
-// 0 !LDRAW_ORG Part UPDATE 2019-01
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS BrickLink 14769pb243, Garage, Gas Station, Rebrickable 14769pr1118
-// 0 !KEYWORDS Set 10264, Vintage
+// 0 !CATEGORY Tile
+// 0 !KEYWORDS Bricklink 14769pb0243, Brickowl 216783, Brickset 45330, Garage
+// 0 !KEYWORDS Gas Station, Rebrickable 14769pr1118, Set 10264, Vintage
 // 
 // 0 !CMDLINE -c15
 // 
 // 0 !HISTORY 2019-06-28 [PTadmin] Official Update 2019-01
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 0 // Main

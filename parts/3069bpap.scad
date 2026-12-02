@@ -6,16 +6,17 @@ function ldraw_lib__3069bpap() = [
 // 0 Tile  1 x  2 with Blue Boxes and Bubbles Pattern
 // 0 Name: 3069bpap.dat
 // 0 Author: Larry Pieniazek [lar]
-// 0 !LDRAW_ORG Part UPDATE 2013-01
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS Aquazone, BrickLink 3069px26, controls, display, engineering, fluid
-// 0 !KEYWORDS handle, hydrodynamics, Hydronauts, liquid, machinery, plumbing, pump
-// 0 !KEYWORDS Rebrickable 3069bpr0057, Set 5382, silver
+// 0 !CATEGORY Tile
+// 0 !KEYWORDS Aquazone, BrickLink 3069px26, Brickowl 101411, controls, display
+// 0 !KEYWORDS engineering, fluid, handle, hydrodynamics, Hydronauts, liquid
+// 0 !KEYWORDS machinery, plumbing, pump, Rebrickable 3069bpr0057, Set 5382, silver
 // 
 // 0 !HISTORY 2004-04-22 [PTadmin] Official Update 2004-02
 // 0 !HISTORY 2007-06-13 [PTadmin] Header formatted for Contributor Agreement
@@ -25,6 +26,8 @@ function ldraw_lib__3069bpap() = [
 // 0 !HISTORY 2013-03-09 [MagFors] Changed colour 383 to 80 (printed silver)
 // 0 !HISTORY 2013-03-09 [MagFors] Removed t-junctions
 // 0 !HISTORY 2013-07-21 [PTadmin] Official Update 2013-01
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\3069bs01.dat

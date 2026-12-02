@@ -10,19 +10,23 @@ function ldraw_lib__24067p02() = [
 // 0 Minifig Bundled Baby with Stud Holder on Back with Light Nougat Smiling Face, Small Eyes and Gold Capital Letter H Pattern
 // 0 Name: 24067p02.dat
 // 0 Author: Willy Tschager [Holly-Wood]
-// 0 !LDRAW_ORG Part UPDATE 2024-08
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS BrickLink frnd430, child, Collectible Minifigures, Harry Potter
-// 0 !KEYWORDS Rebrickable 24067pr0005, Series 2 CMF, Set 71028, swaddled
+// 0 !CATEGORY Minifig
+// 0 !KEYWORDS Bricklink frnd0430, Brickowl 958819, Brickset 72446, child
+// 0 !KEYWORDS Collectible Minifigures, Harry Potter, Rebrickable 24067pr0005
+// 0 !KEYWORDS Series 2 CMF, Set 71028, swaddled
 // 
 // 0 !HISTORY 2016-03-18 {LEGO Digital Designer} Original part shape
 // 0 !HISTORY 2024-03-31 [Holly-Wood] File preparation for LDraw Parts Tracker
 // 0 !HISTORY 2024-09-30 [OrionP] Official Update 2024-08
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 0 // Understud
 // 1 16 0 -8 0 1 0 0 0 -2 0 0 0 1 stud4.dat

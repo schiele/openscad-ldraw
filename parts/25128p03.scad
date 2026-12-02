@@ -5,16 +5,20 @@ function ldraw_lib__25128p03() = [
 // 0 Minifig Baby Body with Light Nougat Hands Pattern
 // 0 Name: 25128p03.dat
 // 0 Author: Manfred Schaefer [Lego-Manfred]
-// 0 !LDRAW_ORG Part UPDATE 2022-05
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS Bricklink 25128pb003, Rebrickable 25128c02, Set 10761, Toddler
+// 0 !CATEGORY Minifig
+// 0 !KEYWORDS Bricklink 25128pb003, Brickowl 356311, Rebrickable 25128pat0002
+// 0 !KEYWORDS Set 10761, Toddler
 // 
 // 0 !HISTORY 2022-09-15 [PTadmin] Official Update 2022-05
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\25128s01.dat

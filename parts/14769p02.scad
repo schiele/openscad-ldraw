@@ -4,17 +4,20 @@ function ldraw_lib__14769p02() = [
 // 0 Tile  2 x  2 Round with Round Underside Stud with Black Squinting Eyes Wide Grin and Sharp Teeth Pattern
 // 0 Name: 14769p02.dat
 // 0 Author: Philippe Hurbain [Philo]
-// 0 !LDRAW_ORG Part UPDATE 2014-02
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS BrickLink 14769pb005, Mixels, Nixel, Rebrickable 14769pr1002
-// 0 !KEYWORDS Set 41501
+// 0 !CATEGORY Tile
+// 0 !KEYWORDS Bricklink 14769pb0005, Brickowl 352027, Brickset 16423, Mixels
+// 0 !KEYWORDS Nixel, Rebrickable 14769pr1002, Set 41501
 // 
 // 0 !HISTORY 2014-12-23 [PTadmin] Official Update 2014-02
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\14769s01.dat

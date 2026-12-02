@@ -6,19 +6,22 @@ function ldraw_lib__3068bp77() = [
 // 0 Tile  2 x  2 with "WANTED" Sign, Minifig Front and Side Mugshots Poster Pattern
 // 0 Name: 3068bp77.dat
 // 0 Author: Willy Tschager [Holly-Wood]
-// 0 !LDRAW_ORG Part UPDATE 2018-02
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS 3.4 g, 42 mm, age, average, Black, BrickLink 3068pb0903, build
-// 0 !KEYWORDS criminal, detective, Eyes, fugitive, gangster, hair, height
-// 0 !KEYWORDS Rebrickable 3068bpr0241, reward, robber, set 10246, set 60131
-// 0 !KEYWORDS unknown, villain, weight
+// 0 !CATEGORY Tile
+// 0 !KEYWORDS 3.4 g, 42 mm, age, average, Black, BrickLink 3068pb0903
+// 0 !KEYWORDS Brickowl 366920, Brickset 19605, build, criminal, detective, Eyes
+// 0 !KEYWORDS fugitive, gangster, hair, height, Rebrickable 3068bpr0241, reward
+// 0 !KEYWORDS robber, set 10246, set 60131, unknown, villain, weight
 // 
 // 0 !HISTORY 2018-12-08 [PTadmin] Official Update 2018-02
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 0 // Subpart

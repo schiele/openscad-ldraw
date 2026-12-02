@@ -5,7 +5,7 @@ function ldraw_lib__71591() = [
 // 0 Minifig Helmet Ornament Horn
 // 0 Name: 71591.dat
 // 0 Author: Paul Easter [pneaster]
-// 0 !LDRAW_ORG Part UPDATE 2020-02
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
@@ -13,8 +13,8 @@ function ldraw_lib__71591() = [
   [0,"BFC","CCW"],
 // 
 // 0 !CATEGORY Minifig Headwear
-// 0 !KEYWORDS BrickLink x60, Castle, chrome, crest, decoration, gold, Ninja
-// 0 !KEYWORDS Ninjago, Rebrickable 529, samurai, shogun
+// 0 !KEYWORDS BrickLink x60, Brickowl 203906, Castle, chrome, crest, decoration
+// 0 !KEYWORDS gold, Ninja, Ninjago, samurai, shogun
 // 
 // 0 !HISTORY 2003-08-01 [PTadmin] Official Update 2003-02
 // 0 !HISTORY 2003-11-04 [fwcain] added CMDLINE, KEYWORDS; fixed Title...
@@ -26,6 +26,8 @@ function ldraw_lib__71591() = [
 // 0 !HISTORY 2013-08-14 {LEGO Digital Designer} Original part shape
 // 0 !HISTORY 2020-04-25 [Sirio] File preparation for LDraw Parts Tracker and renamed from 529
 // 0 !HISTORY 2020-09-05 [PTadmin] Official Update 2020-02
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 0 // Subparts

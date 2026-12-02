@@ -15,7 +15,8 @@ function ldraw_lib__6148328ak() = [
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS 917K, Bricklink 75876stk01, Brickowl 852010, Pit Lane, Porsche
+// 0 !CATEGORY Sticker
+// 0 !KEYWORDS 917K, Bricklink 75876stk01, Brickowl 333459, Pit Lane, Porsche
 // 0 !KEYWORDS Rebrickable 26357, set 75876, Speed Champions
 // 
 // 0 !HISTORY 2024-09-30 [OrionP] Official Update 2024-08

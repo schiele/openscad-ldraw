@@ -8,12 +8,15 @@ function ldraw_lib__30399() = [
 // 0 Support  8 x 18 x  3 Stanchion Base
 // 0 Name: 30399.dat
 // 0 Author: Ronald Scott Moody [rmoody]
-// 0 !LDRAW_ORG Part UPDATE 2025-09
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
+// 
+// 0 !CATEGORY Support
+// 0 !KEYWORDS Brickowl 849248
 // 
 // 0 !HISTORY 2002-09-20 [Holly-Wood] Corrected L3P -check warnings: Identical lines.
 // 0 !HISTORY 2002-09-20 [Holly-Wood] Added missing edges and deleted double edges.
@@ -22,6 +25,8 @@ function ldraw_lib__30399() = [
 // 0 !HISTORY 2012-08-09 [PTadmin] Official Update 2012-02
 // 0 !HISTORY 2025-09-27 [OrionP] Changed winding to CCW
 // 0 !HISTORY 2025-09-29 [OrionP] Official Update 2025-09
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\30399s01.dat
   [1,16,0,0,0,1,0,0,0,1,0,0,0,1, ldraw_lib__s__30399s01()],

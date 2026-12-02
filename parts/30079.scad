@@ -16,20 +16,23 @@ function ldraw_lib__30079() = [
 // 0 Panel  3 x  3 x  3
 // 0 Name: 30079.dat
 // 0 Author: Luis E. Fernandez [lfernand]
-// 0 !LDRAW_ORG Part UPDATE 2010-03
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS Divers
+// 0 !CATEGORY Panel
+// 0 !KEYWORDS Brickowl 325657, Divers
 // 
 // 0 !HISTORY 1998-02-12 [PTadmin] Official Update 1998-02
 // 0 !HISTORY 2007-10-12 [PTadmin] Header formatted for Contributor Agreement
 // 0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
 // 0 !HISTORY 2010-07-07 [MagFors] Completed the design, BFC'ed, used more primitives
 // 0 !HISTORY 2010-12-31 [PTadmin] Official Update 2010-03
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 2 24 27 32 -32 27 32 -12

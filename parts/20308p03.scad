@@ -4,19 +4,22 @@ function ldraw_lib__20308p03() = [
 // 0 Animal Head Cuboid with  2 Squares Black and White Eyes Pattern
 // 0 Name: 20308p03.dat
 // 0 Author: Philippe Hurbain [Philo]
-// 0 !LDRAW_ORG Part UPDATE 2020-03
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS BrickLink 20308pb03, DesignID 67030, Dog, Minecraft
-// 0 !KEYWORDS Rebrickable 20308pr0003, Set 21162, Wolf
+// 0 !CATEGORY Animal
+// 0 !KEYWORDS BrickLink 20308pb03, Brickowl 191719, Brickset 67030, DesignID 67030
+// 0 !KEYWORDS Dog, Minecraft, Rebrickable 20308pr0003, Set 21162, Wolf
 // 
 // 0 !HISTORY 2016-03-18 {LEGO Digital Designer} Original part shape
 // 0 !HISTORY 2020-04-16 [Philo] File preparation for LDraw Parts Tracker
 // 0 !HISTORY 2020-12-29 [PTadmin] Official Update 2020-03
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\20308s01.dat

@@ -10,17 +10,20 @@ function ldraw_lib__2832() = [
 // 0 Tile  2 x  8 x  0.833 with Channel on Ends and Holes on Side (Needs Work)
 // 0 Name: 2832.dat
 // 0 Author: Tore Eriksson [Tore_Eriksson]
-// 0 !LDRAW_ORG Part UPDATE 2020-03
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS dacta, set 9550, Typesetter
+// 0 !CATEGORY Tile
+// 0 !KEYWORDS Brickowl 735895, dacta, set 9550, Typesetter
 // 
 // 0 !HISTORY 2020-12-29 [PTadmin] Official Update 2020-03
 // 0 !HISTORY 2021-04-09 [UR] Adjusted Origin
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 0 // Needs Work: Complex Stud Holes on side simplified

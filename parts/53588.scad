@@ -14,18 +14,21 @@ function ldraw_lib__53588() = [
 // 0 Baseplate 16 x 16 Raised with Shaped 10 x 10 Hole and 4 Pegholes
 // 0 Name: 53588.dat
 // 0 Author: Magnus Forsberg [MagFors]
-// 0 !LDRAW_ORG Part UPDATE 2011-01
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS BrickLink 53588pb01
+// 0 !CATEGORY Baseplate
+// 0 !KEYWORDS BrickLink 53588pb01, Brickowl 938252
 // 
 // 0 !HISTORY 2010-09-10 {LEGO Universe Team} Original part shape
 // 0 !HISTORY 2011-05-15 [MagFors] File preparation for LDraw Parts Tracker
 // 0 !HISTORY 2011-07-25 [PTadmin] Official Update 2011-01
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 104 0 160 0 0 0 8 0 0 0 160 box4.dat

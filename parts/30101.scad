@@ -22,7 +22,7 @@ function ldraw_lib__30101() = [
 // 0 Door  2 x  8 x  6 Revolving Frame
 // 0 Name: 30101.dat
 // 0 Author: Andy Westrate [westrate]
-// 0 !LDRAW_ORG Part UPDATE 2010-02
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 !HELP Door should be placed at <0 13 -8>, i.e.
@@ -34,7 +34,12 @@ function ldraw_lib__30101() = [
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
+// 0 !CATEGORY Door
+// 0 !KEYWORDS Brickowl 391638
+// 
 // 0 !HISTORY 2010-07-05 [PTadmin] Official Update 2010-02
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 0 // top studs

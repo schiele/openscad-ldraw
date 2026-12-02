@@ -19,12 +19,15 @@ function ldraw_lib__2337() = [
 // 0 Windscreen  4 x  4 x  2 Canopy Extender
 // 0 Name: 2337.dat
 // 0 Author: James Jessiman
-// 0 !LDRAW_ORG Part UPDATE 2013-01
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
+// 
+// 0 !CATEGORY Windscreen
+// 0 !KEYWORDS Brickowl 262368
 // 
 // 0 !HISTORY 1998-06-20 [PTadmin] Official Update 1998-06
 // 0 !HISTORY 1999-05-17 [PTadmin] Official Update 1999-03
@@ -34,6 +37,8 @@ function ldraw_lib__2337() = [
 // 0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
 // 0 !HISTORY 2013-03-12 [MMR1988] Rewritten, used more prisms, removed t-junctions, added bumps
 // 0 !HISTORY 2013-07-21 [PTadmin] Official Update 2013-01
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 4 16 40 4 -80 40 4 -76 40 -4 -4 40 -4 -80

@@ -6,17 +6,20 @@ function ldraw_lib__3626cp08() = [
 // 0 Minifig Head with Stern Black Eyebrows, White Pupils and Black Chin Dimple Pattern
 // 0 Name: 3626cp08.dat
 // 0 Author: Evert-Jan Boer [ejboer]
-// 0 !LDRAW_ORG Part UPDATE 2022-04
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS BrickLink 3626pb0035, Rebrickable 3626cpr0472, Set 75001, Set 75010
-// 0 !KEYWORDS Set 76003, Set 79106, Set 79115
+// 0 !CATEGORY Minifig
+// 0 !KEYWORDS BrickLink 3626pb0035, Brickowl 977339, Rebrickable 3626cpr0472
+// 0 !KEYWORDS Set 75001, Set 75010, Set 76003, Set 79106, Set 79115
 // 
 // 0 !HISTORY 2022-07-18 [PTadmin] Official Update 2022-04
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\3626cs01.dat

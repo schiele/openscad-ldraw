@@ -3,7 +3,7 @@ function ldraw_lib__50231() = [
 // 0 Minifig Cape Cloth
 // 0 Name: 50231.dat
 // 0 Author: Philippe Hurbain [Philo]
-// 0 !LDRAW_ORG Part UPDATE 2019-01
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
@@ -11,11 +11,14 @@ function ldraw_lib__50231() = [
   [0,"BFC","CCW"],
 // 
 // 0 !CATEGORY Sheet Fabric
-// 0 !KEYWORDS BrickLink 522, Cloak, Drape, Neckwear, Poncho, Shawl
+// 0 !KEYWORDS BrickLink 522, Brickowl 411487, Cloak, Drape, Neckwear, Poncho
+// 0 !KEYWORDS Shawl
 // 
 // 0 !HISTORY 2014-12-23 [PTadmin] Official Update 2014-02
 // 0 !HISTORY 2019-01-25 [cwdee] Update category
 // 0 !HISTORY 2019-06-28 [PTadmin] Official Update 2019-01
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 0 // Bottom surface

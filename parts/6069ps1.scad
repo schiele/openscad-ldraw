@@ -5,14 +5,15 @@ function ldraw_lib__6069ps1() = [
 // 0 Wedge  4 x  4 Triple with SW X-Wing Nose Pattern
 // 0 Name: 6069ps1.dat
 // 0 Author: John Van Zwieten [jvan]
-// 0 !LDRAW_ORG Part UPDATE 2010-02
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS Rebrickable 6069pr0005, Set 4195641
+// 0 !CATEGORY Wedge
+// 0 !KEYWORDS Brickowl 791003, Rebrickable 6069pr0005, Set 4195641
 // 
 // 0 !HISTORY 2002-02-18 [PTadmin] Official Update 2002-01
 // 0 !HISTORY 2002-04-25 [PTadmin] Official Update 2002-02
@@ -21,6 +22,8 @@ function ldraw_lib__6069ps1() = [
 // 0 !HISTORY 2008-07-07 [guyvivan] Made BFC'ed (2006-01-04)
 // 0 !HISTORY 2009-10-05 [Philo] Rebuild pattern using a dithered approach
 // 0 !HISTORY 2010-07-05 [PTadmin] Official Update 2010-02
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 0 // Part w/o Top Front Face

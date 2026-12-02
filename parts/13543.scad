@@ -4,16 +4,21 @@ function ldraw_lib__13543() = [
 // 0 Minifig Baseball Glove
 // 0 Name: 13543.dat
 // 0 Author: Orion Pobursky [OrionP]
-// 0 !LDRAW_ORG Part UPDATE 2020-02
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
+// 0 !CATEGORY Minifig
+// 0 !KEYWORDS Bricklink bb0591, Brickowl 824946
+// 
 // 0 !HISTORY 2013-08-14 {LEGO Digital Designer} Original part shape
 // 0 !HISTORY 2020-05-21 [OrionP] File preparation for LDraw Parts Tracker
 // 0 !HISTORY 2020-09-05 [PTadmin] Official Update 2020-02
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 0 13 2.5 0 0 0 0 -2.5 0 -13 0 4-4cylc.dat

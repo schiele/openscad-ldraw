@@ -12,7 +12,7 @@ function ldraw_lib__30168b() = [
 // 0 Minifig Headdress Nemes Type 1
 // 0 Name: 30168b.dat
 // 0 Author: Mark Chittenden [mdublade]
-// 0 !LDRAW_ORG Part UPDATE 2016-01
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt
 // 
 // 0 !HELP Position of frontside stud: 0 -5.672 -15.841
@@ -23,7 +23,7 @@ function ldraw_lib__30168b() = [
   [0,"BFC","CCW"],
 // 
 // 0 !CATEGORY Minifig Headwear
-// 0 !KEYWORDS Adventurers, BrickLink x177, Rebrickable 30168
+// 0 !KEYWORDS Adventurers, BrickLink x177, Brickowl 998791, Rebrickable 30168
 // 
 // 0 !HISTORY 2007-08-25 {LEGO Universe Team} Original part shape
 // 0 !HISTORY 2010-07-13 [mdublade] File preparation for LDraw Parts Tracker
@@ -33,6 +33,8 @@ function ldraw_lib__30168b() = [
 // 0 !HISTORY 2012-12-28 [PTadmin] Official Update 2012-03
 // 0 !HISTORY 2016-01-18 [MagFors] Copied from 30168a and moved all surfaces 2 LDu up without changing origin
 // 0 !HISTORY 2016-12-31 [PTadmin] Official Update 2016-01
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\90462bs01.dat

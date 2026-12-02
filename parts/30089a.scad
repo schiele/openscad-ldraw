@@ -22,7 +22,7 @@ function ldraw_lib__30089a() = [
 // 0 Minifig Camera Snapshot Type 1
 // 0 Name: 30089a.dat
 // 0 Author: Franklin W. Cain [fwcain]
-// 0 !LDRAW_ORG Part UPDATE 2019-02
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 !HELP Handle is rotated 30°
@@ -34,8 +34,8 @@ function ldraw_lib__30089a() = [
   [0,"BFC","CCW"],
 // 
 // 0 !CATEGORY Minifig Accessory
-// 0 !KEYWORDS 35mm, BrickLink 30089, film, instamatic, photography, pocket, slide
-// 0 !KEYWORDS still, tourist, town
+// 0 !KEYWORDS 35mm, Brickowl 777783, Brickset 30089, film, instamatic, photography
+// 0 !KEYWORDS pocket, slide, still, tourist, town
 // 
 // 0 !HISTORY 2002-02-18 [PTadmin] Official Update 2002-01
 // 0 !HISTORY 2007-06-06 [PTadmin] Header formatted for Contributor Agreement
@@ -46,6 +46,8 @@ function ldraw_lib__30089a() = [
 // 0 !HISTORY 2018-11-09 [Philo] Unmirrored front stud, minor improvements
 // 0 !HISTORY 2018-11-13 [PTadmin] Renamed from 30089
 // 0 !HISTORY 2019-09-09 [PTadmin] Official Update 2019-02
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 0 // handle

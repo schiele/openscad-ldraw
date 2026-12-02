@@ -4,16 +4,20 @@ function ldraw_lib__3001p0a() = [
 // 0 Brick  2 x  4 with Snout, Fangs and Whiskers Pattern
 // 0 Name: 3001p0a.dat
 // 0 Author: Damien Roux [Darats]
-// 0 !LDRAW_ORG Part UPDATE 2014-01
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS BrickLink 3001pb013, Rebrickable 3001pr0011, Set 4013
+// 0 !CATEGORY Brick
+// 0 !KEYWORDS BrickLink 3001pb013, Brickowl 274807, Rebrickable 3001pr0011
+// 0 !KEYWORDS Set 4013
 // 
 // 0 !HISTORY 2014-06-21 [PTadmin] Official Update 2014-01
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\3001s01.dat

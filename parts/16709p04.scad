@@ -5,17 +5,20 @@ function ldraw_lib__16709p04() = [
 // 0 Minifig Hips and Legs Short with Light Nougat Half Leg and Feet Pattern
 // 0 Name: 16709p04.dat
 // 0 Author: Vincent Messenet [Cheenzo]
-// 0 !LDRAW_ORG Part UPDATE 2023-02
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS Bricklink 41879pb014, Dobby, Harry Potter, Rebrickable 16709pat02
-// 0 !KEYWORDS Set 75968
+// 0 !CATEGORY Minifig
+// 0 !KEYWORDS Bricklink 41879pb014, Brickowl 748422, Brickset 37679, Dobby
+// 0 !KEYWORDS Harry Potter, Rebrickable 16709pat02, Set 75968
 // 
 // 0 !HISTORY 2023-04-17 [OrionP] Official Update 2023-02
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\16709s05.dat

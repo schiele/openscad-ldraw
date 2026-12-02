@@ -6,16 +6,20 @@ function ldraw_lib__3004p52() = [
 // 0 Brick  1 x  2 with Shuttle and Yellow Circle Pattern
 // 0 Name: 3004p52.dat
 // 0 Author: Tim Lampmann [L4mpi]
-// 0 !LDRAW_ORG Part UPDATE 2019-03
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS Bricklink 3004pb010, Rebrickable 3004pr9965, Set 3067
+// 0 !CATEGORY Brick
+// 0 !KEYWORDS Bricklink 3004pb010, Brickowl 652431, Rebrickable 3004pr9965
+// 0 !KEYWORDS Set 3067
 // 
 // 0 !HISTORY 2019-12-27 [PTadmin] Official Update 2019-03
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\3004s01.dat

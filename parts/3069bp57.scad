@@ -4,16 +4,20 @@ function ldraw_lib__3069bp57() = [
 // 0 Tile  1 x  2 with Minifig Space Baby Monitor with Plus and Minus Sign Pattern
 // 0 Name: 3069bp57.dat
 // 0 Author: Fredrik Hareide [fhareide]
-// 0 !LDRAW_ORG Part UPDATE 2025-06
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS BrickLink 3069pb1128, Rebrickable 3069bpr9979, Set 71037
+// 0 !CATEGORY Tile
+// 0 !KEYWORDS BrickLink 3069pb1128, Brickowl 345236, Rebrickable 3069bpr9979
+// 0 !KEYWORDS Set 71037
 // 
 // 0 !HISTORY 2025-06-26 [OrionP] Official Update 2025-06
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\3069bs01.dat

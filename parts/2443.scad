@@ -32,12 +32,15 @@ function ldraw_lib__2443() = [
 // 0 Hinge Window Frame  1 x  4 x  3 with Octagonal Panel
 // 0 Name: 2443.dat
 // 0 Author: Leonardo Zide [leozide]
-// 0 !LDRAW_ORG Part UPDATE 2023-05
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
+// 
+// 0 !CATEGORY Hinge
+// 0 !KEYWORDS Brickowl 881388
 // 
 // 0 !HISTORY 1999-03-26 [PTadmin] Official Update 1999-02
 // 0 !HISTORY 2007-05-12 [PTadmin] Header formatted for Contributor Agreement
@@ -47,6 +50,8 @@ function ldraw_lib__2443() = [
 // 0 !HISTORY 2020-08-08 [mkennedy] Used subpart, box2, and stug primitives
 // 0 !HISTORY 2022-02-27 [MagFors] Corrected hinge design, added missing holes
 // 0 !HISTORY 2023-10-31 [OrionP] Official Update 2023-05
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 0 // octagon

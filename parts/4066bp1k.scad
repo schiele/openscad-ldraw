@@ -4,7 +4,7 @@ function ldraw_lib__4066bp1k() = [
 // 0 Duplo Brick  1 x  2 x  2 with Pot and Vine Pattern
 // 0 Name: 4066bp1k.dat
 // 0 Author: Takeshi Takahashi [RainbowDolphin]
-// 0 !LDRAW_ORG Part UPDATE 2020-03
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
@@ -12,9 +12,12 @@ function ldraw_lib__4066bp1k() = [
   [0,"BFC","CCW"],
 // 
 // 0 !CATEGORY Brick
-// 0 !KEYWORDS bricklink 4066pb016, Bucket, Girls, Rebrickable 4066pr0026, Set 2552
+// 0 !KEYWORDS bricklink 4066pb016, Brickowl 473487, Bucket, Girls
+// 0 !KEYWORDS Rebrickable 4066pr0026, Set 2552
 // 
 // 0 !HISTORY 2020-12-29 [PTadmin] Official Update 2020-03
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\4066bs01.dat

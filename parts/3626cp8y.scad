@@ -5,16 +5,20 @@ function ldraw_lib__3626cp8y() = [
 // 0 Minifig Head with Glasses Rounded, Brown Eyebrows and Smile Pattern
 // 0 Name: 3626cp8y.dat
 // 0 Author: Philippe Hurbain [Philo]
-// 0 !LDRAW_ORG Part UPDATE 2019-01
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS BrickLink 3626pb1507, Rebrickable 3626cpr1665, set 10261
+// 0 !CATEGORY Minifig
+// 0 !KEYWORDS BrickLink 3626pb1507, Brickowl 651980, Brickset 21025
+// 0 !KEYWORDS Rebrickable 3626cpr1665, set 10261
 // 
 // 0 !HISTORY 2019-06-28 [PTadmin] Official Update 2019-01
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\3626cs02.dat

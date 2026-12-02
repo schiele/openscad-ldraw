@@ -11,6 +11,7 @@ function ldraw_lib__164557a() = [
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
+// 0 !CATEGORY Sticker
 // 0 !KEYWORDS Bricklink 4554stk02, Brickowl 363303, Rebrickable 164557, Set 4554
 // 0 !KEYWORDS Set 4558, Station, timetable
 // 

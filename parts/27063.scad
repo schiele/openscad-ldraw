@@ -7,16 +7,21 @@ function ldraw_lib__27063() = [
 // 0 Animal Bird Parrot with Large Beak
 // 0 Name: 27063.dat
 // 0 Author: Evert-Jan Boer [ejboer]
-// 0 !LDRAW_ORG Part UPDATE 2024-05
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
+// 0 !CATEGORY Animal
+// 0 !KEYWORDS Brickowl 912006
+// 
 // 0 !HISTORY 2021-03-19 {LEGO/Unity Microgame} Original part shape
 // 0 !HISTORY 2022-01-18 [ejboer] File preparation for LDraw Parts Tracker
 // 0 !HISTORY 2024-06-30 [OrionP] Official Update 2024-05
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\27063s01.dat

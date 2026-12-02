@@ -6,17 +6,20 @@ function ldraw_lib__21019bpx3() = [
 // 0 Minifig Hips and Legs with Ruffles, Black Lower Leg and Yellow Feet Pattern
 // 0 Name: 21019bpx3.dat
 // 0 Author: Evert-Jan Boer [ejboer]
-// 0 !LDRAW_ORG Shortcut UPDATE 2023-03
+// 0 !LDRAW_ORG Shortcut UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS Bricklink 970c00pb0558, Disney, Minnie Mouse
-// 0 !KEYWORDS Rebrickable 970c27pat03pr1097, set 71040
+// 0 !CATEGORY Minifig
+// 0 !KEYWORDS Bricklink 970c00pb0558, Brickowl 267839, Brickset 27218, Disney
+// 0 !KEYWORDS Minnie Mouse, Rebrickable 970c27pat03pr1097, set 71040
 // 
 // 0 !HISTORY 2023-06-24 [OrionP] Official Update 2023-03
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 3815b.dat

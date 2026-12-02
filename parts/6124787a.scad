@@ -9,16 +9,20 @@ function ldraw_lib__6124787a() = [
 // 0 Sticker  1.1 x  1.6 Trapezoid with Medium Azure Hose and Black Vents
 // 0 Name: 6124787a.dat
 // 0 Author: Evert-Jan Boer [ejboer]
-// 0 !LDRAW_ORG Part UPDATE 2022-03
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS Dimensions, Set 71200
+// 0 !CATEGORY Sticker
+// 0 !KEYWORDS Bricklink 71200stk01a, Brickowl 44019, Dimensions, Rebrickable 23759
+// 0 !KEYWORDS Set 71200
 // 
 // 0 !HISTORY 2022-05-07 [PTadmin] Official Update 2022-03
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 71 -14 -0.25 9.625 0 0 -1.5 0 1 0 1.5 0 0 1-4chrd.dat

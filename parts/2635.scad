@@ -21,14 +21,15 @@ function ldraw_lib__2635() = [
 // 0 Support Crane Stand Double
 // 0 Name: 2635.dat
 // 0 Author: Manfred Moolhuysen
-// 0 !LDRAW_ORG Part UPDATE 2011-01
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS Rebrickable 2635a
+// 0 !CATEGORY Support
+// 0 !KEYWORDS Brickowl 446721, Rebrickable 2635a
 // 
 // 0 !HISTORY 1998-09-15 [PTadmin] Official Update 1998-08
 // 0 !HISTORY 2007-05-17 [PTadmin] Header formatted for Contributor Agreement
@@ -36,6 +37,8 @@ function ldraw_lib__2635() = [
 // 0 !HISTORY 2008-07-07 [DeannaEarley] BFC'd and fixed errors (2005-08-29)
 // 0 !HISTORY 2008-07-08 [mikeheide] added lines (2007-11-17)
 // 0 !HISTORY 2011-07-25 [PTadmin] Official Update 2011-01
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 0 // right leg

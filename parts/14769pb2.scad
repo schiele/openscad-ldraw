@@ -5,17 +5,20 @@ function ldraw_lib__14769pb2() = [
 // 0 Tile  2 x  2 Round with Round Underside Stud with White "BAM!" on Red and Medium Blue Burst Cloud Pattern
 // 0 Name: 14769pb2.dat
 // 0 Author: Gerald Lasser [GeraldLasser]
-// 0 !LDRAW_ORG Part UPDATE 2020-03
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS Bricklink 14769pb168, Rebrickable 14769pr1058, Set 41230, Set 41231
-// 0 !KEYWORDS Set 41232
+// 0 !CATEGORY Tile
+// 0 !KEYWORDS Bricklink 14769pb0168, Brickowl 853751, Brickset 29368
+// 0 !KEYWORDS Rebrickable 14769pr1058, Set 41230, Set 41231, Set 41232
 // 
 // 0 !HISTORY 2020-12-29 [PTadmin] Official Update 2020-03
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\14769s01.dat

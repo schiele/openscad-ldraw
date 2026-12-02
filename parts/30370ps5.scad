@@ -10,7 +10,7 @@ function ldraw_lib__30370ps5() = [
 // 0 Minifig Helmet SW Rebel Pilot with Yellow Grid on Grey Pattern
 // 0 Name: 30370ps5.dat
 // 0 Author: Daniel Goerner [TK-949]
-// 0 !LDRAW_ORG Part UPDATE 2013-02
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
@@ -18,10 +18,12 @@ function ldraw_lib__30370ps5() = [
   [0,"BFC","CCW"],
 // 
 // 0 !CATEGORY Minifig Headwear
-// 0 !KEYWORDS BrickLink x164px1, Rebrickable 30370pr0022, set 7150, Skyhopper
-// 0 !KEYWORDS T-16, X-Wing, Y-Wing
+// 0 !KEYWORDS BrickLink x164px1, Brickowl 39837, Rebrickable 30370pr0022, set 7150
+// 0 !KEYWORDS Skyhopper, T-16, X-Wing, Y-Wing
 // 
 // 0 !HISTORY 2013-12-23 [PTadmin] Official Update 2013-02
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\30370s01.dat

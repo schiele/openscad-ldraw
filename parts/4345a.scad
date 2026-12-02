@@ -12,6 +12,8 @@ function ldraw_lib__4345a() = [
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
+// 0 !CATEGORY Container
+// 
 // 0 !HISTORY 2003-01-20 [cwdee] copied from 4345.dat, BFC compliance, fixed underside error
 // 0 !HISTORY 2003-07-04 [Steffen] subfiled
 // 0 !HISTORY 2004-04-22 [PTadmin] Official Update 2004-02

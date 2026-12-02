@@ -14,8 +14,8 @@ function ldraw_lib__u8009d() = [
   [0,"BFC","CW"],
 // 
 // 0 !CATEGORY Brick
-// 0 !KEYWORDS Automatic Binding Brick, BrickLink bslot17, Lego Mursten
-// 0 !KEYWORDS Rebrickable upn0046c
+// 0 !KEYWORDS Automatic Binding Brick, BrickLink bslot17, Brickowl 589501
+// 0 !KEYWORDS Lego Mursten, Rebrickable upn0046c
 // 
 // 0 !HISTORY 2012-08-09 [PTadmin] Official Update 2012-02
 // 

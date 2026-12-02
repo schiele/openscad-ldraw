@@ -6,7 +6,7 @@ function ldraw_lib__6088() = [
 // 0 Minifig Helmet with Underwater Antenna and Clips
 // 0 Name: 6088.dat
 // 0 Author: Nils Schmidt [BlackBrick89]
-// 0 !LDRAW_ORG Part UPDATE 2022-04
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 !HELP clip, top centre at +/-24.1 32.45 13.52
@@ -17,11 +17,13 @@ function ldraw_lib__6088() = [
   [0,"BFC","CCW"],
 // 
 // 0 !CATEGORY Minifig Headwear
-// 0 !KEYWORDS Aquanaut, Aquazone, BrickLink x40
+// 0 !KEYWORDS Aquanaut, Aquazone, BrickLink x40, Brickowl 419439
 // 
 // 0 !HISTORY 2015-11-03 {LEGO Digital Designer} Original part shape
 // 0 !HISTORY 2018-07-16 [MagFors] File preparation for LDraw Parts Tracker
 // 0 !HISTORY 2022-07-18 [PTadmin] Official Update 2022-04
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\6088s01.dat

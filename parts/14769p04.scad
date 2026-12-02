@@ -5,17 +5,20 @@ function ldraw_lib__14769p04() = [
 // 0 Tile  2 x  2 Round with Round Underside Stud with Black Angry Eyes and Mouth and Sharp Teeth Pattern
 // 0 Name: 14769p04.dat
 // 0 Author: Gerald Lasser [GeraldLasser]
-// 0 !LDRAW_ORG Part UPDATE 2015-01
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS BrickLink 14769pb006, Mixels, Nixel, Rebrickable 14769pr1001
-// 0 !KEYWORDS Set 41503
+// 0 !CATEGORY Tile
+// 0 !KEYWORDS Bricklink 14769pb0006, Brickowl 776260, Brickset 16422, Mixels
+// 0 !KEYWORDS Nixel, Rebrickable 14769pr1001, Set 41503
 // 
 // 0 !HISTORY 2015-10-11 [PTadmin] Official Update 2015-01
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\14769s01.dat

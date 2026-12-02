@@ -6,19 +6,23 @@ function ldraw_lib__4345bp03() = [
 // 0 Container Box  2 x  2 x  2 Hollow Studs with Mailbox Pattern
 // 0 Name: 4345bp03.dat
 // 0 Author: Steffen [Steffen]
-// 0 !LDRAW_ORG Part UPDATE 2011-01
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS BrickLink 4345px1, Rebrickable 4345bpr0001, Set 2150
+// 0 !CATEGORY Container
+// 0 !KEYWORDS BrickLink 4345px1, Brickowl 743545, Rebrickable 4345bpr0001
+// 0 !KEYWORDS Set 2150
 // 
 // 0 !CMDLINE -c14
 // 
 // 0 !HISTORY 2011-07-02 [MagFors] Removed T-junctions
 // 0 !HISTORY 2011-07-25 [PTadmin] Official Update 2011-01
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\4345s01.dat

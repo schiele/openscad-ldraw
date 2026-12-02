@@ -4,17 +4,20 @@ function ldraw_lib__3069bpx2() = [
 // 0 Tile  1 x  2 with Yellow and Blue Polygons Pattern
 // 0 Name: 3069bpx2.dat
 // 0 Author: Vincent Messenet [Cheenzo]
-// 0 !LDRAW_ORG Part UPDATE 2020-01
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS BrickLink 3069pb0699, Minecraft, Parrot, Rebrickable 3069bpr0248
-// 0 !KEYWORDS Set 21152, Wing
+// 0 !CATEGORY Tile
+// 0 !KEYWORDS BrickLink 3069pb0699, Brickowl 162023, Brickset 47138, Minecraft
+// 0 !KEYWORDS Parrot, Rebrickable 3069bpr0248, Set 21152, Wing
 // 
 // 0 !HISTORY 2020-06-28 [PTadmin] Official Update 2020-01
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\3069bs01.dat

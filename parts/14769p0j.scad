@@ -6,17 +6,20 @@ function ldraw_lib__14769p0j() = [
 // 0 Tile  2 x  2 Round with Round Underside Stud with Brown Paw Print Pattern
 // 0 Name: 14769p0j.dat
 // 0 Author: Takeshi Takahashi [RainbowDolphin]
-// 0 !LDRAW_ORG Part UPDATE 2023-04
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS Bricklink 14769pb028, Friends, pet, Puppy, Rebrickable 14769pr0028
-// 0 !KEYWORDS Set 41088
+// 0 !CATEGORY Tile
+// 0 !KEYWORDS Bricklink 14769pb0028, Brickowl 1145579, Brickset 95294, Friends
+// 0 !KEYWORDS pet, Puppy, Rebrickable 14769pr0028, Set 41088
 // 
 // 0 !HISTORY 2023-08-25 [OrionP] Official Update 2023-04
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\14769s01.dat

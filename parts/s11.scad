@@ -11,6 +11,8 @@ function ldraw_lib__s11() = [
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
+// 0 !CATEGORY Sticker
+// 
 // 0 !HISTORY 2009-12-29 [PTadmin] Official Update 2009-03
 // 0 !HISTORY 2016-07-01 [cwdee] Updated description
 // 0 !HISTORY 2016-12-31 [PTadmin] Official Update 2016-01

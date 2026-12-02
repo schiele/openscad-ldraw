@@ -4,14 +4,15 @@ function ldraw_lib__3039p58() = [
 // 0 Slope Brick 45  2 x  2 with Divers Computer Pattern
 // 0 Name: 3039p58.dat
 // 0 Author: Thomas Burger [grapeape]
-// 0 !LDRAW_ORG Part UPDATE 2015-01
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS Rebrickable 3039pr9993, Set 1782
+// 0 !CATEGORY Slope
+// 0 !KEYWORDS Brickowl 410302, Rebrickable 3039pr9993, Set 1782
 // 
 // 0 !HISTORY 1998-07-15 [PTadmin] Official Update 1998-07
 // 0 !HISTORY 2007-06-09 [PTadmin] Header formatted for Contributor Agreement
@@ -19,6 +20,8 @@ function ldraw_lib__3039p58() = [
 // 0 !HISTORY 2014-11-21 [roland] Auto-corrected with libfix version of LDCad 1.4
 // 0 !HISTORY 2015-01-28 [GeraldLasser] Refined Pattern
 // 0 !HISTORY 2015-10-11 [PTadmin] Official Update 2015-01
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\3039s01.dat

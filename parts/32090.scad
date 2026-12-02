@@ -26,7 +26,7 @@ function ldraw_lib__32090() = [
 // 0 Technic Tread Frame 5-point
 // 0 Name: 32090.dat
 // 0 Author: J.C. Tchang [tchang]
-// 0 !LDRAW_ORG Part UPDATE 2012-02
+// 0 !LDRAW_ORG Part UPDATE 2026-11
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 !HELP Node : 1 = 0 0, 2 = 60 -80, 3 = -20 -140, 5 = -160 0
@@ -36,9 +36,12 @@ function ldraw_lib__32090() = [
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS Cybermaster, Set 8482, Set 8483
+// 0 !CATEGORY Technic
+// 0 !KEYWORDS Brickowl 987463, Cybermaster, Set 8482, Set 8483
 // 
 // 0 !HISTORY 2012-08-09 [PTadmin] Official Update 2012-02
+// 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
+// 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
 // 
 // 
 // 0 // Arm 1 : Horizontal
