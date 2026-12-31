@@ -8,21 +8,25 @@ use <../p/box4-2p.scad>
 use <../p/rect2p.scad>
 use <s/98570s01.scad>
 function ldraw_lib__98570p01() = [
-// 0 Constraction Shell Chest Badge "H" with  2 Bars with Light Bluish Grey Pattern
+// 0 Constraction Shell Chest Badge "H" with  2 Bars with Light Bluish Grey
 // 0 Name: 98570p01.dat
 // 0 Author: Magnus Forsberg [MagFors]
-// 0 !LDRAW_ORG Part UPDATE 2019-03
+// 0 !LDRAW_ORG Part UPDATE 2026-12
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS BrickLink 98570pb01, Rebrickable 98570pat0001, Set 44000
+// 0 !CATEGORY Constraction
+// 0 !KEYWORDS BrickLink 98570pb01, Brickowl 437577, Brickset 98570
+// 0 !KEYWORDS Colour Combination, Rebrickable 98570pat0001, Set 44000
 // 
 // 0 !HISTORY 2013-08-14 {LEGO Digital Designer} Original part shape
 // 0 !HISTORY 2019-10-02 [MagFors] File preparation for LDraw Parts Tracker
 // 0 !HISTORY 2019-12-27 [PTadmin] Official Update 2019-03
+// 0 !HISTORY 2026-12-30 [OrionP] Minor header edits
+// 0 !HISTORY 2026-12-30 [OrionP] Official Update 2026-12
 // 
 // 
 // 1 16 0 10 0 1 0 0 0 1 0 0 0 1 s\98570s01.dat

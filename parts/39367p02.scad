@@ -5,16 +5,20 @@ function ldraw_lib__39367p02() = [
 // 0 Wheel 14 x 48 with 4 Spokes with Integral Black Tyre
 // 0 Name: 39367p02.dat
 // 0 Author: Philippe Hurbain [Philo]
-// 0 !LDRAW_ORG Part UPDATE 2020-03
+// 0 !LDRAW_ORG Part UPDATE 2026-12
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS BrickLink 39367pb02, Rebrickable 39367pat0002, Set 10273
+// 0 !CATEGORY Wheel
+// 0 !KEYWORDS BrickLink 39367pb02, Brickowl 479013, Brickset 39367
+// 0 !KEYWORDS Colour Combination, Rebrickable 39367pat0002, Set 10273
 // 
 // 0 !HISTORY 2020-12-29 [PTadmin] Official Update 2020-03
+// 0 !HISTORY 2026-12-30 [OrionP] Minor header edits
+// 0 !HISTORY 2026-12-30 [OrionP] Official Update 2026-12
 // 
 // 
 // 1 256 0 0 0 1 0 0 0 1 0 0 0 1 s\39367s01.dat

@@ -3,10 +3,10 @@ use <20460bp01.scad>
 use <20461bp01.scad>
 use <3815b.scad>
 function ldraw_lib__21019bp01() = [
-// 0 Minifig Hips and Legs with Red Lower Leg Pattern
+// 0 Minifig Hips and Legs with Red Lower Leg
 // 0 Name: 21019bp01.dat
 // 0 Author: Magnus Forsberg [MagFors]
-// 0 !LDRAW_ORG Shortcut UPDATE 2023-03
+// 0 !LDRAW_ORG Shortcut UPDATE 2026-12
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 !HELP Move at z=1.25 relative to stud grid
@@ -17,12 +17,16 @@ function ldraw_lib__21019bp01() = [
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS Bricklink 970c00pb0420, Rebrickable 970c05pat22, set 76037
-// 0 !KEYWORDS set 76046, Spiderman, Superman
+// 0 !CATEGORY Minifig
+// 0 !KEYWORDS Bricklink 970c00pb0420, Brickowl 504350, Brickset 21019
+// 0 !KEYWORDS Colour Combination, Rebrickable 970c05pat22, set 76037, set 76046
+// 0 !KEYWORDS Spiderman, Superman
 // 
 // 0 !HISTORY 2019-12-27 [MagFors] Original design
 // 0 !HISTORY 2023-06-05 [MagFors] Adapted to corrected geometry
 // 0 !HISTORY 2023-06-24 [OrionP] Official Update 2023-03
+// 0 !HISTORY 2026-12-30 [OrionP] Minor header edits
+// 0 !HISTORY 2026-12-30 [OrionP] Official Update 2026-12
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 3815b.dat

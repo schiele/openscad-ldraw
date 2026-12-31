@@ -5,19 +5,23 @@ function ldraw_lib__67017p01() = [
 // 0 Figure Cap on Brick  2 x  2 with Flat Bill with Super Mario "M" in Oval Pattern
 // 0 Name: 67017p01.dat
 // 0 Author: Philippe Hurbain [Philo]
-// 0 !LDRAW_ORG Part UPDATE 2023-06
+// 0 !LDRAW_ORG Part UPDATE 2026-12
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS Bricklink 67017pb01, hat, Rebrickable 67017pr0001, Set 71360
-// 0 !KEYWORDS Set 71370
+// 0 !CATEGORY Figure
+// 0 !KEYWORDS Bricklink 67017pb01, Brickowl 744888, Brickset 68891, hat
+// 0 !KEYWORDS Rebrickable 67017pr0001, Set 71360, Set 71370, Set 71415, Set 71439
+// 0 !KEYWORDS Set 72034, Set 72043
 // 
 // 0 !HISTORY 2022-05-25 {LEGO Instructions App} Original part shape
 // 0 !HISTORY 2022-05-25 [Philo] File preparation for LDraw Parts Tracker
 // 0 !HISTORY 2023-11-19 [OrionP] Official Update 2023-06
+// 0 !HISTORY 2026-12-30 [OrionP] Minor header edits
+// 0 !HISTORY 2026-12-30 [OrionP] Official Update 2026-12
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\67017s00.dat

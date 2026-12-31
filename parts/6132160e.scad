@@ -5,7 +5,7 @@ function ldraw_lib__6132160e() = [
 // 0 Sticker  1.2 x  5.5 with Dark Red and Dark Bluish Grey Halves and Peeling Paint
 // 0 Name: 6132160e.dat
 // 0 Author: Evert-Jan Boer [ejboer]
-// 0 !LDRAW_ORG Part UPDATE 2026-11
+// 0 !LDRAW_ORG Part UPDATE 2026-12
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
@@ -13,12 +13,14 @@ function ldraw_lib__6132160e() = [
   [0,"BFC","CCW"],
 // 
 // 0 !CATEGORY Sticker
-// 0 !KEYWORDS Boba Fett, Bricklink 75060stk01a, Brickowl 679167, Episode V
+// 0 !KEYWORDS Boba Fett, Bricklink 75060stk01a, Brickowl 871635, Episode V
 // 0 !KEYWORDS Rebrickable 18741, Set 75060, Slave I, Star Wars
 // 0 !KEYWORDS The Empire Strikes Back, UCS
 // 
 // 0 !HISTORY 2026-11-07 [KnightOfTarenta] Reworked to fit new Base Part
 // 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
+// 0 !HISTORY 2026-12-30 [OrionP] Minor header edits
+// 0 !HISTORY 2026-12-30 [OrionP] Official Update 2026-12
 // 
 // 0 // Stickerback
 // 1 16 0 0 0 -1 0 0 0 1 0 0 0 1 s\stickerback012x055a.dat

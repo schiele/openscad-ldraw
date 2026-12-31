@@ -11,18 +11,21 @@ function ldraw_lib__40574c01() = [
 // 0 Electric Spybotic Brick (Complete)
 // 0 Name: 40574c01.dat
 // 0 Author: Philippe Hurbain [Philo]
-// 0 !LDRAW_ORG Shortcut UPDATE 2013-02
+// 0 !LDRAW_ORG Shortcut UPDATE 2026-12
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS BrickLink 4232c01, G60, Gigamesh, Programmable, Rebrickable 4232
-// 0 !KEYWORDS Robot, Robotics, S45, S70, Shadowstrike, Snaptrax, Spybot, T55
-// 0 !KEYWORDS Technojaw
+// 0 !CATEGORY Electric
+// 0 !KEYWORDS BrickLink 4232c01, Brickowl 871767, Brickset 40573, G60, Gigamesh
+// 0 !KEYWORDS Programmable, Rebrickable 4232, Robot, Robotics, S45, S70
+// 0 !KEYWORDS Shadowstrike, Snaptrax, Spybot, T55, Technojaw
 // 
 // 0 !HISTORY 2013-12-23 [PTadmin] Official Update 2013-02
+// 0 !HISTORY 2026-12-30 [OrionP] Minor header edits
+// 0 !HISTORY 2026-12-30 [OrionP] Official Update 2026-12
 // 
 // 
 // 0 // Top Silver

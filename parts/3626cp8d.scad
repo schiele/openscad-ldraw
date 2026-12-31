@@ -6,19 +6,23 @@ function ldraw_lib__3626cp8d() = [
 // 0 Minifig Head Female with Black Eyebrows, Eyelashes, Freckles, Pink Lips, Lopsided Smile / Determined 2-Sided Pattern
 // 0 Name: 3626cp8d.dat
 // 0 Author: Christophe Mitillo [Christophe_Mitillo]
-// 0 !LDRAW_ORG Part UPDATE 2023-06
+// 0 !LDRAW_ORG Part UPDATE 2026-12
 // 0 !LICENSE Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS BrickLink 3626pb1043, Lego Movie, Rebrickable 3626cpr1297, Set 70803
-// 0 !KEYWORDS Set 70810, Set 70816, Wyldstyle
+// 0 !CATEGORY Minifig
+// 0 !KEYWORDS BrickLink 3626pb1043, Brickowl 481848, Brickset 15895, Lego Movie
+// 0 !KEYWORDS Rebrickable 3626cpr1297, set 30281, set 70801, Set 70803, set 70808
+// 0 !KEYWORDS Set 70810, Set 70816, set 71004, Set TLMPS, Wyldstyle
 // 
 // 0 !HISTORY 2015-12-30 [PTadmin] Official Update 2015-02
 // 0 !HISTORY 2023-11-07 [MagFors] Update description, added keywords
 // 0 !HISTORY 2023-11-19 [OrionP] Official Update 2023-06
+// 0 !HISTORY 2026-12-30 [OrionP] Minor header edits
+// 0 !HISTORY 2026-12-30 [OrionP] Official Update 2026-12
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\3626cs02.dat
   [1,16,0,0,0,1,0,0,0,1,0,0,0,1, ldraw_lib__s__3626cs02()],

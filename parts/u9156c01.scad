@@ -5,19 +5,23 @@ function ldraw_lib__u9156c01() = [
 // 0 Electric Sound Brick  2 x  4 x  2 with Grey Button
 // 0 Name: u9156c01.dat
 // 0 Author: Philippe Hurbain [Philo]
-// 0 !LDRAW_ORG Shortcut UPDATE 2016-01
+// 0 !LDRAW_ORG Shortcut UPDATE 2026-12
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS BrickLink 55206c01, Rebrickable 55206c01
+// 0 !CATEGORY Electric
+// 0 !KEYWORDS BrickLink 55206c01, Brickowl 211981, Brickset 54870
+// 0 !KEYWORDS Rebrickable 55206c01
 // 
 // 0 !HISTORY 2012-01-06 [Steffen] replaced color 383 by 494
 // 0 !HISTORY 2012-03-30 [PTadmin] Official Update 2012-01
 // 0 !HISTORY 2016-09-13 [Philo] Refactored to ease LDD conversion
 // 0 !HISTORY 2016-12-31 [PTadmin] Official Update 2016-01
+// 0 !HISTORY 2026-12-30 [OrionP] Minor header edits
+// 0 !HISTORY 2026-12-30 [OrionP] Official Update 2026-12
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 55205c01.dat

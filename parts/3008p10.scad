@@ -4,19 +4,23 @@ function ldraw_lib__3008p10() = [
 // 0 Brick  1 x  8 with Red "SNACK BAR" Pattern
 // 0 Name: 3008p10.dat
 // 0 Author: Steffen [Steffen]
-// 0 !LDRAW_ORG Part UPDATE 2019-01
+// 0 !LDRAW_ORG Part UPDATE 2026-12
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS BrickLink 3008pb013b, Rebrickable 3008pr0025, set 675
+// 0 !CATEGORY Brick
+// 0 !KEYWORDS BrickLink 3008pb013b, Brickowl 953765, Rebrickable 3008pr0025
+// 0 !KEYWORDS set 675
 // 
 // 0 !CMDLINE -c15
 // 
 // 0 !HISTORY 2019-05-28 [Darats] Pattern Rework
 // 0 !HISTORY 2019-06-28 [PTadmin] Official Update 2019-01
+// 0 !HISTORY 2026-12-30 [OrionP] Minor header edits
+// 0 !HISTORY 2026-12-30 [OrionP] Official Update 2026-12
 // 
 // 
 // 0 // Font: "Caslon Black EF"

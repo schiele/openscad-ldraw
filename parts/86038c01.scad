@@ -5,7 +5,7 @@ function ldraw_lib__86038c01() = [
 // 0 Minifig Cape Cloth with Holes and Tattered Edges (Formed)
 // 0 Name: 86038c01.dat
 // 0 Author: Philippe Hurbain [Philo]
-// 0 !LDRAW_ORG Part UPDATE 2019-01
+// 0 !LDRAW_ORG Part UPDATE 2026-12
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
@@ -13,12 +13,14 @@ function ldraw_lib__86038c01() = [
   [0,"BFC","CCW"],
 // 
 // 0 !CATEGORY Minifig Neckwear
-// 0 !KEYWORDS BrickLink 86038, Cloak, Drape, Neckwear, Poncho, Rebrickable 86038
-// 0 !KEYWORDS Shawl
+// 0 !KEYWORDS BrickLink 86038, Brickowl 701704, Brickset 17824, Cloak, Drape
+// 0 !KEYWORDS Neckwear, Poncho, Rebrickable 86038, Shawl
 // 
 // 0 !HISTORY 2014-12-23 [PTadmin] Official Update 2014-02
 // 0 !HISTORY 2019-01-26 [cwdee] Update category
 // 0 !HISTORY 2019-06-28 [PTadmin] Official Update 2019-01
+// 0 !HISTORY 2026-12-30 [OrionP] Minor header edits
+// 0 !HISTORY 2026-12-30 [OrionP] Official Update 2026-12
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\50231s01.dat

@@ -7,19 +7,24 @@ function ldraw_lib__92198p01() = [
 // 0 Figure Friends Female Head with Light Blue Eyes, Pink Lips and Open Mouth Pattern
 // 0 Name: 92198p01.dat
 // 0 Author: Philippe Hurbain [Philo]
-// 0 !LDRAW_ORG Part UPDATE 2014-02
+// 0 !LDRAW_ORG Part UPDATE 2026-12
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS BrickLink 93212, Cinderella, Katharina, Liza, Merida
-// 0 !KEYWORDS Rebrickable 92198pr0002, set 10726, Sophie, Stephanie
+// 0 !CATEGORY Figure
+// 0 !KEYWORDS BrickLink 93212, Brickowl 32218, Brickset 11812, Cinderella
+// 0 !KEYWORDS Katharina, Liza, Merida, Rebrickable 92198pr0002, set 30105
+// 0 !KEYWORDS Set 3063, Set 3183, Set 3185, Set 3188, Set 3189, set 3930, Set 3935
+// 0 !KEYWORDS Set 41005, set 5000245, Sophie, Stephanie
 // 
 // 0 !HISTORY 2012-08-09 [PTadmin] Official Update 2012-02
 // 0 !HISTORY 2014-07-08 [Philo] Subparted for other patterns
 // 0 !HISTORY 2014-12-23 [PTadmin] Official Update 2014-02
+// 0 !HISTORY 2026-12-30 [OrionP] Minor header edits
+// 0 !HISTORY 2026-12-30 [OrionP] Official Update 2026-12
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\92198s01.dat

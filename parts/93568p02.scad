@@ -4,10 +4,10 @@ use <s/93568s01.scad>
 use <s/93568s02.scad>
 use <../p/stud4.scad>
 function ldraw_lib__93568p02() = [
-// 0 Minifig Food Pie with Yellow Cream Filling Pattern
+// 0 Minifig Food Pie with Yellow Cream Filling
 // 0 Name: 93568p02.dat
 // 0 Author: Willy Tschager [Holly-Wood]
-// 0 !LDRAW_ORG Part UPDATE 2018-02
+// 0 !LDRAW_ORG Part UPDATE 2026-12
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
@@ -15,12 +15,15 @@ function ldraw_lib__93568p02() = [
   [0,"BFC","CCW"],
 // 
 // 0 !CATEGORY Minifig Accessory
-// 0 !KEYWORDS BrickLink 93568pb002, cake, candy, Cookie, dessert, last course
-// 0 !KEYWORDS pastry, Rebrickable 93568pat0002, set 10332, sweet, tart
+// 0 !KEYWORDS Bricklink 93568pb02, Brickowl 4034, Brickset 16987, cake, candy
+// 0 !KEYWORDS Colour Combination, Cookie, dessert, last course, pastry
+// 0 !KEYWORDS Rebrickable 93568pat0002, set 10332, sweet, tart
 // 
 // 0 !HISTORY 2013-08-14 {LEGO Digital Designer} Original part shape
 // 0 !HISTORY 2013-08-14 [Holly-Wood] File preparation for LDraw Parts Tracker
 // 0 !HISTORY 2018-12-08 [PTadmin] Official Update 2018-02
+// 0 !HISTORY 2026-12-30 [OrionP] Minor header edits
+// 0 !HISTORY 2026-12-30 [OrionP] Official Update 2026-12
 // 
 // 
 // 0 // Cream filling

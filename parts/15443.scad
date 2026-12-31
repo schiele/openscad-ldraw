@@ -9,7 +9,7 @@ function ldraw_lib__15443() = [
 // 0 Minifig Hair with  2 Locks on Left Side
 // 0 Name: 15443.dat
 // 0 Author: Magnus Forsberg [MagFors]
-// 0 !LDRAW_ORG Part UPDATE 2014-02
+// 0 !LDRAW_ORG Part UPDATE 2026-12
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
@@ -17,11 +17,13 @@ function ldraw_lib__15443() = [
   [0,"BFC","CCW"],
 // 
 // 0 !CATEGORY Minifig Headwear
-// 0 !KEYWORDS Emmet, The LEGO Movie
+// 0 !KEYWORDS Brickowl 938360, Emmet, The LEGO Movie
 // 
 // 0 !HISTORY 2014-06-04 {LEGO Digital Designer} Original part shape
 // 0 !HISTORY 2014-06-04 [MagFors] File preparation for LDraw Parts Tracker
 // 0 !HISTORY 2014-12-23 [PTadmin] Official Update 2014-02
+// 0 !HISTORY 2026-12-30 [OrionP] Minor header edits
+// 0 !HISTORY 2026-12-30 [OrionP] Official Update 2026-12
 // 
 // 
 // 1 16 0 -4 0 1 0 0 0 -1 0 0 0 1 stud16.dat

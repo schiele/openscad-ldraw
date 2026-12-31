@@ -2,10 +2,10 @@ use <../lib.scad>
 use <s/100907s01.scad>
 use <s/100907s02.scad>
 function ldraw_lib__100907p01() = [
-// 0 Minifig Hair Female Curled Fringe and Bun, Hole on Top with Molded Bright Light Blue Band and Earrings Pattern
+// 0 Minifig Hair Female Curled Fringe and Bun, Hole on Top with Molded Bright Light Blue Band and Earrings
 // 0 Name: 100907p01.dat
 // 0 Author: Lisa Winter [LisaWinter]
-// 0 !LDRAW_ORG Part UPDATE 2025-11
+// 0 !LDRAW_ORG Part UPDATE 2026-12
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 !HELP Hair Decoration
@@ -16,14 +16,15 @@ function ldraw_lib__100907p01() = [
   [0,"BFC","CCW"],
 // 
 // 0 !CATEGORY Minifig Headwear
-// 
 // 0 !KEYWORDS Bricklink 100907pb01, Brickowl 200975, Brickset 106156, Cinderella
-// 0 !KEYWORDS Disney Princess, Rebrickable 100907pat0001, Set 30695, Set 43222
-// 0 !KEYWORDS Set 43246, Set 43266, Set 43275
+// 0 !KEYWORDS Colour Combination, Disney Princess, Rebrickable 100907pat0001
+// 0 !KEYWORDS Set 30695, Set 43222, Set 43246, Set 43266, Set 43275
 // 
 // 0 !HISTORY 2025-01-28 {LEGO Instructions App} Original part shape
 // 0 !HISTORY 2025-04-03 [LisaWinter] File preparation for LDraw Parts Tracker
 // 0 !HISTORY 2025-11-30 [OrionP] Official Update 2025-11
+// 0 !HISTORY 2026-12-30 [OrionP] Minor header edits
+// 0 !HISTORY 2026-12-30 [OrionP] Official Update 2026-12
 // 
 // 0 // Hair
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\100907s01.dat

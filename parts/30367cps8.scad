@@ -12,18 +12,23 @@ function ldraw_lib__30367cps8() = [
 // 0 Cylinder  2 x  2 with Dome Top with Lavender Dots, Dark Blue R2-D2 Pattern
 // 0 Name: 30367cps8.dat
 // 0 Author: Franklin W. Cain [fwcain]
-// 0 !LDRAW_ORG Part UPDATE 2024-04
+// 0 !LDRAW_ORG Part UPDATE 2026-12
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
+// 0 !CATEGORY Cylinder
 // 0 !KEYWORDS Artoo, Artoo-Detoo, astromech, blue droid, BrickLink 553pb017b
-// 0 !KEYWORDS droid, minifig, R2, Rebrickable 30367cpr1000, Set 75136, set 75159
-// 0 !KEYWORDS Set 75168, set 75214, Star Wars
+// 0 !KEYWORDS Brickowl 429769, droid, minifig, R2, Rebrickable 30367cpr1000
+// 0 !KEYWORDS Set 75038, set 75059, set 75092, set 75096, Set 75097, Set 75136
+// 0 !KEYWORDS set 75159, Set 9780545917278, Set FANEXPO2015, Set SDCC2015
+// 0 !KEYWORDS Star Wars
 // 
 // 0 !HISTORY 2024-05-28 [OrionP] Official Update 2024-04
+// 0 !HISTORY 2026-12-30 [OrionP] Minor header edits
+// 0 !HISTORY 2026-12-30 [OrionP] Official Update 2026-12
 // 
 // 1 272 0 0 0 1 0 0 0 1 0 0 0 1 s\30367ps0s01.dat
   [1,272,0,0,0,1,0,0,0,1,0,0,0,1, ldraw_lib__s__30367ps0s01()],

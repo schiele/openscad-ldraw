@@ -5,16 +5,22 @@ function ldraw_lib__98138p86() = [
 // 0 Tile  1 x  1 Round with Acorn Pattern
 // 0 Name: 98138p86.dat
 // 0 Author: Gerald Lasser [GeraldLasser]
-// 0 !LDRAW_ORG Part UPDATE 2017-01
+// 0 !LDRAW_ORG Part UPDATE 2026-12
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS 98138pb070, BrickLink 98138pb070, Rebrickable 98138pr0074, Set 41182
+// 0 !CATEGORY Tile
+// 0 !KEYWORDS 98138pb070, BrickLink 98138pb070, Brickowl 662435, Brickset 31838
+// 0 !KEYWORDS Rebrickable 98138pr0074, set 21338, Set 41182, Set 41731
+// 0 !KEYWORDS Set 5007945, set 60317, Set 60326, Set 60366, Set 60390, Set 77092
+// 0 !KEYWORDS Set EG00113
 // 
 // 0 !HISTORY 2017-12-30 [PTadmin] Official Update 2017-01
+// 0 !HISTORY 2026-12-30 [OrionP] Minor header edits
+// 0 !HISTORY 2026-12-30 [OrionP] Official Update 2026-12
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\98138s01.dat

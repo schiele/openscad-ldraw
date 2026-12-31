@@ -12,16 +12,20 @@ function ldraw_lib__u9119p01() = [
 // 0 Plant Flat Horse Chestnut Tree with Hollow Base and Brown Trunk Pattern
 // 0 Name: u9119p01.dat
 // 0 Author: Philippe Hurbain [Philo]
-// 0 !LDRAW_ORG Part UPDATE 2013-02
+// 0 !LDRAW_ORG Part UPDATE 2026-12
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS BrickLink FTFruit, Rebrickable upn0381, Set 230
+// 0 !CATEGORY Plant
+// 0 !KEYWORDS BrickLink FTFruit, Brickowl 609982, Rebrickable upn0381, Set 230-2
+// 0 !KEYWORDS Set 346-2, Set 430-2, Set 490-2, set 810-2, Set 990-2
 // 
 // 0 !HISTORY 2013-12-23 [PTadmin] Official Update 2013-02
+// 0 !HISTORY 2026-12-30 [OrionP] Minor header edits
+// 0 !HISTORY 2026-12-30 [OrionP] Official Update 2026-12
 // 
 // 
 // 0 // Scanned from real part using David 3D laser scanner

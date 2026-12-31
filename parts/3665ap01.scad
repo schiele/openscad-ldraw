@@ -4,20 +4,25 @@ function ldraw_lib__3665ap01() = [
 // 0 Slope Brick 45  2 x  1 Inverted without Inner Stopper Ring with  2 Black Rectangles Pattern
 // 0 Name: 3665ap01.dat
 // 0 Author: Michael Heidemann [mikeheide]
-// 0 !LDRAW_ORG Part UPDATE 2018-02
+// 0 !LDRAW_ORG Part UPDATE 2026-12
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS boat, BrickLink 3665pb001, ferry, Rebrickable 3665pr0001, Set 1655
-// 0 !KEYWORDS Viking Line, windows
+// 0 !CATEGORY Slope
+// 0 !KEYWORDS boat, BrickLink 3665pb001, Brickowl 669155, ferry
+// 0 !KEYWORDS Rebrickable 3665pr0001, Set 1655, Set 1923, Viking Line, windows
+// 
+// 0 !PREVIEW 16 0 0 0 -1 0 0 0 -1 0 0 0 1
 // 
 // 0 !HISTORY 2010-07-05 [PTadmin] Official Update 2010-02
 // 0 !HISTORY 2016-01-11 [PTadmin] Renamed from 3665p01
 // 0 !HISTORY 2016-01-14 [MMR1988] Removed t-juntions, deleted trailing zeros
 // 0 !HISTORY 2018-12-08 [PTadmin] Official Update 2018-02
+// 0 !HISTORY 2026-12-30 [OrionP] Minor header edits
+// 0 !HISTORY 2026-12-30 [OrionP] Official Update 2026-12
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\3665as01.dat

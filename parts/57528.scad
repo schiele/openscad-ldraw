@@ -2,24 +2,28 @@ use <../lib.scad>
 use <../p/2-4cylo.scad>
 use <../p/4-4ring2.scad>
 use <../p/axl3hole.scad>
-use <../p/axle.scad>
 use <../p/axleconnect.scad>
+use <../p/axleend20.scad>
 use <../p/beamhole.scad>
 use <../p/rect2p.scad>
 use <s/57528s01.scad>
 function ldraw_lib__57528() = [
-// 0 Technic Bionicle Weapon Pincer  8 x  7
+// 0 Constraction Weapon Pincer  8 x  7
 // 0 Name: 57528.dat
 // 0 Author: Santeri Piippo [arezey]
-// 0 !LDRAW_ORG Part UPDATE 2018-02
+// 0 !LDRAW_ORG Part UPDATE 2026-12
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !HISTORY 2018-12-08 [PTadmin] Official Update 2018-02
+// 0 !CATEGORY Constraction Accessory
+// 0 !KEYWORDS bionicle, Blade, Brickowl 450970, Claw, Technic
 // 
+// 0 !HISTORY 2018-12-08 [PTadmin] Official Update 2018-02
+// 0 !HISTORY 2025-12-14 [MagFors] Shaped axleend
+// 0 !HISTORY 2026-12-30 [OrionP] Official Update 2026-12
 // 
 // 1 16 0 0 -20 0 -1 0 1 0 0 0 0 1 beamhole.dat
   [1,16,0,0,-20,0,-1,0,1,0,0,0,0,1, ldraw_lib__beamhole()],
@@ -33,8 +37,8 @@ function ldraw_lib__57528() = [
   [1,16,0,0,0,0,-1,0,-1,0,0,0,0,-1, ldraw_lib__axleconnect()],
 // 1 16 0 0 0 0 1 0 1 0 0 0 0 -1 axleconnect.dat
   [1,16,0,0,0,0,1,0,1,0,0,0,0,-1, ldraw_lib__axleconnect()],
-// 1 16 0 0 10 1 0 0 0 0 -1 0 20 0 axle.dat
-  [1,16,0,0,10,1,0,0,0,0,-1,0,20,0, ldraw_lib__axle()],
+// 1 16 0 0 10 1 0 0 0 0 1 0 -1 0 axleend20.dat
+  [1,16,0,0,10,1,0,0,0,0,1,0,-1,0, ldraw_lib__axleend20()],
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\57528s01.dat
   [1,16,0,0,0,1,0,0,0,1,0,0,0,1, ldraw_lib__s__57528s01()],
 // 1 16 0 0 0 -1 0 0 0 1 0 0 0 1 s\57528s01.dat

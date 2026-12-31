@@ -4,10 +4,10 @@ use <s/93552s01.scad>
 use <s/93552s02.scad>
 use <s/93552s03.scad>
 function ldraw_lib__93552p05() = [
-// 0 Minifig Paint Brush with Full Orange Tip Pattern
+// 0 Minifig Paint Brush with Full Orange Tip
 // 0 Name: 93552p05.dat
 // 0 Author: Vincent Messenet [Cheenzo]
-// 0 !LDRAW_ORG Part UPDATE 2024-04
+// 0 !LDRAW_ORG Part UPDATE 2026-12
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
@@ -15,9 +15,12 @@ function ldraw_lib__93552p05() = [
   [0,"BFC","CCW"],
 // 
 // 0 !CATEGORY Minifig Accessory
-// 0 !KEYWORDS BrickLink 93552pb05, Rebrickable 93552pat0001, Set 30583, Set 71741
+// 0 !KEYWORDS BrickLink 93552pb05, Brickowl 733230, Brickset 65695
+// 0 !KEYWORDS Colour Combination, Rebrickable 93552pat0001, Set 30583, Set 71741
 // 
 // 0 !HISTORY 2024-05-28 [OrionP] Official Update 2024-04
+// 0 !HISTORY 2026-12-30 [OrionP] Minor header edits
+// 0 !HISTORY 2026-12-30 [OrionP] Official Update 2026-12
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\93552s01.dat

@@ -5,22 +5,26 @@ use <../p/stud2.scad>
 use <../p/stud3.scad>
 use <../p/stud4.scad>
 function ldraw_lib__6082p01() = [
-// 0 Panel  4 x 10 x  6 Rock Rectangular with Blended Dark Green Base Pattern
+// 0 Panel  4 x 10 x  6 Rock Rectangular with Blended Dark Green Base
 // 0 Name: 6082p01.dat
 // 0 Author: Alex Taylor [anathema]
-// 0 !LDRAW_ORG Part UPDATE 2022-04
+// 0 !LDRAW_ORG Part UPDATE 2026-12
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS Bricklink 6082pb01, Rebrickable 6082pat0001, Set 7036, Set 7094
+// 0 !CATEGORY Panel
+// 0 !KEYWORDS Bricklink 6082pb01, Brickowl 955194, Brickset 60052
+// 0 !KEYWORDS Colour Combination, Rebrickable 6082pat0001, Set 7036, Set 7094
 // 0 !KEYWORDS Set 7623
 // 
 // 0 !HISTORY 2011-12-29 [PTadmin] Official Update 2011-02
 // 0 !HISTORY 2022-06-22 [Philo] Updated description, added keywords
 // 0 !HISTORY 2022-07-18 [PTadmin] Official Update 2022-04
+// 0 !HISTORY 2026-12-30 [OrionP] Minor header edits
+// 0 !HISTORY 2026-12-30 [OrionP] Official Update 2026-12
 // 
 // 
 // 1 16 90 124 -20 1 0 0 0 -4 0 0 0 1 stud3.dat

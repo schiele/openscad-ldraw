@@ -6,14 +6,16 @@ function ldraw_lib__3010p0d() = [
 // 0 Brick  1 x  4 with Town Car Grille Chrome Silver Pattern
 // 0 Name: 3010p0d.dat
 // 0 Author: Tore Eriksson [Tore_Eriksson]
-// 0 !LDRAW_ORG Part UPDATE 2019-01
+// 0 !LDRAW_ORG Part UPDATE 2026-12
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS BrickLink 3010pb035s, Rebrickable 3010apr0008, Set 1620
+// 0 !CATEGORY Brick
+// 0 !KEYWORDS BrickLink 3010pb035s, Brickowl 118290, Rebrickable 3010apr0008
+// 0 !KEYWORDS Set 149, Set 1620-2, Set 643, Set 646-2, Set 651, Set 656, set 664
 // 
 // 0 !HISTORY 2002-02-18 [PTadmin] Official Update 2002-01
 // 0 !HISTORY 2002-08-12 [cwdee] Improved pattern and relegated to subpart
@@ -23,6 +25,8 @@ function ldraw_lib__3010p0d() = [
 // 0 !HISTORY 2010-07-05 [PTadmin] Official Update 2010-02
 // 0 !HISTORY 2019-02-17 [PTadmin] Renamed from 3010p20c
 // 0 !HISTORY 2019-06-28 [PTadmin] Official Update 2019-01
+// 0 !HISTORY 2026-12-30 [OrionP] Minor header edits
+// 0 !HISTORY 2026-12-30 [OrionP] Official Update 2026-12
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\3010s01.dat

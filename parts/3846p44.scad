@@ -7,7 +7,7 @@ function ldraw_lib__3846p44() = [
 // 0 Minifig Shield Triangular with Wolfpack Pattern
 // 0 Name: 3846p44.dat
 // 0 Author: Chris Dee [cwdee]
-// 0 !LDRAW_ORG Part UPDATE 2013-01
+// 0 !LDRAW_ORG Part UPDATE 2026-12
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
@@ -15,13 +15,16 @@ function ldraw_lib__3846p44() = [
   [0,"BFC","CCW"],
 // 
 // 0 !CATEGORY Minifig Accessory
-// 0 !KEYWORDS Rebrickable 3846pr0018, Set 1596
+// 0 !KEYWORDS Brickowl 818613, Rebrickable 3846pr0018, Set 1596, Set 5059
+// 0 !KEYWORDS Set 5135-2, Set 5138, Set 6038, Set 6075, Set 6105
 // 
 // 0 !HISTORY 2000-09-30 [PTadmin] Official Update 2000-02
 // 0 !HISTORY 2007-06-30 [PTadmin] Header formatted for Contributor Agreement
 // 0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
 // 0 !HISTORY 2012-11-29 [MagFors] BFC'd, removed t-junctions, corrected colour
 // 0 !HISTORY 2013-07-21 [PTadmin] Official Update 2013-01
+// 0 !HISTORY 2026-12-30 [OrionP] Minor header edits
+// 0 !HISTORY 2026-12-30 [OrionP] Official Update 2026-12
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\3846s01.dat

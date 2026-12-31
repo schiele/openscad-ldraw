@@ -6,17 +6,20 @@ function ldraw_lib__66855p05() = [
 // 0 Plate  2 x  2 with Truncated Cube Extension with Medium Lilac Circle on 4 Sides Pattern
 // 0 Name: 66855p05.dat
 // 0 Author: Vincent Messenet [Cheenzo]
-// 0 !LDRAW_ORG Part UPDATE 2024-05
+// 0 !LDRAW_ORG Part UPDATE 2026-12
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS Bricklink 66855pb06, Mushroom, Rebrickable 66855pr0005, Set 71410
-// 0 !KEYWORDS Super Mario
+// 0 !CATEGORY Plate
+// 0 !KEYWORDS Bricklink 66855pb05, Brickowl 990877, Brickset 94664, Mushroom
+// 0 !KEYWORDS Rebrickable 66855pr0009, Set 71410, Set 71423, Super Mario
 // 
 // 0 !HISTORY 2024-06-30 [OrionP] Official Update 2024-05
+// 0 !HISTORY 2026-12-30 [OrionP] Minor header edits
+// 0 !HISTORY 2026-12-30 [OrionP] Official Update 2026-12
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\66855s01.dat

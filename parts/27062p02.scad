@@ -3,21 +3,25 @@ use <../p/empty.scad>
 use <s/27062s01.scad>
 use <s/27062s02.scad>
 function ldraw_lib__27062p02() = [
-// 0 Animal Bird Parrot with Wide Beak and Tail with Marbled Red Pattern
+// 0 Animal Bird Parrot with Wide Beak and Tail with Marbled Red
 // 0 Name: 27062p02.dat
 // 0 Author: Philippe Hurbain [Philo]
-// 0 !LDRAW_ORG Part UPDATE 2020-01
+// 0 !LDRAW_ORG Part UPDATE 2026-12
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS BrickLink 27063pb02, Rebrickable 27062pat0001, set 10405
+// 0 !CATEGORY Animal
+// 0 !KEYWORDS BrickLink 27063pb02, Brickowl 384554, Brickset 27062
+// 0 !KEYWORDS Colour Combination, Rebrickable 27062pat0001, set 10405
 // 
 // 0 !HISTORY 2018-01-28 {LEGO Digital Designer} Original part shape
 // 0 !HISTORY 2019-02-19 [Philo] File preparation for LDraw Parts Tracker
 // 0 !HISTORY 2020-06-28 [PTadmin] Official Update 2020-01
+// 0 !HISTORY 2026-12-30 [OrionP] Minor header edits
+// 0 !HISTORY 2026-12-30 [OrionP] Official Update 2026-12
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 empty.dat

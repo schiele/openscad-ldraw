@@ -8,16 +8,20 @@ function ldraw_lib__27328p02() = [
 // 0 Hose Flexible 10L with Lime Core
 // 0 Name: 27328p02.dat
 // 0 Author: Philippe Hurbain [Philo]
-// 0 !LDRAW_ORG Part UPDATE 2024-04
+// 0 !LDRAW_ORG Part UPDATE 2026-12
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS BrickLink 27328pb02, Rebrickable 27328pat0002, Set 70914
+// 0 !CATEGORY Hose
+// 0 !KEYWORDS BrickLink 27328pb02, Brickowl 643370, Brickset 27328
+// 0 !KEYWORDS Colour Combination, Rebrickable 27328pat0002, Set 70914
 // 
 // 0 !HISTORY 2024-05-28 [OrionP] Official Update 2024-04
+// 0 !HISTORY 2026-12-30 [OrionP] Minor header edits
+// 0 !HISTORY 2026-12-30 [OrionP] Official Update 2026-12
 // 
 // 
 // 1 16 0 0 0 0 -1 0 1 0 0 0 0 1 27328k01.dat

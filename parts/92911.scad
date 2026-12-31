@@ -16,16 +16,19 @@ function ldraw_lib__92911() = [
 // 0 Technic Ball Joint  2.25 Diameter Socket
 // 0 Name: 92911.dat
 // 0 Author: Philippe Hurbain [Philo]
-// 0 !LDRAW_ORG Part UPDATE 2013-01
+// 0 !LDRAW_ORG Part UPDATE 2026-12
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS set 8110, Torque Tube, Unimog
+// 0 !CATEGORY Technic
+// 0 !KEYWORDS Brickowl 294816, set 8110, Torque Tube, Unimog
 // 
 // 0 !HISTORY 2013-07-21 [PTadmin] Official Update 2013-01
+// 0 !HISTORY 2026-12-30 [OrionP] Minor header edits
+// 0 !HISTORY 2026-12-30 [OrionP] Official Update 2026-12
 // 
 // 
 // 1 16 10 -10 40 0 0 1 0 1 0 -1 0 0 npeghol8.dat

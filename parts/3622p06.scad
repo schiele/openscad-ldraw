@@ -4,16 +4,20 @@ function ldraw_lib__3622p06() = [
 // 0 Brick  1 x  3 with Dog Face Wide Dark Orange Eyes, Medium Nougat Muzzle, Open Mouth Crooked Smile with 1 Tooth Pattern
 // 0 Name: 3622p06.dat
 // 0 Author: Chris Dee [cwdee]
-// 0 !LDRAW_ORG Part UPDATE 2023-03
+// 0 !LDRAW_ORG Part UPDATE 2026-12
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS BrickLink 3622pb091, Rebrickable 3622pr0017, Set 41452, Unikitty
+// 0 !CATEGORY Brick
+// 0 !KEYWORDS BrickLink 3622pb091, Brickowl 416031, Brickset 38268
+// 0 !KEYWORDS Rebrickable 3622pr0017, Set 41452, Set 41453, Set 41456, Unikitty
 // 
 // 0 !HISTORY 2023-06-24 [OrionP] Official Update 2023-03
+// 0 !HISTORY 2026-12-30 [OrionP] Minor header edits
+// 0 !HISTORY 2026-12-30 [OrionP] Official Update 2026-12
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\3622s01.dat

@@ -37,14 +37,15 @@ function ldraw_lib__92910() = [
 // 0 Technic Ball Joint  2.25 Diameter with C-Shape Frame
 // 0 Name: 92910.dat
 // 0 Author: Philippe Hurbain [Philo]
-// 0 !LDRAW_ORG Part UPDATE 2025-07
+// 0 !LDRAW_ORG Part UPDATE 2026-12
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS set 8110, Torque Tube, Unimog
+// 0 !CATEGORY Technic
+// 0 !KEYWORDS Brickowl 403426, set 8110, Torque Tube, Unimog
 // 
 // 0 !HISTORY 2012-12-28 [PTadmin] Official Update 2012-03
 // 0 !HISTORY 2022-09-08 [SwampKryakwa] Tweaked to fit the changed npeghol10
@@ -53,6 +54,8 @@ function ldraw_lib__92910() = [
 // 0 !HISTORY 2024-03-24 [OrionP] Official Update 2024-02
 // 0 !HISTORY 2025-07-27 [OrionP] Minor header edits
 // 0 !HISTORY 2025-07-27 [OrionP] Official Update 2025-07
+// 0 !HISTORY 2026-12-30 [OrionP] Minor header edits
+// 0 !HISTORY 2026-12-30 [OrionP] Official Update 2026-12
 // 
 // 0 // Beam left side
 // 1 16 -10 0 -40 0 0 -1 0 1 0 -1 0 0 npeghol9.dat

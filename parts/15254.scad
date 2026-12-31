@@ -10,17 +10,22 @@ function ldraw_lib__15254() = [
 // 0 Arch  1 x  6 x  2 with Thin Top
 // 0 Name: 15254.dat
 // 0 Author: Michael Heidemann [mikeheide]
-// 0 !LDRAW_ORG Part UPDATE 2025-09
+// 0 !LDRAW_ORG Part UPDATE 2026-12
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
+// 0 !CATEGORY Arch
+// 0 !KEYWORDS Brickowl 202653
+// 
 // 0 !HISTORY 2015-11-26 [Philo] Made it a part instead of alias
 // 0 !HISTORY 2015-12-30 [PTadmin] Official Update 2015-02
 // 0 !HISTORY 2025-09-27 [OrionP] Changed winding to CCW
 // 0 !HISTORY 2025-09-29 [OrionP] Official Update 2025-09
+// 0 !HISTORY 2026-12-30 [OrionP] Minor header edits
+// 0 !HISTORY 2026-12-30 [OrionP] Official Update 2026-12
 // 
 // 4 16 60 48 10 56 48 6 44 48 6 40 48 10
   [4,16,60,48,10,56,48,6,44,48,6,40,48,10],

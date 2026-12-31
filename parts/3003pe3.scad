@@ -5,16 +5,22 @@ function ldraw_lib__3003pe3() = [
 // 0 Brick  2 x  2 with Eye with Highlight Pattern on Both Sides
 // 0 Name: 3003pe3.dat
 // 0 Author: Owen Burgoyne [C3POwen]
-// 0 !LDRAW_ORG Part UPDATE 2016-01
+// 0 !LDRAW_ORG Part UPDATE 2026-12
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS BrickLink 3003pb026, Rebrickable 3003pr0001, Set 2000400
+// 0 !CATEGORY Brick
+// 0 !KEYWORDS BrickLink 3003pb026, Brickowl 463075, Brickset 88397
+// 0 !KEYWORDS Rebrickable 3003pr0001, Set 2000400, Set 2000402, Set 2000404
+// 0 !KEYWORDS Set 2000410, Set 3357, Set 5508, Set 5899, Set 9331, Set 9691
+// 0 !KEYWORDS Set 991464
 // 
 // 0 !HISTORY 2016-12-31 [PTadmin] Official Update 2016-01
+// 0 !HISTORY 2026-12-30 [OrionP] Minor header edits
+// 0 !HISTORY 2026-12-30 [OrionP] Official Update 2026-12
 // 
 // 
 // 3 16 20 24 20 -20 24 20 6.2 20.7 20

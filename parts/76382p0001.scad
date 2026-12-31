@@ -7,17 +7,20 @@ function ldraw_lib__76382p0001() = [
 // 0 Minifig Torso with Arms and Light Nougat Hands with Jacket with Dark Bluish Grey Pinstripes and Vest, White Shirt and Dark Orange Tie Pattern
 // 0 Name: 76382p0001.dat
 // 0 Author: Philippe Hurbain [Philo]
-// 0 !LDRAW_ORG Shortcut UPDATE 2025-04
+// 0 !LDRAW_ORG Shortcut UPDATE 2026-12
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS Bricklink 973pb4899c01, Rebrickable 973c14h02pr6204, Set 76252
-// 0 !KEYWORDS Set 76403
+// 0 !CATEGORY Minifig
+// 0 !KEYWORDS Bricklink 973pb4899c01, Brickowl 155016, Brickset 76382
+// 0 !KEYWORDS Rebrickable 973c14h02pr6204, Set 76252, Set 76403
 // 
 // 0 !HISTORY 2025-04-27 [OrionP] Official Update 2025-04
+// 0 !HISTORY 2026-12-30 [OrionP] Minor header edits
+// 0 !HISTORY 2026-12-30 [OrionP] Official Update 2026-12
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 973pcc.dat
   [1,16,0,0,0,1,0,0,0,1,0,0,0,1, ldraw_lib__973pcc()],

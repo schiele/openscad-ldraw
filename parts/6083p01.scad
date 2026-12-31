@@ -12,21 +12,25 @@ use <../p/rect3.scad>
 use <../p/stud2.scad>
 use <../p/stud3.scad>
 function ldraw_lib__6083p01() = [
-// 0 Panel  3 x  8 x  7 Rock Triangular with Aqua Base Pattern
+// 0 Panel  3 x  8 x  7 Rock Triangular with Aqua Base
 // 0 Name: 6083p01.dat
 // 0 Author: Alex Taylor [anathema]
-// 0 !LDRAW_ORG Part UPDATE 2025-09
+// 0 !LDRAW_ORG Part UPDATE 2026-12
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS BrickLink 6083pb01, Rebrickable 6083pat0001, Set 5961
+// 0 !CATEGORY Panel
+// 0 !KEYWORDS BrickLink 6083pb01, Brickowl 738208, Brickset 52210
+// 0 !KEYWORDS Colour Combination, Rebrickable 6083pat0001, Set 5961
 // 
 // 0 !HISTORY 2012-08-09 [PTadmin] Official Update 2012-02
 // 0 !HISTORY 2025-09-27 [OrionP] Changed winding to CCW
 // 0 !HISTORY 2025-09-29 [OrionP] Official Update 2025-09
+// 0 !HISTORY 2026-12-30 [OrionP] Minor header edits
+// 0 !HISTORY 2026-12-30 [OrionP] Official Update 2026-12
 // 
 // 2 24 60 144 30 60 144 26
   [2,24,60,144,30,60,144,26],

@@ -12,13 +12,14 @@ function ldraw_lib__3048b() = [
 // 0 Slope Brick 45  1 x  2 Triple
 // 0 Name: 3048b.dat
 // 0 Author: James Jessiman
-// 0 !LDRAW_ORG Part UPDATE 2015-02
+// 0 !LDRAW_ORG Part UPDATE 2026-12
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
+// 0 !CATEGORY Slope
 // 0 !KEYWORDS BrickLink 3048c
 // 
 // 0 !HISTORY 1998-06-20 [PTadmin] Official Update 1998-06
@@ -30,6 +31,8 @@ function ldraw_lib__3048b() = [
 // 0 !HISTORY 2015-10-18 [PTadmin] Renamed from 3048
 // 0 !HISTORY 2015-10-20 [MMR1988] Used more primitives
 // 0 !HISTORY 2015-12-30 [PTadmin] Official Update 2015-02
+// 0 !HISTORY 2026-12-30 [OrionP] Minor header edits
+// 0 !HISTORY 2026-12-30 [OrionP] Official Update 2026-12
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 3048a.dat

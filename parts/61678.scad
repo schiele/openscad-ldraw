@@ -5,18 +5,21 @@ function ldraw_lib__61678() = [
 // 0 Slope Brick Curved  4 x  1
 // 0 Name: 61678.dat
 // 0 Author: Tim Gould [timgould]
-// 0 !LDRAW_ORG Part UPDATE 2014-01
+// 0 !LDRAW_ORG Part UPDATE 2026-12
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS curve, wedge
+// 0 !CATEGORY Slope
+// 0 !KEYWORDS Brickowl 145568, curve, wedge
 // 
 // 0 !HISTORY 2009-09-03 [PTadmin] Official Update 2009-02
 // 0 !HISTORY 2013-12-31 [Philo] Subparted for patterns, used curved primitive for top, improved bottom details
 // 0 !HISTORY 2014-06-21 [PTadmin] Official Update 2014-01
+// 0 !HISTORY 2026-12-30 [OrionP] Minor header edits
+// 0 !HISTORY 2026-12-30 [OrionP] Official Update 2026-12
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\61678s01.dat

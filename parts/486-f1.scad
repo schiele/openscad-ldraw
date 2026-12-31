@@ -6,18 +6,21 @@ function ldraw_lib__486_f1() = [
 // 0 Technic Tread Crawler Wedge Shaped
 // 0 Name: 486-f1.dat
 // 0 Author: J.C. Tchang [tchang]
-// 0 !LDRAW_ORG Part UPDATE 2022-04
+// 0 !LDRAW_ORG Part UPDATE 2026-12
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS Bricklink x486, Rebrickable 498
+// 0 !CATEGORY Technic
+// 0 !KEYWORDS Bricklink x486, Brickowl 802727, Rebrickable 498
 // 
 // 0 !HISTORY 2011-07-15 [tchang] Made with LSynth and adapt
 // 0 !HISTORY 2011-07-18 [tchang] Upgrade shape
 // 0 !HISTORY 2022-07-18 [PTadmin] Official Update 2022-04
+// 0 !HISTORY 2026-12-30 [OrionP] Minor header edits
+// 0 !HISTORY 2026-12-30 [OrionP] Official Update 2026-12
 // 
 // 
 // 1 16 53.4 19 0 -1 0 0 0 -1 0 0 0 -1 486k01.dat

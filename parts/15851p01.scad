@@ -5,10 +5,10 @@ use <s/15851s02.scad>
 use <../p/stud4o.scad>
 use <../p/t04o6250.scad>
 function ldraw_lib__15851p01() = [
-// 0 Minifig Helmet Motorcycle with Open Face and Visor, White Top Pattern
+// 0 Minifig Helmet Motorcycle with Open Face and Visor, White Top
 // 0 Name: 15851p01.dat
 // 0 Author: Evert-Jan Boer [ejboer]
-// 0 !LDRAW_ORG Part UPDATE 2023-02
+// 0 !LDRAW_ORG Part UPDATE 2026-12
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
@@ -16,10 +16,13 @@ function ldraw_lib__15851p01() = [
   [0,"BFC","CCW"],
 // 
 // 0 !CATEGORY Minifig Headwear
-// 0 !KEYWORDS Bad Cop, Bricklink 15851pb01, police, Rebrickable 15851pat0001
-// 0 !KEYWORDS Set 70607, Set 70802, Set 70819, Set 70840, Set 71213
+// 0 !KEYWORDS Bad Cop, Bricklink 15851pb01, Brickowl 329339, Brickset 15851
+// 0 !KEYWORDS Colour Combination, police, Rebrickable 15851pat0001, Set 70607
+// 0 !KEYWORDS Set 70802, Set 70819, Set 70840, Set 71213
 // 
 // 0 !HISTORY 2023-04-17 [OrionP] Official Update 2023-02
+// 0 !HISTORY 2026-12-30 [OrionP] Minor header edits
+// 0 !HISTORY 2026-12-30 [OrionP] Official Update 2026-12
 // 
 // 
 // 1 16 0 -5 0 1 0 0 0 -1.25 0 0 0 -1 stud4o.dat

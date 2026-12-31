@@ -3,10 +3,10 @@ use <51493.scad>
 use <51538.scad>
 use <52084.scad>
 function ldraw_lib__69060p02() = [
-// 0 Animal Reindeer with Transparent Light Blue Antlers Pattern
+// 0 Animal Reindeer with Transparent Light Blue Antlers
 // 0 Name: 69060p02.dat
 // 0 Author: Chris Böhnke [KnightOfTarenta]
-// 0 !LDRAW_ORG Shortcut UPDATE 2026-11
+// 0 !LDRAW_ORG Shortcut UPDATE 2026-12
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
@@ -14,13 +14,15 @@ function ldraw_lib__69060p02() = [
   [0,"BFC","CCW"],
 // 
 // 0 !CATEGORY Animal
-// 0 !KEYWORDS Bricklink 51493c01, Brickowl 346268, Brickset 51591, Deer
-// 0 !KEYWORDS Harry Potter, magic, Patronus, Rebrickable 51591, Set 75945
+// 0 !KEYWORDS Bricklink 51493c01, Brickowl 346268, Colour Combination, Deer
+// 0 !KEYWORDS Harry Potter, magic, Patronus, Rebrickable 51591pat0001, Set 75945
 // 0 !KEYWORDS Set 76475, Stag, Wizarding World
 // 
 // 0 !CMDLINE -c302
 // 
 // 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
+// 0 !HISTORY 2026-12-30 [OrionP] Minor header edits
+// 0 !HISTORY 2026-12-30 [OrionP] Official Update 2026-12
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 51493.dat
   [1,16,0,0,0,1,0,0,0,1,0,0,0,1, ldraw_lib__51493()],

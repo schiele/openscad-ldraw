@@ -12,10 +12,10 @@ use <../p/2-4ring2.scad>
 use <../p/3-16cylo.scad>
 use <../p/4-4cylo.scad>
 function ldraw_lib__53993p01() = [
-// 0 Disc  1.6 x  1.6 with Bar Hole with Marbled Yellow Pattern
+// 0 Disc  1.6 x  1.6 with Bar Hole with Marbled Yellow
 // 0 Name: 53993p01.dat
 // 0 Author: Philippe Hurbain [Philo]
-// 0 !LDRAW_ORG Part UPDATE 2018-02
+// 0 !LDRAW_ORG Part UPDATE 2026-12
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
@@ -23,10 +23,13 @@ function ldraw_lib__53993p01() = [
   [0,"BFC","CCW"],
 // 
 // 0 !CATEGORY Cylinder
-// 0 !KEYWORDS BrickLink 53993pb01, Projectile, Rebrickable 53993pat0001, Set 3828
+// 0 !KEYWORDS BrickLink 53993pb01, Brickowl 479776, Brickset 53993
+// 0 !KEYWORDS Colour Combination, Projectile, Rebrickable 53993pat0001, Set 3828
 // 0 !KEYWORDS Weapon
 // 
 // 0 !HISTORY 2018-12-08 [PTadmin] Official Update 2018-02
+// 0 !HISTORY 2026-12-30 [OrionP] Minor header edits
+// 0 !HISTORY 2026-12-30 [OrionP] Official Update 2026-12
 // 
 // 
 // 5 24 -7.3912 -3.5 3.0616 -5.6568 -3.5 5.6568 -8.4852 -3.5 8.4852 -2.8284 -4 2.8284

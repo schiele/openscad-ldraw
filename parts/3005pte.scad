@@ -4,14 +4,16 @@ function ldraw_lib__3005pte() = [
 // 0 Brick  1 x  1 with Blue "E" Pattern
 // 0 Name: 3005pte.dat
 // 0 Author: Tore Eriksson [Tore_Eriksson]
-// 0 !LDRAW_ORG Part UPDATE 2014-02
+// 0 !LDRAW_ORG Part UPDATE 2026-12
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS BrickLink 3005ptEb, Rebrickable 3005pr9953, Set 988
+// 0 !CATEGORY Brick
+// 0 !KEYWORDS BrickLink 3005ptEb, Brickowl 85674, Rebrickable 3005pr9953, Set 234
+// 0 !KEYWORDS Set 434, Set 488, Set 605-4, Set 988
 // 
 // 0 !HISTORY 2003-12-09 [Steffen] made use of existing subfile
 // 0 !HISTORY 2004-04-22 [PTadmin] Official Update 2004-02
@@ -19,6 +21,8 @@ function ldraw_lib__3005pte() = [
 // 0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
 // 0 !HISTORY 2014-12-18 [Holly-Wood] Fixed T-Junction, BFCed
 // 0 !HISTORY 2014-12-23 [PTadmin] Official Update 2014-02
+// 0 !HISTORY 2026-12-30 [OrionP] Minor header edits
+// 0 !HISTORY 2026-12-30 [OrionP] Official Update 2026-12
 // 
 // 
 // 0 // Pattern

@@ -14,7 +14,10 @@ function ldraw_lib__30366ps1() = [
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS BrickLink 30366pb02, Rebrickable 30366pr0001, set 10123
+// 0 !CATEGORY Windscreen
+// 0 !KEYWORDS BrickLink 30366pb02, Brickowl 20646, Rebrickable 30366pr0001
+// 0 !KEYWORDS set 10123, Set 10131, Set 4479, Set 6206, Set 7146, set 7150
+// 0 !KEYWORDS Set 7152, Set 7200, set 7262, Set 7263
 // 
 // 0 !HISTORY 2010-07-05 [PTadmin] Official Update 2010-02
 // 

@@ -6,7 +6,7 @@ function ldraw_lib__801ap02() = [
 // 0 Door  1 x  3 x  3 Left with Vertical Handle and Blue Lower Section Pattern
 // 0 Name: 801ap02.dat
 // 0 Author: Magnus Forsberg [MagFors]
-// 0 !LDRAW_ORG Part UPDATE 2026-11
+// 0 !LDRAW_ORG Part UPDATE 2026-12
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
@@ -14,13 +14,15 @@ function ldraw_lib__801ap02() = [
   [0,"BFC","CCW"],
 // 
 // 0 !CATEGORY Door
-// 0 !KEYWORDS Bricklink 801bpb01, Brickowl 308797, Rebrickable 801, set 334
+// 0 !KEYWORDS Bricklink 801bpb01, Rebrickable 801, set 334
 // 
 // 0 !CMDLINE -c47
 // 
 // 0 !HISTORY 2020-12-29 [PTadmin] Official Update 2020-03
 // 0 !HISTORY 2026-11-29 [OrionP] Minor header edits
 // 0 !HISTORY 2026-11-29 [OrionP] Official Update 2026-11
+// 0 !HISTORY 2026-12-30 [OrionP] Minor header edits
+// 0 !HISTORY 2026-12-30 [OrionP] Official Update 2026-12
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\801s01.dat

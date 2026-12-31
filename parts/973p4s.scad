@@ -13,6 +13,7 @@ function ldraw_lib__973p4s() = [
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
+// 0 !CATEGORY Minifig
 // 0 !KEYWORDS BrickLink 973px44, Set 383
 // 
 // 0 !HISTORY 2004-09-15 [PTadmin] Official Update 2004-03

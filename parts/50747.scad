@@ -5,12 +5,15 @@ function ldraw_lib__50747() = [
 // 0 Windscreen  6 x  6 x  3 Dome Hinge Locking with Two Dual Fingers
 // 0 Name: 50747.dat
 // 0 Author: Michael Heidemann [mikeheide]
-// 0 !LDRAW_ORG Part UPDATE 2012-03
+// 0 !LDRAW_ORG Part UPDATE 2026-12
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
+// 
+// 0 !CATEGORY Windscreen
+// 0 !KEYWORDS Brickowl 13652
 // 
 // 0 !HISTORY 2007-08-25 {LEGO Universe Team} Original part shape
 // 0 !HISTORY 2007-10-30 [mikeheide] File preparation for LDraw Parts Tracker
@@ -18,6 +21,8 @@ function ldraw_lib__50747() = [
 // 0 !HISTORY 2012-03-30 [PTadmin] Official Update 2012-01
 // 0 !HISTORY 2012-04-23 [Philo] Subparted top surface for patterns
 // 0 !HISTORY 2012-12-28 [PTadmin] Official Update 2012-03
+// 0 !HISTORY 2026-12-30 [OrionP] Minor header edits
+// 0 !HISTORY 2026-12-30 [OrionP] Official Update 2026-12
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\50747s01.dat

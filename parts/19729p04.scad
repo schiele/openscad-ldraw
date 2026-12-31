@@ -4,17 +4,21 @@ function ldraw_lib__19729p04() = [
 // 0 Minifig Head Cuboid with Minecraft Blaze Pattern
 // 0 Name: 19729p04.dat
 // 0 Author: Evert-Jan Boer [ejboer]
-// 0 !LDRAW_ORG Part UPDATE 2024-04
+// 0 !LDRAW_ORG Part UPDATE 2026-12
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS Bricklink 19729pb007, Rebrickable 19729pr0010, Set 21122, Set 21143
-// 0 !KEYWORDS Set 21154
+// 0 !CATEGORY Minifig
+// 0 !KEYWORDS Bricklink 19729pb007, Brickowl 653449, Brickset 21129
+// 0 !KEYWORDS Rebrickable 19729pr0010, Set 21122, Set 21143, Set 21154, Set 21266
+// 0 !KEYWORDS Set L0002248
 // 
 // 0 !HISTORY 2024-05-28 [OrionP] Official Update 2024-04
+// 0 !HISTORY 2026-12-30 [OrionP] Minor header edits
+// 0 !HISTORY 2026-12-30 [OrionP] Official Update 2026-12
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\19729s01.dat

@@ -13,7 +13,8 @@ function ldraw_lib__17979() = [
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS BrickLink x1435
+// 0 !CATEGORY Flag
+// 0 !KEYWORDS BrickLink x1435, Brickowl 563010
 // 
 // 0 !HISTORY 2014-05-16 {LEGO Digital Designer} Original part shape
 // 0 !HISTORY 2021-04-17 [Berth] File preparation for LDraw Parts Tracker

@@ -18,6 +18,7 @@ function ldraw_lib__2547a() = [
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
+// 0 !CATEGORY Animal
 // 0 !KEYWORDS BrickLink 2547
 // 
 // 0 !HISTORY 2009-10-13 {LEGO Universe Team} Original part shape

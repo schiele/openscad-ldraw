@@ -6,20 +6,22 @@ use <../p/4-4disc.scad>
 use <../p/4-4edge.scad>
 use <../p/4-8sphe.scad>
 function ldraw_lib__68211() = [
-// 0 Bar  1 L with Three Prongs
+// 0 Plant Flower Stem with Three Prongs
 // 0 Name: 68211.dat
 // 0 Author: Gerald Lasser [GeraldLasser]
-// 0 !LDRAW_ORG Part UPDATE 2022-01
+// 0 !LDRAW_ORG Part UPDATE 2026-12
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS Plant
+// 0 !CATEGORY Plant
+// 0 !KEYWORDS bar, Brickowl 743901
 // 
 // 0 !HISTORY 2022-01-14 [PTadmin] Official Update 2022-01
-// 
+// 0 !HISTORY 2026-12-15 [Holly-Wood] Renamed
+// 0 !HISTORY 2026-12-30 [OrionP] Official Update 2026-12
 // 
 // 0 // Short
 // 1 16 -6.06445 -15.86445 0 1.41422 -2.82844 0 -1.41422 -2.82844 0 0 0 2 4-4cyli.dat

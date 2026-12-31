@@ -3,10 +3,10 @@ use <20460bpde7.scad>
 use <20461bpde7.scad>
 use <3815b.scad>
 function ldraw_lib__21019bpde7() = [
-// 0 Minifig Hips and Legs with Orange Lower Leg Pattern
+// 0 Minifig Hips and Legs with Orange Lower Leg
 // 0 Name: 21019bpde7.dat
 // 0 Author: Magnus Forsberg [MagFors]
-// 0 !LDRAW_ORG Shortcut UPDATE 2024-09
+// 0 !LDRAW_ORG Shortcut UPDATE 2026-12
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 !HELP Move at z=1.25 relative to stud grid
@@ -17,10 +17,14 @@ function ldraw_lib__21019bpde7() = [
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS Bricklink 970c00pb0516, CMF, Daffy Duck, Looney Tunes
+// 0 !CATEGORY Minifig
+// 0 !KEYWORDS Bricklink 970c00pb0516, Brickowl 573855, Brickset 21019, CMF
+// 0 !KEYWORDS Colour Combination, Daffy Duck, Looney Tunes
 // 0 !KEYWORDS Rebrickable 970c27pat38, Set 71030
 // 
 // 0 !HISTORY 2024-10-27 [OrionP] Official Update 2024-09
+// 0 !HISTORY 2026-12-30 [OrionP] Minor header edits
+// 0 !HISTORY 2026-12-30 [OrionP] Official Update 2026-12
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 3815b.dat
   [1,16,0,0,0,1,0,0,0,1,0,0,0,1, ldraw_lib__3815b()],

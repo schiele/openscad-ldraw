@@ -9,16 +9,20 @@ function ldraw_lib__22385p109() = [
 // 0 Tile  3 x  2 with Angled End with Nexo Power Shield Pattern - Time Breach
 // 0 Name: 22385p109.dat
 // 0 Author: Johann Eisner [technicbasics]
-// 0 !LDRAW_ORG Part UPDATE 2019-03
+// 0 !LDRAW_ORG Part UPDATE 2026-12
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS BrickLink 22385pb037, Rebrickable 22385pr0013
+// 0 !CATEGORY Tile
+// 0 !KEYWORDS BrickLink 22385pb037, Brickowl 79955, Brickset 25819
+// 0 !KEYWORDS Rebrickable 22385pr0013
 // 
 // 0 !HISTORY 2019-12-27 [PTadmin] Official Update 2019-03
+// 0 !HISTORY 2026-12-30 [OrionP] Minor header edits
+// 0 !HISTORY 2026-12-30 [OrionP] Official Update 2026-12
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\22385s01.dat

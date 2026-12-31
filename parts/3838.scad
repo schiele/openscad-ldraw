@@ -20,7 +20,7 @@ function ldraw_lib__3838() = [
 // 0 Minifig Airtanks
 // 0 Name: 3838.dat
 // 0 Author: Leonardo Zide [leozide]
-// 0 !LDRAW_ORG Part UPDATE 2018-02
+// 0 !LDRAW_ORG Part UPDATE 2026-12
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
@@ -28,6 +28,7 @@ function ldraw_lib__3838() = [
   [0,"BFC","CCW"],
 // 
 // 0 !CATEGORY Minifig Neckwear
+// 0 !KEYWORDS Brickowl 573128
 // 
 // 0 !HISTORY 1998-07-15 [PTadmin] Official Update 1998-07
 // 0 !HISTORY 2007-06-30 [PTadmin] Header formatted for Contributor Agreement
@@ -41,6 +42,8 @@ function ldraw_lib__3838() = [
 // 0 !HISTORY 2012-12-28 [PTadmin] Official Update 2012-03
 // 0 !HISTORY 2018-03-26 [cwdee] Replace t04ounit with identical r04o1000
 // 0 !HISTORY 2018-12-08 [PTadmin] Official Update 2018-02
+// 0 !HISTORY 2026-12-30 [OrionP] Minor header edits
+// 0 !HISTORY 2026-12-30 [OrionP] Official Update 2026-12
 // 
 // 
 // 1 16 0 -2 0 0 0 8 0 -8 0 -8 0 0 t04i2500.dat

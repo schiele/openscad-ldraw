@@ -14,6 +14,7 @@ function ldraw_lib__95341() = [
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
+// 0 !CATEGORY Animal
 // 0 !KEYWORDS 5170
 // 
 // 0 !HISTORY 2024-01-10 {LEGO Digital Designer} Original part shape

@@ -5,7 +5,7 @@ function ldraw_lib__32004b() = [
 // 0 Wheel Rim 18 x 41 Model Team Type  2
 // 0 Name: 32004b.dat
 // 0 Author: Gerald Lasser [GeraldLasser]
-// 0 !LDRAW_ORG Part UPDATE 2026-07
+// 0 !LDRAW_ORG Part UPDATE 2026-12
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
@@ -13,10 +13,12 @@ function ldraw_lib__32004b() = [
   [0,"BFC","CCW"],
 // 
 // 0 !CATEGORY Wheel
-// 0 !KEYWORDS 68.8 x 24S, Brickowl 840849, Racing Truck, Set 5563
+// 0 !KEYWORDS 68.8 x 24S, Racing Truck, Set 5563
 // 
 // 0 !HISTORY 2024-07-01 [GeraldLasser] completely rewritten and subfiled for use with b-version, original by [Shimpei-Ohsumi]
 // 0 !HISTORY 2026-07-30 [OrionP] Official Update 2026-07
+// 0 !HISTORY 2026-12-30 [OrionP] Minor header edits
+// 0 !HISTORY 2026-12-30 [OrionP] Official Update 2026-12
 // 
 // 0 // Nomenclature: width_(mm) x rim_diameter_(mm) [optional qualifier]
 // 

@@ -12,6 +12,7 @@ function ldraw_lib__973p4w() = [
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
+// 0 !CATEGORY Minifig
 // 0 !KEYWORDS Bricklink 973pb0515, Castle, civilian, Fantasy Era, maid, peasant
 // 0 !KEYWORDS Set 10193, Villager
 // 

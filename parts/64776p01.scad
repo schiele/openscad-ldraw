@@ -7,7 +7,7 @@ function ldraw_lib__64776p01() = [
 // 0 Die  6 Sided  2 x  2 x  2 with Red Centre in Rubber Frame
 // 0 Name: 64776p01.dat
 // 0 Author: Magnus Forsberg [MagFors]
-// 0 !LDRAW_ORG Part UPDATE 2020-03
+// 0 !LDRAW_ORG Part UPDATE 2026-12
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
@@ -15,9 +15,12 @@ function ldraw_lib__64776p01() = [
   [0,"BFC","CCW"],
 // 
 // 0 !CATEGORY Brick
-// 0 !KEYWORDS BrickLink 64776pb01, Rebrickable 64776pat0001, Set 2010
+// 0 !KEYWORDS BrickLink 64776pb01, Brickowl 998851, Brickset 64776
+// 0 !KEYWORDS Colour Combination, Rebrickable 64776pat0001, Set 2010
 // 
 // 0 !HISTORY 2020-12-29 [PTadmin] Official Update 2020-03
+// 0 !HISTORY 2026-12-30 [OrionP] Minor header edits
+// 0 !HISTORY 2026-12-30 [OrionP] Official Update 2026-12
 // 
 // 
 // 1 16 0 -22 0 1 0 0 0 1 0 0 0 1 s\64776s02.dat

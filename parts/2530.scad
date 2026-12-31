@@ -16,7 +16,7 @@ function ldraw_lib__2530() = [
 // 0 Minifig Sword Cutlass
 // 0 Name: 2530.dat
 // 0 Author: Franklin W. Cain [fwcain]
-// 0 !LDRAW_ORG Part UPDATE 2014-02
+// 0 !LDRAW_ORG Part UPDATE 2026-12
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
@@ -24,8 +24,8 @@ function ldraw_lib__2530() = [
   [0,"BFC","CCW"],
 // 
 // 0 !CATEGORY Minifig Accessory
-// 0 !KEYWORDS Adventurers, cavalry, Jungle, machete, Pirate, saber, Weapon
-// 0 !KEYWORDS western, wild west
+// 0 !KEYWORDS Adventurers, Brickowl 14169, cavalry, Jungle, machete, Pirate, saber
+// 0 !KEYWORDS Weapon, western, wild west
 // 
 // 0 !CMDLINE -c8
 // 
@@ -34,6 +34,8 @@ function ldraw_lib__2530() = [
 // 0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
 // 0 !HISTORY 2014-11-21 [Holly-Wood] Primitive substitution, added missing edges and cond. lines, BFCed
 // 0 !HISTORY 2014-12-23 [PTadmin] Official Update 2014-02
+// 0 !HISTORY 2026-12-30 [OrionP] Minor header edits
+// 0 !HISTORY 2026-12-30 [OrionP] Official Update 2026-12
 // 
 // 
 // 0 // grip

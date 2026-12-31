@@ -9,12 +9,15 @@ function ldraw_lib__6628() = [
 // 0 Technic Pin Towball with Friction
 // 0 Name: 6628.dat
 // 0 Author: William Howard [WilliamH]
-// 0 !LDRAW_ORG Part UPDATE 2015-01
+// 0 !LDRAW_ORG Part UPDATE 2026-12
 // 0 !LICENSE Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
+// 
+// 0 !CATEGORY Technic
+// 0 !KEYWORDS Bricklink 6628a, Brickowl 907404
 // 
 // 0 !HISTORY 1999-07-05 [PTadmin] Official Update 1999-05
 // 0 !HISTORY 2002-07-02 [technog] Adjusted pin to correct overall length
@@ -28,6 +31,8 @@ function ldraw_lib__6628() = [
 // 0 !HISTORY 2014-06-21 [PTadmin] Official Update 2014-01
 // 0 !HISTORY 2015-01-08 [C3POwen] Updated with confric4 primitive
 // 0 !HISTORY 2015-10-11 [PTadmin] Official Update 2015-01
+// 0 !HISTORY 2026-12-30 [OrionP] Minor header edits
+// 0 !HISTORY 2026-12-30 [OrionP] Official Update 2026-12
 // 
 // 
 // 1 16 -10 0 0 8 0 0 0 8 0 0 0 8 8-8sphe.dat

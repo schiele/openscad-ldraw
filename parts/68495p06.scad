@@ -2,10 +2,10 @@ use <../lib.scad>
 use <s/68495s01.scad>
 use <s/68495s02.scad>
 function ldraw_lib__68495p06() = [
-// 0 Minifig Cup Stein with Handle and Bright Light Blue Drink Pattern
+// 0 Minifig Cup Stein with Handle and Bright Light Blue Drink
 // 0 Name: 68495p06.dat
 // 0 Author: Vincent Messenet [Cheenzo]
-// 0 !LDRAW_ORG Part UPDATE 2026-07
+// 0 !LDRAW_ORG Part UPDATE 2026-12
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
@@ -14,9 +14,11 @@ function ldraw_lib__68495p06() = [
 // 
 // 0 !CATEGORY Minifig Accessory
 // 0 !KEYWORDS Bricklink 68495pb06, Brickowl 394342, Brickset 68495
-// 0 !KEYWORDS Rebrickable 68495pat0006, Set 75425
+// 0 !KEYWORDS Colour Combination, Rebrickable 68495pat0006, Set 75425
 // 
 // 0 !HISTORY 2026-07-30 [OrionP] Official Update 2026-07
+// 0 !HISTORY 2026-12-30 [OrionP] Minor header edits
+// 0 !HISTORY 2026-12-30 [OrionP] Official Update 2026-12
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\68495s01.dat
   [1,16,0,0,0,1,0,0,0,1,0,0,0,1, ldraw_lib__s__68495s01()],

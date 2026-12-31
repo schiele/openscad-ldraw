@@ -5,16 +5,20 @@ function ldraw_lib__71582() = [
 // 0 Technic Flex-System Hose 18L (360LDU)
 // 0 Name: 71582.dat
 // 0 Author: Tim Gould [timgould]
-// 0 !LDRAW_ORG Part UPDATE 2011-02
+// 0 !LDRAW_ORG Part UPDATE 2026-12
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS bar, BrickLink 75c18, Rebrickable 75c18, tube
+// 0 !CATEGORY Technic
+// 0 !KEYWORDS bar, BrickLink 75c18, Brickowl 719439, Brickset 61356
+// 0 !KEYWORDS Rebrickable 75c18, tube
 // 
 // 0 !HISTORY 2011-12-29 [PTadmin] Official Update 2011-02
+// 0 !HISTORY 2026-12-30 [OrionP] Minor header edits
+// 0 !HISTORY 2026-12-30 [OrionP] Official Update 2026-12
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 u9053.dat

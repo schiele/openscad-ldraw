@@ -4,16 +4,20 @@ function ldraw_lib__3010pz9() = [
 // 0 Brick  1 x  4 with Superman Logo with Black Border Pattern
 // 0 Name: 3010pz9.dat
 // 0 Author: Damien Roux [Darats]
-// 0 !LDRAW_ORG Part UPDATE 2018-02
+// 0 !LDRAW_ORG Part UPDATE 2026-12
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS Brickheadz, BrickLink 3010pb248, Rebrickable 3010pr0037, Set 41490
+// 0 !CATEGORY Brick
+// 0 !KEYWORDS Brickheadz, BrickLink 3010pb248, Brickowl 700694, Brickset 39079
+// 0 !KEYWORDS Rebrickable 3010pr0037, Set 41490, Set 41610
 // 
 // 0 !HISTORY 2018-12-08 [PTadmin] Official Update 2018-02
+// 0 !HISTORY 2026-12-30 [OrionP] Minor header edits
+// 0 !HISTORY 2026-12-30 [OrionP] Official Update 2026-12
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\3010s01.dat

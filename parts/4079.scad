@@ -12,7 +12,7 @@ function ldraw_lib__4079() = [
 // 0 Minifig Seat  2 x  2
 // 0 Name: 4079.dat
 // 0 Author: James Jessiman
-// 0 !LDRAW_ORG Part UPDATE 2025-09
+// 0 !LDRAW_ORG Part UPDATE 2026-12
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
@@ -20,7 +20,7 @@ function ldraw_lib__4079() = [
   [0,"BFC","CCW"],
 // 
 // 0 !CATEGORY Minifig Accessory
-// 0 !KEYWORDS Car, chair, town
+// 0 !KEYWORDS Brickowl 548440, Car, chair, town
 // 
 // 0 !HISTORY 2001-10-26 [PTadmin] Official Update 2001-01
 // 0 !HISTORY 2003-11-28 [Steffen] removed L3P errors, BFCed
@@ -29,6 +29,8 @@ function ldraw_lib__4079() = [
 // 0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
 // 0 !HISTORY 2025-09-27 [OrionP] Changed winding to CCW
 // 0 !HISTORY 2025-09-29 [OrionP] Official Update 2025-09
+// 0 !HISTORY 2026-12-30 [OrionP] Minor header edits
+// 0 !HISTORY 2026-12-30 [OrionP] Official Update 2026-12
 // 
 // 1 16 0 4 0 1 0 0 0 -1 0 0 0 1 stud4.dat
   [1,16,0,4,0,1,0,0,0,-1,0,0,0,1, ldraw_lib__stud4()],

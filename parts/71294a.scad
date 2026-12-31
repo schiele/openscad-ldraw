@@ -7,16 +7,19 @@ function ldraw_lib__71294a() = [
 // 0 Scala Base 44 x 44 x  2 with  4 Holes
 // 0 Name: 71294a.dat
 // 0 Author: Gerald Lasser [GeraldLasser]
-// 0 !LDRAW_ORG Part UPDATE 2024-11
+// 0 !LDRAW_ORG Part UPDATE 2026-12
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS BrickLink 71294, Rebrickable 71294
+// 0 !CATEGORY Scala
+// 0 !KEYWORDS Bricklink 6818, Brickowl 492435, Rebrickable 6818
 // 
 // 0 !HISTORY 2024-12-30 [OrionP] Official Update 2024-11
+// 0 !HISTORY 2026-12-30 [OrionP] Minor header edits
+// 0 !HISTORY 2026-12-30 [OrionP] Official Update 2026-12
 // 
 // 
 // 1 16 -220 0 -220 1 0 0 0 1 0 0 0 1 s\71294s01.dat

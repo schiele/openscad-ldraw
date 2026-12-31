@@ -11,16 +11,19 @@ function ldraw_lib__44865() = [
 // 0 Brick  1 x  2 with Pin with Bottom Stud Holder
 // 0 Name: 44865.dat
 // 0 Author: Bertrand Lequy [Berth]
-// 0 !LDRAW_ORG Part UPDATE 2022-01
+// 0 !LDRAW_ORG Part UPDATE 2026-12
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS connector, peg, Technic
+// 0 !CATEGORY Brick
+// 0 !KEYWORDS Brickowl 206388, connector, peg, Technic
 // 
 // 0 !HISTORY 2022-01-14 [PTadmin] Official Update 2022-01
+// 0 !HISTORY 2026-12-30 [OrionP] Minor header edits
+// 0 !HISTORY 2026-12-30 [OrionP] Official Update 2026-12
 // 
 // 
 // 1 16 5 4 -5.5 0 0 1.5 0 20 0 -0.5 0 0 box3u6.dat

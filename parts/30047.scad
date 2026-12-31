@@ -23,16 +23,17 @@ use <../p/stud2a.scad>
 use <../p/stud3.scad>
 use <../p/stud4.scad>
 function ldraw_lib__30047() = [
-// 0 Boat Mast  3 x  2 & 1/2 x 11 & 2/3 Bowsprit
+// 0 ~Boat Mast  3 x  2.5 x 11.667 Bowsprit (Obsolete)
 // 0 Name: 30047.dat
 // 0 Author: Andy Westrate [westrate]
-// 0 !LDRAW_ORG Part UPDATE 2003-03
+// 0 !LDRAW_ORG Part UPDATE 2026-12
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
+// 0 !CATEGORY Obsolete
 // 0 !KEYWORDS clipper, Imperial Armada, Imperial Guard, man-o-war, Pirates, ship
 // 0 !KEYWORDS Soldiers
 // 
@@ -43,10 +44,10 @@ function ldraw_lib__30047() = [
 // 0 !HISTORY 2003-12-19 [PTadmin] Official Update 2003-03
 // 0 !HISTORY 2007-05-25 [PTadmin] Header formatted for Contributor Agreement
 // 0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+// 0 !HISTORY 2026-02-02 [MagFors] Obsoleted due to bad geometry, use 30047b instead
+// 0 !HISTORY 2026-12-30 [OrionP] Official Update 2026-12
 // 
-// 
-// 0 // // Forward Shaft
-// 
+// 0 // Forward Shaft
 // 1 16 0 4 0 -6 0 0 0 1 0 0 0 -6 2-4edge.dat
   [1,16,0,4,0,-6,0,0,0,1,0,0,0,-6, ldraw_lib__2_4edge()],
 // 1 16 0 120 0 2 0 0 0 -116 0 0 0 2 1-4con5.dat
@@ -867,7 +868,6 @@ function ldraw_lib__30047() = [
   [4,16,-5.358,250,-12.934,-6.755,250,-12,-6.755,280,-12,-5.358,280,-12.934],
 // 4 16 0 280 -14 0 250 -14 -5.358 250 -12.934 -5.358 280 -12.934
   [4,16,0,280,-14,0,250,-14,-5.358,250,-12.934,-5.358,280,-12.934],
-// 0
 ];
 module ldraw_lib__30047(step=0, col=false, unit=2/5, alt=false, line=0.2, solid=!$preview)
     makepoly(ldraw_lib__30047(), step=step, col=col, unit=unit, alt=alt, line=line, solid=solid);

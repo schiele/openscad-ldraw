@@ -9,16 +9,19 @@ function ldraw_lib__33299b() = [
 // 0 Technic Beam  3 x  0.5 Liftarm with Boss and Pin with Open Central Axle Hole
 // 0 Name: 33299b.dat
 // 0 Author: Santeri Piippo [arezey]
-// 0 !LDRAW_ORG Part UPDATE 2022-02
+// 0 !LDRAW_ORG Part UPDATE 2026-12
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS BrickLink 33299
+// 0 !CATEGORY Technic
+// 0 !KEYWORDS BrickLink 33299, Brickowl 647952, Brickset 33299
 // 
 // 0 !HISTORY 2022-03-06 [PTadmin] Official Update 2022-02
+// 0 !HISTORY 2026-12-30 [OrionP] Minor header edits
+// 0 !HISTORY 2026-12-30 [OrionP] Official Update 2026-12
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\33299s01.dat

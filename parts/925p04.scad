@@ -8,16 +8,20 @@ function ldraw_lib__925p04() = [
 // 0 Brick  1 x  8 w/o Centre Studs, Red "ESSO WAGENPFLEGE" Pattern
 // 0 Name: 925p04.dat
 // 0 Author: Tore Eriksson [Tore_Eriksson]
-// 0 !LDRAW_ORG Part UPDATE 2012-01
+// 0 !LDRAW_ORG Part UPDATE 2026-12
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS BrickLink 3008pb024, Rebrickable 3008pr0066, Set 310-5-DBASE
+// 0 !CATEGORY Brick
+// 0 !KEYWORDS Bricklink crssprt01pb044c, Brickowl 810839, Rebrickable 3008pr0066
+// 0 !KEYWORDS Set 310-5-DBASE
 // 
 // 0 !HISTORY 2012-03-30 [PTadmin] Official Update 2012-01
+// 0 !HISTORY 2026-12-30 [OrionP] Minor header edits
+// 0 !HISTORY 2026-12-30 [OrionP] Official Update 2026-12
 // 
 // 
 // 0 // Letter E by J.C. Tchang [tchang]

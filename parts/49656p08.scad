@@ -2,20 +2,24 @@ use <../lib.scad>
 use <s/49656s01.scad>
 use <s/49656s02.scad>
 function ldraw_lib__49656p08() = [
-// 0 Rock  1 x  1 Geode with Trans Green Crystal Interior Pattern
+// 0 Rock  1 x  1 Geode with Trans Green Crystal Interior
 // 0 Name: 49656p08.dat
 // 0 Author: Vincent Messenet [Cheenzo]
-// 0 !LDRAW_ORG Part UPDATE 2024-11
+// 0 !LDRAW_ORG Part UPDATE 2026-12
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS Bricklink 49656pb08, PAB, Pick-a-Brick, Rebrickable 49656pat0008
+// 0 !CATEGORY Rock
+// 0 !KEYWORDS Bricklink 49656pb08, Brickowl 60832, Brickset 49656
+// 0 !KEYWORDS Colour Combination, PAB, Pick-a-Brick, Rebrickable 49656pat0008
 // 0 !KEYWORDS Set PAB-2024
 // 
 // 0 !HISTORY 2024-12-30 [OrionP] Official Update 2024-11
+// 0 !HISTORY 2026-12-30 [OrionP] Minor header edits
+// 0 !HISTORY 2026-12-30 [OrionP] Official Update 2026-12
 // 
 // 1 34 0 0 0 1 0 0 0 1 0 0 0 1 s\49656s01.dat
   [1,34,0,0,0,1,0,0,0,1,0,0,0,1, ldraw_lib__s__49656s01()],

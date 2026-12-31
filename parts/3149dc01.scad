@@ -6,17 +6,20 @@ function ldraw_lib__3149dc01() = [
 // 0 Hinge Plate  2 x  5 with Small Hole (Complete)
 // 0 Name: 3149dc01.dat
 // 0 Author: James Jessiman
-// 0 !LDRAW_ORG Shortcut UPDATE 2010-02
+// 0 !LDRAW_ORG Shortcut UPDATE 2026-12
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS BrickLink 3149c01
+// 0 !CATEGORY Hinge
+// 0 !KEYWORDS BrickLink 3149c01, Brickowl 978680
 // 
 // 0 !HISTORY 2004-11-16 [guyvivan] Made BFC Compliant
 // 0 !HISTORY 2010-07-05 [PTadmin] Official Update 2010-02
+// 0 !HISTORY 2026-12-30 [OrionP] Minor header edits
+// 0 !HISTORY 2026-12-30 [OrionP] Official Update 2026-12
 // 
 // 
 // 1 4 0 0 0 1 0 0 0 1 0 0 0 1 313.dat

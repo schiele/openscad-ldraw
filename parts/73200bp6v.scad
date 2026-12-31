@@ -6,7 +6,7 @@ function ldraw_lib__73200bp6v() = [
 // 0 Minifig Hips and Legs with Salmon Cable Pattern
 // 0 Name: 73200bp6v.dat
 // 0 Author: Willy Tschager [Holly-Wood]
-// 0 !LDRAW_ORG Shortcut UPDATE 2023-03
+// 0 !LDRAW_ORG Shortcut UPDATE 2026-12
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 !HELP Move at z=1.25 relative to stud grid
@@ -17,14 +17,18 @@ function ldraw_lib__73200bp6v() = [
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS Android, Bricklink 970c05pb01, Invaders, Rebrickable 970c22pr0001
-// 0 !KEYWORDS set 2543, set 2847, set 6915, set 6975, set 6979, UFO
+// 0 !CATEGORY Minifig
+// 0 !KEYWORDS Android, Bricklink 970c05pb01, Brickowl 311599, Brickset 82737
+// 0 !KEYWORDS Invaders, Rebrickable 970c22pr0001, set 2543, set 2847, set 6915
+// 0 !KEYWORDS set 6975, set 6979, UFO
 // 
 // 0 !CMDLINE -c4
 // 
 // 0 !HISTORY 2020-09-05 [cwdee] Original pattern design
 // 0 !HISTORY 2023-05-15 [Holly-Wood] Adapted to corrected geometry
 // 0 !HISTORY 2023-06-24 [OrionP] Official Update 2023-03
+// 0 !HISTORY 2026-12-30 [OrionP] Minor header edits
+// 0 !HISTORY 2026-12-30 [OrionP] Official Update 2026-12
 // 
 // 
 // 1 0 0 0 0 1 0 0 0 1 0 0 0 1 3815bp6v.dat

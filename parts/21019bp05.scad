@@ -3,10 +3,10 @@ use <20460bp05.scad>
 use <20461bp05.scad>
 use <3815b.scad>
 function ldraw_lib__21019bp05() = [
-// 0 Minifig Hips and Legs with Black Lower Leg Pattern
+// 0 Minifig Hips and Legs with Black Lower Leg
 // 0 Name: 21019bp05.dat
 // 0 Author: Magnus Forsberg [MagFors]
-// 0 !LDRAW_ORG Shortcut UPDATE 2023-03
+// 0 !LDRAW_ORG Shortcut UPDATE 2026-12
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 !HELP Move at z=1.25 relative to stud grid
@@ -17,12 +17,16 @@ function ldraw_lib__21019bp05() = [
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS Bricklink 970c00pb0411, CMF, Collectible Minifigures
-// 0 !KEYWORDS Rebrickable 970c05pat03, Set 40565, set 75252, set 76046
+// 0 !CATEGORY Minifig
+// 0 !KEYWORDS Bricklink 970c00pb0411, Brickowl 807400, CMF
+// 0 !KEYWORDS Collectible Minifigures, Colour Combination, Rebrickable 970c05pat03
+// 0 !KEYWORDS Set 40565, set 75252, set 76046
 // 
 // 0 !HISTORY 2022-09-15 [MagFors] Original design
 // 0 !HISTORY 2023-06-05 [MagFors] Adapted to corrected geometry
 // 0 !HISTORY 2023-06-24 [OrionP] Official Update 2023-03
+// 0 !HISTORY 2026-12-30 [OrionP] Minor header edits
+// 0 !HISTORY 2026-12-30 [OrionP] Official Update 2026-12
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 3815b.dat

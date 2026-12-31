@@ -1,21 +1,25 @@
 use <../lib.scad>
 use <98088p03.scad>
 function ldraw_lib__98089p03() = [
-// 0 Animal Wing Right Pteranodon with Marbled Olive Green Edge Pattern
+// 0 Animal Wing Right Pteranodon with Marbled Olive Green Edge
 // 0 Name: 98089p03.dat
 // 0 Author: Philippe Hurbain [Philo]
-// 0 !LDRAW_ORG Part UPDATE 2022-02
+// 0 !LDRAW_ORG Part UPDATE 2026-12
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS BrickLink 98089pb04, Dinosaur, Rebrickable 98089pat0004, Set 75926
+// 0 !CATEGORY Animal
+// 0 !KEYWORDS BrickLink 98089pb04, Brickowl 737730, Brickset 98089
+// 0 !KEYWORDS Colour Combination, Dinosaur, Rebrickable 98089pat0004, Set 75926
 // 
 // 0 !HISTORY 2013-08-14 {LEGO Digital Designer} Original part shape
 // 0 !HISTORY 2021-01-07 [Philo] File preparation for LDraw Parts Tracker
 // 0 !HISTORY 2022-03-06 [PTadmin] Official Update 2022-02
+// 0 !HISTORY 2026-12-30 [OrionP] Minor header edits
+// 0 !HISTORY 2026-12-30 [OrionP] Official Update 2026-12
 // 
 // 
 // 1 16 0 0 0 -1 0 0 0 1 0 0 0 1 98088p03.dat

@@ -4,7 +4,7 @@ function ldraw_lib__u768p01c02() = [
 // 0 Sail 11 x  9 Trapezoidal with Stripes on White Background Pattern (Formed Shape 2)
 // 0 Name: u768p01c02.dat
 // 0 Author: Philippe Hurbain [Philo]
-// 0 !LDRAW_ORG Part UPDATE 2024-05
+// 0 !LDRAW_ORG Part UPDATE 2026-12
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 !HELP Placement on mast:
@@ -16,12 +16,14 @@ function ldraw_lib__u768p01c02() = [
   [0,"BFC","CCW"],
 // 
 // 0 !CATEGORY Sheet Fabric
-// 0 !KEYWORDS BrickLink sailbb24, Enchanted Island, Imperial Trading Post
-// 0 !KEYWORDS King Kahuka's Throne, Lagoon Lock-Up, Rebrickable 70966pr0001
-// 0 !KEYWORDS Rock Island Refuge, set 6262, set 6267, set 6273, set 6277, set 6278
-// 0 !KEYWORDS set 6292
+// 0 !KEYWORDS BrickLink sailbb24, Brickowl 813719, Enchanted Island
+// 0 !KEYWORDS Imperial Trading Post, King Kahuka's Throne, Lagoon Lock-Up
+// 0 !KEYWORDS Rebrickable 70966pr0001, Rock Island Refuge, set 6262, set 6267
+// 0 !KEYWORDS set 6273, set 6277, set 6278, set 6292
 // 
 // 0 !HISTORY 2024-06-30 [OrionP] Official Update 2024-05
+// 0 !HISTORY 2026-12-30 [OrionP] Minor header edits
+// 0 !HISTORY 2026-12-30 [OrionP] Official Update 2026-12
 // 
 // 
 // 1 16 0 0 0 -1 0 0 0 1 0 0 0 1 u768p01c01.dat

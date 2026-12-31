@@ -6,7 +6,7 @@ function ldraw_lib__73200bpc44() = [
 // 0 Minifig Hips and Legs with Studded Belt and Safety Pins Pattern
 // 0 Name: 73200bpc44.dat
 // 0 Author: Willy Tschager [Holly-Wood]
-// 0 !LDRAW_ORG Shortcut UPDATE 2023-03
+// 0 !LDRAW_ORG Shortcut UPDATE 2026-12
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 !HELP Move at z=1.25 relative to stud grid
@@ -17,12 +17,16 @@ function ldraw_lib__73200bpc44() = [
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS bricklink 970c00pb0099, CMF, Punk Rocker, Rebrickable 970c05pr0401
-// 0 !KEYWORDS Rock Band Drummer, Series 4, set 850486
+// 0 !CATEGORY Minifig
+// 0 !KEYWORDS bricklink 970c00pb0099, Brickowl 761579, Brickset 11677, CMF
+// 0 !KEYWORDS Punk Rocker, Rebrickable 970c05pr0401, Rock Band Drummer, Series 4
+// 0 !KEYWORDS set 850486
 // 
 // 0 !HISTORY 2013-12-23 [MagFors] Original design as 3816cc44
 // 0 !HISTORY 2023-06-04 [Holly-Wood] Adapted to corrected geometry
 // 0 !HISTORY 2023-06-24 [OrionP] Official Update 2023-03
+// 0 !HISTORY 2026-12-30 [OrionP] Minor header edits
+// 0 !HISTORY 2026-12-30 [OrionP] Official Update 2026-12
 // 
 // 
 // 1 16 0 0 0 1 0 0 0 1 0 0 0 1 3815bpc44.dat

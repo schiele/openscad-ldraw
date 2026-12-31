@@ -13,6 +13,7 @@ function ldraw_lib__3003pe1() = [
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
+// 0 !CATEGORY Brick
 // 0 !KEYWORDS Rebrickable 3003apr0052, Set 1716
 // 
 // 0 !HISTORY 2001-11-30 [PTadmin] Official Update 2001-02

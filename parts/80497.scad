@@ -10,7 +10,7 @@ function ldraw_lib__80497() = [
 // 0 Animal Tail with Straight Tip
 // 0 Name: 80497.dat
 // 0 Author: Philippe Hurbain [Philo]
-// 0 !LDRAW_ORG Part UPDATE 2025-08
+// 0 !LDRAW_ORG Part UPDATE 2026-12
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 !HELP stud at end of tail located at (0, 64, 44)
@@ -19,9 +19,12 @@ function ldraw_lib__80497() = [
   [0,"BFC","CERTIFY"],
   [0,"BFC","CCW"],
 // 
-// 0 !KEYWORDS elephant, Trunk
+// 0 !CATEGORY Animal
+// 0 !KEYWORDS Brickowl 802359, elephant, Trunk
 // 
 // 0 !HISTORY 2025-08-31 [OrionP] Official Update 2025-08
+// 0 !HISTORY 2026-12-30 [OrionP] Minor header edits
+// 0 !HISTORY 2026-12-30 [OrionP] Official Update 2026-12
 // 
 // 
 // 1 16 0 0 -10 4 0 0 0 0 -4 0 10 0 4-4cylc.dat

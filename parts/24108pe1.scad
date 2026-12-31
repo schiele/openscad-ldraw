@@ -6,10 +6,10 @@ use <s/24108s02.scad>
 use <s/24108s03.scad>
 use <../p/stud2.scad>
 function ldraw_lib__24108pe1() = [
-// 0 Minifig Sword with Hexagonal Decorations with Flat Silver Pattern
+// 0 Minifig Sword with Hexagonal Decorations with Flat Silver
 // 0 Name: 24108pe1.dat
 // 0 Author: Massimo Maso [Sirio]
-// 0 !LDRAW_ORG Part UPDATE 2022-01
+// 0 !LDRAW_ORG Part UPDATE 2026-12
 // 0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 // 
 // 0 BFC CERTIFY CCW
@@ -17,10 +17,13 @@ function ldraw_lib__24108pe1() = [
   [0,"BFC","CCW"],
 // 
 // 0 !CATEGORY Minifig Accessory
-// 0 !KEYWORDS BrickLink 24108pb01, Nexo Knights, Rebrickable 24108pat0001
+// 0 !KEYWORDS BrickLink 24108pb01, Brickowl 1169377, Brickset 24108
+// 0 !KEYWORDS Colour Combination, Nexo Knights, Rebrickable 24108pat0001
 // 0 !KEYWORDS Set 70317, Weapon
 // 
 // 0 !HISTORY 2022-01-14 [PTadmin] Official Update 2022-01
+// 0 !HISTORY 2026-12-30 [OrionP] Minor header edits
+// 0 !HISTORY 2026-12-30 [OrionP] Official Update 2026-12
 // 
 // 
 // 0 // Subparts
